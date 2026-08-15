@@ -1,0 +1,316 @@
+{
+  "effective_manifest": "./evaluation/manifests/pinned_hf_effective_snapshots.json",
+  "failures": [],
+  "model_evaluation_run": false,
+  "original_manifest": "./evaluation/manifests/pinned_hf_snapshots.json",
+  "repositories": {
+    "Rowan/hellaswag": {
+      "current_task_data_blobs": {
+        "data/test-00000-of-00001.parquet": "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41",
+        "data/train-00000-of-00001.parquet": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+        "data/validation-00000-of-00001.parquet": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+      },
+      "entries": [
+        {
+          "blob_name": "957b2579c6ef20995a09efd9a17f8fd90606f5ed",
+          "ok": true,
+          "path": ".gitattributes",
+          "target": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/957b2579c6ef20995a09efd9a17f8fd90606f5ed"
+        },
+        {
+          "blob_name": "29f11d90eb3a5b319cfe8ce2a4e78d9f2a1aea3f",
+          "ok": true,
+          "path": "README.md",
+          "target": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/29f11d90eb3a5b319cfe8ce2a4e78d9f2a1aea3f"
+        },
+        {
+          "blob_name": "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41",
+          "ok": true,
+          "path": "data/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41"
+        },
+        {
+          "blob_name": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+          "ok": true,
+          "path": "data/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02"
+        },
+        {
+          "blob_name": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+          "ok": true,
+          "path": "data/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+        }
+      ],
+      "expected_commit": "016085f3f2c0b225d4585dc1693bf67099e32cd2",
+      "expected_snapshot_file_count": 5,
+      "pinned_task_data_blobs": {
+        "data/test-00000-of-00001.parquet": "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41",
+        "data/train-00000-of-00001.parquet": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+        "data/validation-00000-of-00001.parquet": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+      },
+      "ref_value": "016085f3f2c0b225d4585dc1693bf67099e32cd2",
+      "short_revision": "50441ce",
+      "snapshot": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/snapshots/016085f3f2c0b225d4585dc1693bf67099e32cd2",
+      "snapshot_file_count": 5,
+      "state": "READY_LOCAL_EXACT_SNAPSHOT",
+      "task_data_equivalent": true,
+      "task_data_glob": "data/*.parquet",
+      "task_snapshot": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/snapshots/218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "unique_blobs": {
+        "29f11d90eb3a5b319cfe8ce2a4e78d9f2a1aea3f": {
+          "actual_hash": "29f11d90eb3a5b319cfe8ce2a4e78d9f2a1aea3f",
+          "bytes": 7019,
+          "hash_kind": "git_blob_sha1",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/29f11d90eb3a5b319cfe8ce2a4e78d9f2a1aea3f"
+        },
+        "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd": {
+          "actual_hash": "899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd",
+          "bytes": 6315951,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/899813071e1e95efafec90f856e1987d2150fa4d020fc005df6962c259f660cd"
+        },
+        "957b2579c6ef20995a09efd9a17f8fd90606f5ed": {
+          "actual_hash": "957b2579c6ef20995a09efd9a17f8fd90606f5ed",
+          "bytes": 1174,
+          "hash_kind": "git_blob_sha1",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/957b2579c6ef20995a09efd9a17f8fd90606f5ed"
+        },
+        "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02": {
+          "actual_hash": "cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02",
+          "bytes": 24365524,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/cacb12587faa63d7f723a72d61d12bfa94b140446f5a6a0a2e1c6906ab88bf02"
+        },
+        "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41": {
+          "actual_hash": "e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41",
+          "bytes": 6112397,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--Rowan--hellaswag/blobs/e572fd5579bd1768b1985f47234f8bbe29247aca200a778b635bffc637714a41"
+        }
+      }
+    },
+    "allenai/winogrande": {
+      "current_task_data_blobs": {
+        "winogrande_xl/test-00000-of-00001.parquet": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+        "winogrande_xl/train-00000-of-00001.parquet": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+        "winogrande_xl/validation-00000-of-00001.parquet": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+      },
+      "entries": [
+        {
+          "blob_name": "957b2579c6ef20995a09efd9a17f8fd90606f5ed",
+          "ok": true,
+          "path": ".gitattributes",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/957b2579c6ef20995a09efd9a17f8fd90606f5ed"
+        },
+        {
+          "blob_name": "fcafbbfef43481181b061a2819ff3396f4867cfd",
+          "ok": true,
+          "path": "README.md",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/fcafbbfef43481181b061a2819ff3396f4867cfd"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_debiased/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "b69a6e9c13a64d33d482ab201e6cfdd90740febe3b986ab641bdd33a98d7ead3",
+          "ok": true,
+          "path": "winogrande_debiased/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/b69a6e9c13a64d33d482ab201e6cfdd90740febe3b986ab641bdd33a98d7ead3"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_debiased/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_l/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "d6f5c0c5d288d29f8b0e80dd88146a7fc927da277aecac40295ee8343b81fdc1",
+          "ok": true,
+          "path": "winogrande_l/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/d6f5c0c5d288d29f8b0e80dd88146a7fc927da277aecac40295ee8343b81fdc1"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_l/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_m/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "a3be4246db586d9c10536d4a420f5031c7695ff8fc93aaedddafe5bca553bdc5",
+          "ok": true,
+          "path": "winogrande_m/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/a3be4246db586d9c10536d4a420f5031c7695ff8fc93aaedddafe5bca553bdc5"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_m/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_s/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "ce089cd597b84962428d7e36e33820abe19c2fe870820a99ab5c96cbc1f3af31",
+          "ok": true,
+          "path": "winogrande_s/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/ce089cd597b84962428d7e36e33820abe19c2fe870820a99ab5c96cbc1f3af31"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_s/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_xl/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+          "ok": true,
+          "path": "winogrande_xl/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_xl/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        {
+          "blob_name": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "ok": true,
+          "path": "winogrande_xs/test-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        {
+          "blob_name": "a4698ccae8c0041c259dcff0810a18abef3e5ab4b58011b42e7f5d88de23608a",
+          "ok": true,
+          "path": "winogrande_xs/train-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/a4698ccae8c0041c259dcff0810a18abef3e5ab4b58011b42e7f5d88de23608a"
+        },
+        {
+          "blob_name": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "ok": true,
+          "path": "winogrande_xs/validation-00000-of-00001.parquet",
+          "target": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        }
+      ],
+      "expected_commit": "842317713a586435c16bf62cfdd77183503f833a",
+      "expected_snapshot_file_count": 20,
+      "pinned_task_data_blobs": {
+        "winogrande_xl/test-00000-of-00001.parquet": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+        "winogrande_xl/train-00000-of-00001.parquet": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+        "winogrande_xl/validation-00000-of-00001.parquet": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+      },
+      "ref_value": "842317713a586435c16bf62cfdd77183503f833a",
+      "short_revision": "ebf71e3",
+      "snapshot": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/snapshots/842317713a586435c16bf62cfdd77183503f833a",
+      "snapshot_file_count": 20,
+      "state": "READY_LOCAL_EXACT_SNAPSHOT",
+      "task_data_equivalent": true,
+      "task_data_glob": "winogrande_xl/*.parquet",
+      "task_snapshot": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/snapshots/01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+      "unique_blobs": {
+        "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444": {
+          "actual_hash": "100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444",
+          "bytes": 117656,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/100885ec03a67f318d50f8a485cb7e55c9ed88fcefbc565c2907fc98de7f8444"
+        },
+        "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399": {
+          "actual_hash": "5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399",
+          "bytes": 2058506,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/5d8c38ad12b9a6c88f79b6e00aaf0f40781f93d4f94816f6cff2b67625d67399"
+        },
+        "957b2579c6ef20995a09efd9a17f8fd90606f5ed": {
+          "actual_hash": "957b2579c6ef20995a09efd9a17f8fd90606f5ed",
+          "bytes": 1174,
+          "hash_kind": "git_blob_sha1",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/957b2579c6ef20995a09efd9a17f8fd90606f5ed"
+        },
+        "a3be4246db586d9c10536d4a420f5031c7695ff8fc93aaedddafe5bca553bdc5": {
+          "actual_hash": "a3be4246db586d9c10536d4a420f5031c7695ff8fc93aaedddafe5bca553bdc5",
+          "bytes": 133795,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/a3be4246db586d9c10536d4a420f5031c7695ff8fc93aaedddafe5bca553bdc5"
+        },
+        "a4698ccae8c0041c259dcff0810a18abef3e5ab4b58011b42e7f5d88de23608a": {
+          "actual_hash": "a4698ccae8c0041c259dcff0810a18abef3e5ab4b58011b42e7f5d88de23608a",
+          "bytes": 11717,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/a4698ccae8c0041c259dcff0810a18abef3e5ab4b58011b42e7f5d88de23608a"
+        },
+        "b69a6e9c13a64d33d482ab201e6cfdd90740febe3b986ab641bdd33a98d7ead3": {
+          "actual_hash": "b69a6e9c13a64d33d482ab201e6cfdd90740febe3b986ab641bdd33a98d7ead3",
+          "bytes": 616756,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/b69a6e9c13a64d33d482ab201e6cfdd90740febe3b986ab641bdd33a98d7ead3"
+        },
+        "ce089cd597b84962428d7e36e33820abe19c2fe870820a99ab5c96cbc1f3af31": {
+          "actual_hash": "ce089cd597b84962428d7e36e33820abe19c2fe870820a99ab5c96cbc1f3af31",
+          "bytes": 34813,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/ce089cd597b84962428d7e36e33820abe19c2fe870820a99ab5c96cbc1f3af31"
+        },
+        "d6f5c0c5d288d29f8b0e80dd88146a7fc927da277aecac40295ee8343b81fdc1": {
+          "actual_hash": "d6f5c0c5d288d29f8b0e80dd88146a7fc927da277aecac40295ee8343b81fdc1",
+          "bytes": 529480,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/d6f5c0c5d288d29f8b0e80dd88146a7fc927da277aecac40295ee8343b81fdc1"
+        },
+        "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1": {
+          "actual_hash": "f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1",
+          "bytes": 85928,
+          "hash_kind": "sha256",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/f9d914d1818c0aba98cabdf8af2bc4bd943c462b9c5e7062647e05c2ce3315d1"
+        },
+        "fcafbbfef43481181b061a2819ff3396f4867cfd": {
+          "actual_hash": "fcafbbfef43481181b061a2819ff3396f4867cfd",
+          "bytes": 11171,
+          "hash_kind": "git_blob_sha1",
+          "hash_ok": true,
+          "path": "./data/evaluation/hf_cache/hub/datasets--allenai--winogrande/blobs/fcafbbfef43481181b061a2819ff3396f4867cfd"
+        }
+      }
+    }
+  },
+  "state": "READY"
+}

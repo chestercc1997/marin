@@ -1,0 +1,138 @@
+{
+  "failures": [],
+  "model_evaluation_run": false,
+  "paloma_resolved_commit": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY",
+  "subset_count": 16,
+  "subsets": {
+    "4chan": {
+      "incomplete_files": [],
+      "input_file_count": 4,
+      "input_ids_data_size": 929439,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "c4_100_domains": {
+      "incomplete_files": [],
+      "input_file_count": 99,
+      "input_ids_data_size": 9464096,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "c4_en": {
+      "incomplete_files": [],
+      "input_file_count": 6,
+      "input_ids_data_size": 967614,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "dolma-v1_5": {
+      "incomplete_files": [],
+      "input_file_count": 6,
+      "input_ids_data_size": 2883387,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "dolma_100_programing_languages": {
+      "incomplete_files": [],
+      "input_file_count": 100,
+      "input_ids_data_size": 8502356,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "dolma_100_subreddits": {
+      "incomplete_files": [],
+      "input_file_count": 100,
+      "input_ids_data_size": 9435238,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "falcon-refinedweb": {
+      "incomplete_files": [],
+      "input_file_count": 6,
+      "input_ids_data_size": 970561,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "gab": {
+      "incomplete_files": [],
+      "input_file_count": 10,
+      "input_ids_data_size": 958643,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "m2d2_s2orc_unsplit": {
+      "incomplete_files": [],
+      "input_file_count": 167,
+      "input_ids_data_size": 16844172,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "m2d2_wikipedia_unsplit": {
+      "incomplete_files": [],
+      "input_file_count": 49,
+      "input_ids_data_size": 4839134,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "manosphere_meta_sep": {
+      "incomplete_files": [],
+      "input_file_count": 8,
+      "input_ids_data_size": 965233,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "mc4": {
+      "incomplete_files": [],
+      "input_file_count": 5,
+      "input_ids_data_size": 970423,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "ptb": {
+      "incomplete_files": [],
+      "input_file_count": 1,
+      "input_ids_data_size": 87135,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "redpajama": {
+      "incomplete_files": [],
+      "input_file_count": 7,
+      "input_ids_data_size": 641093,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "twitterAAE_HELM_fixed": {
+      "incomplete_files": [],
+      "input_file_count": 2,
+      "input_ids_data_size": 841005,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    },
+    "wikitext_103": {
+      "incomplete_files": [],
+      "input_file_count": 1,
+      "input_ids_data_size": 249808,
+      "input_inventory_ok": true,
+      "ledger_present": true,
+      "tree_cache_load_error": null
+    }
+  }
+}

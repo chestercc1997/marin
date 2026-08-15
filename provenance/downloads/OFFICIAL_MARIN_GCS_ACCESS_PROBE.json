@@ -1,0 +1,17 @@
+{
+  "state": "BLOCKED_OFFICIAL_ACCESS",
+  "checked_at_utc": "2026-08-10T09:15:20Z",
+  "bucket": "gs://marin-us-central2",
+  "probe_api": "https://storage.googleapis.com/storage/v1/b/marin-us-central2/o",
+  "anonymous_list_http_status": 401,
+  "gcs_error_reason": "required",
+  "required_permission": "storage.objects.list",
+  "prefixes": [
+    "tokenized/dclm_baseline-0206f1/",
+    "tokenized/starcoderdata-12f018/",
+    "tokenized/proofpile_2-4a35c7/",
+    "raw/starcoderdata-720c8c/",
+    "raw/paloma-fc6827/"
+  ],
+  "policy": "Do not claim these official Marin objects are available and do not substitute another tokenized dataset. Continue with pinned official raw Hub trees and native Marin tokenization only after all access gates are satisfied."
+}

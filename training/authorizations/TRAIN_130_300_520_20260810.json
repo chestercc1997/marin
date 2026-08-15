@@ -1,0 +1,18 @@
+{
+  "authorized_at_utc": "2026-08-10T11:36:00Z",
+  "authorized_by": "user",
+  "request": "全部放入tmux里工作下载后就开始训练先训练130-520",
+  "scope": {
+    "models": ["130m", "300m", "520m"],
+    "gpu_count": 4,
+    "execution": "tmux sequential pipeline",
+    "start_after": [
+      "official subset bytes verified",
+      "native tokenization token-count gate READY",
+      "isolated Marin environment READY"
+    ]
+  },
+  "model_evaluation_authorized": false,
+  "downstream_evaluation_policy": "PAUSED_BY_USER",
+  "training_authorized": true
+}

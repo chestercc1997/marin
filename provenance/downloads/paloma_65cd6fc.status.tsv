@@ -1,0 +1,8 @@
+state	READY
+started_at	2026-08-14T16:31:51Z
+finished_at	2026-08-14T16:32:25Z
+exit_code	0
+repo_id	allenai/paloma
+revision	65cd6fc59dba021b21db414fa5e8d7765ffbe5e6
+manifest	./data/manifests/paloma_65cd6fc.json
+log	./provenance/downloads/paloma_65cd6fc.log

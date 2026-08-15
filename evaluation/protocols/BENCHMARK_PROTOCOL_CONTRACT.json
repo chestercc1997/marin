@@ -1,0 +1,152 @@
+{
+  "state": "READY_PROTOCOL_EVALUATION_NOT_AUTHORIZED",
+  "model_evaluation_authorized": false,
+  "optimizer_paper": {
+    "paper": "https://arxiv.org/abs/2509.02046v2",
+    "paper_evidence": "Appendix B.4 evaluation tables contain ten downstream rows plus FINAL C4 LOSS",
+    "marin_source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+    "marin_task_config": "experiments/evals/task_configs.py",
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "harness_root": "./code/lm-eval-0ba88df",
+    "task_object_manifest": "./evaluation/manifests/paper_lm_eval_0ba88df.json",
+    "task_object_state": "10/10 READY",
+    "aggregate_policy": "Average only the ten downstream primary metrics; report Paloma C4-EN loss separately",
+    "tasks": [
+      {
+        "task": "lambada_openai",
+        "shots": 0,
+        "evaluation_split": "test",
+        "primary_metric": "acc",
+        "harness_config": "lm_eval/tasks/lambada/lambada_openai.yaml"
+      },
+      {
+        "task": "openbookqa",
+        "shots": 0,
+        "evaluation_split": "test",
+        "primary_metric": "acc_norm",
+        "harness_config": "lm_eval/tasks/openbookqa/openbookqa.yaml"
+      },
+      {
+        "task": "winogrande",
+        "shots": 0,
+        "evaluation_split": "validation",
+        "primary_metric": "acc",
+        "harness_config": "lm_eval/tasks/winogrande/default.yaml"
+      },
+      {
+        "task": "piqa",
+        "shots": 10,
+        "evaluation_split": "validation",
+        "primary_metric": "acc_norm",
+        "harness_config": "lm_eval/tasks/piqa/piqa.yaml"
+      },
+      {
+        "task": "boolq",
+        "shots": 10,
+        "evaluation_split": "validation",
+        "primary_metric": "acc",
+        "harness_config": "lm_eval/tasks/super_glue/boolq/default.yaml"
+      },
+      {
+        "task": "wsc273",
+        "shots": 0,
+        "evaluation_split": "test",
+        "primary_metric": "acc",
+        "harness_config": "lm_eval/tasks/wsc273/default.yaml"
+      },
+      {
+        "task": "hellaswag",
+        "shots": 0,
+        "evaluation_split": "validation",
+        "primary_metric": "acc_norm",
+        "harness_config": "lm_eval/tasks/hellaswag/hellaswag.yaml"
+      },
+      {
+        "task": "arc_challenge",
+        "shots": 10,
+        "evaluation_split": "test",
+        "primary_metric": "acc_norm",
+        "harness_config": "lm_eval/tasks/arc/arc_challenge.yaml"
+      },
+      {
+        "task": "arc_easy",
+        "shots": 10,
+        "evaluation_split": "test",
+        "primary_metric": "acc_norm",
+        "harness_config": "lm_eval/tasks/arc/arc_easy.yaml"
+      },
+      {
+        "task": "copa",
+        "shots": 0,
+        "evaluation_split": "validation",
+        "primary_metric": "acc",
+        "harness_config": "lm_eval/tasks/super_glue/copa/default.yaml"
+      }
+    ],
+    "excluded_from_paper_average": [
+      "commonsense_qa",
+      "agieval_lsat_ar",
+      "hellaswag_10shot",
+      "Paloma C4-EN loss"
+    ],
+    "dataset_revision_limit": "The paper-era task definitions do not pin every Hugging Face dataset commit. Task-ready cached data is validated against the locked harness; only revisions explicitly pinned by Marin source may be called exact revision reproductions."
+  },
+  "community_core": {
+    "marin_source_commit": "70dd8f2cf9a790954bca6a97f65ff0871e50fb99",
+    "marin_task_config": "experiments/evals/task_configs.py",
+    "harness_commit": "d5e3391f22cde186c827674d5c3ec7c5f4fe0cab",
+    "harness_root": "./code/lm-eval-d5e3391f",
+    "task_object_manifest": "./evaluation/manifests/community_core_lm_eval_d5e3391.json",
+    "task_object_state": "12/12 unique task datasets READY",
+    "settings": [
+      {"task": "agieval_lsat_ar", "shots": 3},
+      {"task": "arc_easy", "shots": 10},
+      {"task": "arc_challenge", "shots": 10},
+      {"task": "boolq", "shots": 10},
+      {"task": "commonsense_qa", "shots": 10},
+      {"task": "copa", "shots": 0},
+      {"task": "hellaswag", "shots": 0, "alias": "hellaswag_0shot"},
+      {"task": "hellaswag", "shots": 10, "alias": "hellaswag_10shot"},
+      {"task": "lambada_openai", "shots": 0},
+      {"task": "openbookqa", "shots": 0},
+      {"task": "piqa", "shots": 10},
+      {"task": "wsc273", "shots": 0},
+      {"task": "winogrande", "shots": 0}
+    ]
+  },
+  "community_extended": {
+    "task_object_manifest": "./evaluation/manifests/community_extended_lm_eval_d5e3391.json",
+    "task_object_state": "7/8 READY",
+    "ready": [
+      "leaderboard_bbh",
+      "mmlu",
+      "leaderboard_mmlu_pro",
+      "bbh_cot_fewshot",
+      "gsm8k_cot",
+      "nq_open",
+      "triviaqa"
+    ],
+    "blocked": [
+      {
+        "task": "leaderboard_gpqa",
+        "reason": "official dataset is gated and requires an accepted-access authenticated Hugging Face token"
+      }
+    ]
+  },
+  "required_result_metadata": [
+    "model_sha256",
+    "source_checkpoint",
+    "marin_source_commit",
+    "harness_commit",
+    "task",
+    "dataset_revision_or_explicit_unpinned_status",
+    "evaluation_split",
+    "shots",
+    "prompt_config_hash",
+    "metric_and_filter",
+    "random_seed",
+    "batch_size",
+    "dtype",
+    "raw_result_path"
+  ]
+}

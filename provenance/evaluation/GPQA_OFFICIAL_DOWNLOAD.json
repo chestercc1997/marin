@@ -1,0 +1,19 @@
+{
+  "blocker": "Exact snapshot is not locally complete and no Hugging Face token is available in HF_TOKEN or HUGGING_FACE_HUB_TOKEN.",
+  "cache": "./data/evaluation/hf_cache",
+  "expected_commit": "90b8e5be2b1d3d2dbfe016cdab47981150600c4a",
+  "finished_at_unix": 1786364352.8634646,
+  "local_exact_check": "IncompleteSnapshotError: The cached snapshot for 'Idavidrein/gpqa' (revision '90b8e5be2b1d3d2dbfe016cdab47981150600c4a', commit 90b8e5be2b1d3d2dbfe016cdab47981150600c4a) is incomplete: 6 file(s) are missing (.gitattributes, gpqa_diamond.csv, gpqa_experts.csv, ... (3 more)). Outgoing traffic is disabled ('local_files_only=True'). Re-run the download with network access to complete the snapshot.",
+  "model_evaluation_run": false,
+  "network_download_attempted": false,
+  "repo_id": "Idavidrein/gpqa",
+  "repo_type": "dataset",
+  "requested_revision": "90b8e5b",
+  "required_globs": [
+    "gpqa_diamond.csv",
+    "gpqa_experts.csv",
+    "gpqa_extended.csv"
+  ],
+  "started_at_unix": 1786364352.8608885,
+  "state": "BLOCKED_AUTH"
+}

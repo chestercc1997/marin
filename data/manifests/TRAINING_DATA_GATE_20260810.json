@@ -1,0 +1,89 @@
+{
+  "blocking_components": [],
+  "checked_at_utc": "2026-08-10T17:58:43+00:00",
+  "components": {
+    "dclm_baseline": {
+      "acquisition_policy": "OFFICIAL_PINNED_1P2B_1X_SUBSET_V1",
+      "expected_bytes": 7196108338436,
+      "expected_files": 27840,
+      "manifest": "./data/manifests/dclm_baseline_official_a3b142c.json",
+      "repo_id": "mlfoundations/dclm-baseline-1.0",
+      "requested_revision": "a3b142c",
+      "resolved_commit": "a3b142c183aebe5af344955ae20836eb34dcf69b",
+      "selected_bytes": 65388558439,
+      "selected_files": 256,
+      "state": "READY",
+      "status_file": "./provenance/downloads/dclm_baseline_official_a3b142c.status.tsv"
+    },
+    "proofpile_2": {
+      "acquisition_policy": "OFFICIAL_PINNED_1P2B_1X_SUBSET_V1",
+      "expected_bytes": 51080223145,
+      "expected_files": 488,
+      "manifest": "./data/manifests/proof_pile_2_901a927.json",
+      "repo_id": "EleutherAI/proof-pile-2",
+      "requested_revision": "901a927",
+      "resolved_commit": "901a9273a770e9d4138c5ddd91802f9c5c6cdc4b",
+      "selected_bytes": 1177782526,
+      "selected_files": 8,
+      "state": "READY"
+    },
+    "starcoderdata": {
+      "acquisition_policy": "OFFICIAL_PINNED_1P2B_1X_SUBSET_V1",
+      "byte_probe_manifest": "./data/manifests/starcoderdata_9fc30b5_proxy_probe.json",
+      "company_proxy_file_download_http_status": 404,
+      "expected_bytes": 310802038700,
+      "expected_files": 865,
+      "official_file_download_http_status": 401,
+      "official_tree_manifest": "./data/manifests/starcoderdata_9fc30b5_tree.json",
+      "repo_id": "bigcode/starcoderdata",
+      "requested_revision": "9fc30b5",
+      "resolved_commit": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
+      "selected_bytes": 3897000236,
+      "selected_files": 12,
+      "state": "READY",
+      "status_file": "./provenance/downloads/starcoderdata_9fc30b5.status.tsv"
+    }
+  },
+  "data_scope": {
+    "contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "not_claimed": "full-pool bitwise data-order reproduction",
+    "policy": "official pinned subset sized for Marin optimizer-study 1.2B/1x plus 25 percent token margin",
+    "user_authorized": true,
+    "verification": "./provenance/OFFICIAL_1P2B_1X_SUBSET_VERIFICATION.json"
+  },
+  "gate": "READY_OFFICIAL_1P2B_SUBSET_INPUTS",
+  "legacy_quarantine_root": "../marin-legacy-quarantine",
+  "marin_source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "mixture": {
+    "dclm_baseline": 3.8,
+    "proofpile_2": 0.055,
+    "starcoderdata": 0.25
+  },
+  "native_tokenized_artifacts_ready": true,
+  "native_tokenized_verification": "./provenance/NATIVE_TOKENIZATION_VERIFICATION.json",
+  "official_subset_training_allowed": true,
+  "prohibited_inputs": [
+    "../marin-legacy-quarantine/data/tokenized/recipe_port_v1",
+    "dolma17/pes2o",
+    "dolma17/starcoder",
+    "mlfoundations/dclm-baseline-1.0-parquet@main sample"
+  ],
+  "required_absent_from_marin": [
+    "./checkpoints/imported_recipe_port",
+    "./data/tokenized/recipe_port_v1",
+    "./evaluation/models/imported_recipe_port",
+    "./quarantine"
+  ],
+  "strict_full_snapshot_training_allowed": false,
+  "strict_training_allowed": true,
+  "tokenizer": {
+    "byte_identical": false,
+    "difference": "Equivalent merge table represented as strings versus two-element arrays; expanded special-token JSON representation differs.",
+    "official_reference_tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+    "repo_id": "meta-llama/Meta-Llama-3.1-8B",
+    "state": "READY_BEHAVIOR_EQUIVALENT",
+    "training_tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "verification": "./provenance/LLAMA31_TOKENIZER_EQUIVALENCE.json",
+    "vocab_size": 128256
+  }
+}

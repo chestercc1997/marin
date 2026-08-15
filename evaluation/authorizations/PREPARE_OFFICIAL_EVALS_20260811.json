@@ -1,0 +1,14 @@
+{
+  "authorized_at_utc": "2026-08-11T15:20:00Z",
+  "authorized_by": "user",
+  "request": "keep the four-GPU training unchanged and prepare/download the official downstream evaluation cases in parallel",
+  "scope": {
+    "training_changes_allowed": false,
+    "download_and_prepare_evaluation_data": true,
+    "models": ["130m", "300m", "520m"],
+    "primary_suite": "optimizer paper Appendix B.4 ten downstream tasks",
+    "secondary_suite": "Marin CORE_TASKS thirteen settings"
+  },
+  "model_evaluation_authorized": false,
+  "model_evaluation_execution": "NOT_STARTED"
+}

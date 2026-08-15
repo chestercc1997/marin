@@ -1,0 +1,227 @@
+[
+  {
+    "config": "boolean_expressions",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/boolean_expressions/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "causal_judgement",
+    "rows": {
+      "test": 187
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/causal_judgement/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "date_understanding",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/date_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "disambiguation_qa",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/disambiguation_qa/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "dyck_languages",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/dyck_languages/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "formal_fallacies",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/formal_fallacies/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "geometric_shapes",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/geometric_shapes/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "hyperbaton",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/hyperbaton/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "logical_deduction_five_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/logical_deduction_five_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "logical_deduction_seven_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/logical_deduction_seven_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "logical_deduction_three_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/logical_deduction_three_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "movie_recommendation",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/movie_recommendation/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "multistep_arithmetic_two",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/multistep_arithmetic_two/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "navigate",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/navigate/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "object_counting",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/object_counting/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "penguins_in_a_table",
+    "rows": {
+      "test": 146
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/penguins_in_a_table/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "reasoning_about_colored_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/reasoning_about_colored_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "ruin_names",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/ruin_names/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "salient_translation_error_detection",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/salient_translation_error_detection/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "snarks",
+    "rows": {
+      "test": 178
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/snarks/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "sports_understanding",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/sports_understanding/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "temporal_sequences",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/temporal_sequences/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "tracking_shuffled_objects_five_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/tracking_shuffled_objects_five_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "tracking_shuffled_objects_seven_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/tracking_shuffled_objects_seven_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "tracking_shuffled_objects_three_objects",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/tracking_shuffled_objects_three_objects/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "web_of_lies",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/web_of_lies/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "word_sorting",
+    "rows": {
+      "test": 250
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--SaylorTwift--bbh/snapshots/b5306be6f827cfafbb545ff5a51f96916029b0fd",
+    "target_cache": "./data/evaluation/hf_cache/datasets/SaylorTwift___bbh/word_sorting/0.0.0/b5306be6f827cfafbb545ff5a51f96916029b0fd"
+  },
+  {
+    "config": "default",
+    "rows": {
+      "test": 12032,
+      "validation": 70
+    },
+    "source_snapshot": "./data/evaluation/hf_cache/hub/datasets--TIGER-Lab--MMLU-Pro/snapshots/3373e0b32277875b8db2aa555a333b78a08477ea",
+    "target_cache": "./data/evaluation/hf_cache/datasets/TIGER-Lab___mmlu-pro/default/0.0.0/3373e0b32277875b8db2aa555a333b78a08477ea"
+  }
+]

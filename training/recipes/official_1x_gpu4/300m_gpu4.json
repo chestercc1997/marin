@@ -1,0 +1,100 @@
+{
+  "budget": {
+    "target_tokens": 6039797760,
+    "tokens_per_step": 524288,
+    "total_steps": 11520
+  },
+  "data": {
+    "environment_ready": true,
+    "environment_status": "./provenance/env_status/marin-97cfef-cuda12.status.tsv",
+    "input_gate_ready": false,
+    "installed_environment_isolation": "./provenance/env/INSTALLED_ENVIRONMENT_ISOLATION.json",
+    "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+    "mixture_weights": {
+      "dclm_baseline": 3.8,
+      "proofpile_2": 0.055,
+      "starcoderdata": 0.25
+    },
+    "official_subset_training_allowed": false,
+    "reproduction_scope": "official pinned subset adaptation; not full-pool bitwise data order",
+    "revisions": {
+      "dclm_baseline": "a3b142c",
+      "proofpile_2": "901a927",
+      "starcoderdata": "9fc30b5"
+    },
+    "strict_input_gate": "./data/manifests/TRAINING_DATA_GATE_20260810.json",
+    "strict_recipe_technical_ready": false,
+    "strict_training_allowed": false,
+    "subset_contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "tokenized_paths": {
+      "dclm_baseline": "./data/tokenized/official_1p2b_1x_subset_v1/dclm_baseline-0206f1/",
+      "proofpile_2": "./data/tokenized/official_1p2b_1x_subset_v1/proofpile_2-4a35c7/",
+      "starcoderdata": "./data/tokenized/official_1p2b_1x_subset_v1/starcoderdata-12f018/"
+    },
+    "tokenizer": "meta-llama/Meta-Llama-3.1-8B"
+  },
+  "evaluation": {
+    "current_policy": "PAUSED_BY_USER",
+    "downstream_assets_only": true,
+    "embedded_evaluation_gate": "./provenance/OFFICIAL_EMBEDDED_EVALUATION_GATE.json",
+    "embedded_evaluation_technical_ready": false,
+    "model_evaluation_authorized": false,
+    "official_recipe_behavior": "Marin optimizer-sweep default_train enables Paloma validation and CORE_TASKS model evaluation.",
+    "run_model_evaluation_now": false,
+    "strict_official_launch_requires_evaluation_authorization": false,
+    "training_trajectory_effect": "none; validation and downstream evaluation are deferred"
+  },
+  "hardware_adaptation": {
+    "cuda_visible_devices": "0,1,2,3",
+    "device_microbatch": "Levanter auto-tuned; not used to redefine global batch",
+    "global_batch_is_unchanged_from_paper": true,
+    "global_batch_sequences": 128,
+    "gpu_count": 4,
+    "gpu_type": "NVIDIA H800",
+    "resource_config": "GpuConfig",
+    "sequences_per_gpu_per_global_batch": 32
+  },
+  "implementation": "Marin/Levanter/JAX native optimizer-paper recipe",
+  "initialization": "random",
+  "launch_authorization_reason": "User authorized tmux training for 130M, 300M, and 520M after data and environment gates; model evaluation remains separately paused.",
+  "launch_authorized": true,
+  "model": {
+    "attention_heads": 12,
+    "core_parameters": 301989888,
+    "hidden_dimension": 768,
+    "intermediate_dimension": 3072,
+    "kv_heads": 12,
+    "layers": 32,
+    "sequence_length": 4096,
+    "vocabulary_size": 128256
+  },
+  "model_size": "300m",
+  "optimizer": {
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "epsilon": 1e-10,
+    "learning_rate": 0.008,
+    "max_gradient_norm": 1.0,
+    "minimum_learning_rate_ratio": 0,
+    "name": "AdamW",
+    "nesterov": false,
+    "schedule": "cosine_to_zero",
+    "warmup_steps": 2000,
+    "weight_decay": 0.1
+  },
+  "outputs": {
+    "checkpoint_root": "./training/runs/official_1x_adamw_subset_v1/300m/checkpoints",
+    "reference_checkpoint_root": "./checkpoints/official_reference/adamw_300m_1",
+    "run_root": "./training/runs/official_1x_adamw_subset_v1/300m"
+  },
+  "source": {
+    "compatibility_overlays": [
+      "./training/patches/template_create_configs_import.patch",
+      "./training/patches/utils_remove_wandb_import_side_effect.patch"
+    ],
+    "immutable_root": "./code/marin-97cfef3590679c41908f5b9432d853b0228aac8c",
+    "official_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+    "runtime_root": "./code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
+  },
+  "state": "BLOCKED_INPUTS"
+}

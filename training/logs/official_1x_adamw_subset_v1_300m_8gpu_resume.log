@@ -1,0 +1,869 @@
+2026-08-11 16:56:57,565	WARNING utils.py:594 -- Detecting docker specified CPUs. In previous versions of Ray, CPU detection in containers was incorrect. Please ensure that Ray has enough CPUs allocated. As a temporary workaround to revert to the prior behavior, set `RAY_USE_MULTIPROCESSING_CPU_COUNT=1` as an env var before starting Ray. Set the env var: `RAY_DISABLE_DOCKER_CPU_WARNING=1` to mute this warning.
+2026-08-11 16:56:57,897	INFO worker.py:1879 -- Started a local Ray instance. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+2026-08-11 16:57:05,000	INFO executor.py:1094 -- Ray init took 13.99s
+2026-08-11 16:57:05,015	INFO executor.py:554 -- ### Inspecting the 1 provided steps ###
+2026-08-11 16:57:05,016	WARNING executor.py:797 -- Output path /lpai/marin/checkpoints/official-1x-adamw-subset-v1-300m-357626 doesn't match given override /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m, using the latter.
+2026-08-11 16:57:05,028	INFO executor.py:562 -- ### Reading 1 statuses ###
+2026-08-11 16:57:05,028	INFO executor.py:572 -- ### Writing metadata ###
+2026-08-11 16:57:05,028	INFO executor.py:888 -- Writing executor info to /lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+2026-08-11 16:57:05,028	INFO executor.py:889 -- To view the experiment page, go to:
+2026-08-11 16:57:05,028	INFO executor.py:890 -- 
+2026-08-11 16:57:05,028	INFO executor.py:891 -- http://localhost:5000/experiment?path=/lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+2026-08-11 16:57:05,028	INFO executor.py:892 -- 
+2026-08-11 16:57:05,068	INFO executor.py:575 -- ### Launching 1 steps ###
+2026-08-11 16:57:05,068	INFO executor.py:646 -- checkpoints/official-1x-adamw-subset-v1-300m: marin.training.training.run_levanter_train_lm
+2026-08-11 16:57:05,068	INFO executor.py:647 --   output_path = /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m
+2026-08-11 16:57:05,068	INFO executor.py:648 --   config = {}
+2026-08-11 16:57:05,068	INFO executor.py:657 --   pip_dependencies = None
+2026-08-11 16:57:05,075	INFO executor.py:578 -- ### Waiting for all steps to finish ###
+2026-08-11 16:57:05,076	INFO executor.py:1124 -- Executor run took 0.08s
+2026-08-11 16:57:05,076	INFO executor.py:1126 -- Executor info written to /lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+2026-08-11 16:57:05,076	INFO executor.py:1127 -- View the experiment at http://localhost:5000/experiment?path=/lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+[36m(StatusActor pid=208632)[0m StatusActor initialized
+{
+  "state": "READY_EXECUTOR_DRY_RUN",
+  "completed_at_utc": "2026-08-11T16:57:05+00:00",
+  "model_size": "300m",
+  "gpu_count": 8,
+  "per_device_parallelism": 1,
+  "gradient_accumulation_steps": 16,
+  "official_contract_sha256": "50872f4cbfe97a9ac2c221eaa9d8444b030be8a90ec1ef0b7c798c8b4d2d93db",
+  "tokenization_verification_sha256": "07905aa16589ade9f5d909f147dc39371500d246d156d3338871d20d0847fb4e",
+  "model_evaluation_run": false,
+  "training_run": false
+}
+2026-08-11 16:57:59,676	WARNING utils.py:594 -- Detecting docker specified CPUs. In previous versions of Ray, CPU detection in containers was incorrect. Please ensure that Ray has enough CPUs allocated. As a temporary workaround to revert to the prior behavior, set `RAY_USE_MULTIPROCESSING_CPU_COUNT=1` as an env var before starting Ray. Set the env var: `RAY_DISABLE_DOCKER_CPU_WARNING=1` to mute this warning.
+2026-08-11 16:57:59,889	INFO worker.py:1879 -- Started a local Ray instance. View the dashboard at [1m[32mhttp://127.0.0.1:8265 [39m[22m
+2026-08-11 16:58:06,935	INFO executor.py:1094 -- Ray init took 13.91s
+2026-08-11 16:58:06,951	INFO executor.py:554 -- ### Inspecting the 1 provided steps ###
+2026-08-11 16:58:06,952	WARNING executor.py:797 -- Output path /lpai/marin/checkpoints/official-1x-adamw-subset-v1-300m-357626 doesn't match given override /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m, using the latter.
+2026-08-11 16:58:06,964	INFO executor.py:562 -- ### Reading 1 statuses ###
+2026-08-11 16:58:06,964	INFO executor.py:572 -- ### Writing metadata ###
+2026-08-11 16:58:06,965	INFO executor.py:888 -- Writing executor info to /lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+2026-08-11 16:58:06,965	INFO executor.py:889 -- To view the experiment page, go to:
+2026-08-11 16:58:06,965	INFO executor.py:890 -- 
+2026-08-11 16:58:06,965	INFO executor.py:891 -- http://localhost:5000/experiment?path=/lpai/marin/training/executor_records/run_official_1x_gpu8_train-881437.json
+2026-08-11 16:58:06,965	INFO executor.py:892 -- 
+2026-08-11 16:58:07,005	INFO executor.py:575 -- ### Launching 1 steps ###
+2026-08-11 16:58:07,005	INFO executor.py:646 -- checkpoints/official-1x-adamw-subset-v1-300m: marin.training.training.run_levanter_train_lm
+2026-08-11 16:58:07,005	INFO executor.py:647 --   output_path = /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m
+2026-08-11 16:58:07,005	INFO executor.py:648 --   config = {}
+2026-08-11 16:58:07,005	INFO executor.py:657 --   pip_dependencies = None
+2026-08-11 16:58:07,005	WARNING runtime_context.py:207 -- This method is only available when the process is a worker. Current mode: 0
+2026-08-11 16:58:07,475	INFO executor.py:974 -- Status of output_path = '/lpai/marin/training/runs/official_1x_adamw_subset_v1/300m' is RUNNING as per GCP. But as per Ray, the task has terminated, it's likely that this task was cancelled previously
+2026-08-11 16:58:07,475	INFO executor.py:1003 -- Status checkpoints/official-1x-adamw-subset-v1-300m: marin.training.training.run_levanter_train_lm : CANCELLED.
+2026-08-11 16:58:07,476	INFO executor.py:1018 -- Step checkpoints/official-1x-adamw-subset-v1-300m: marin.training.training.run_levanter_train_lm was cancelled previously. Retrying.
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,517 INFO     [training.py:154] Using output path: /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,519 WARNING  [training.py:311] Could not infer git commit.
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,519 INFO     [training.py:171] JAX compilation cache enabled at: /lpai/marin/compilation-cache
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,519 INFO     [training.py:116] Imputing run ID from out path: 300m
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,519 INFO     [training.py:177] Using run ID: 300m
+[36m(run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-300m pid=217030)[0m 2026-08-11:16:58:36,519 INFO     [training.py:79] Ray cluster is set to auto-start, but that's not what we want for Marin. Disabling.
+[33m(raylet)[0m bash: warning: setlocale: LC_ALL: cannot change locale (zh_CN.UTF-8)
+[36m(_doublecheck_paths pid=230239)[0m 2026-08-11:16:59:12,445 WARNING  [training.py:227] Could not determine the region of the VM. This is fine if you're running locally.
+[33m(raylet)[0m bash: warning: setlocale: LC_ALL: cannot change locale (zh_CN.UTF-8)
+[36m(train_lm_task pid=230391)[0m 2026-08-11:16:59:45,049 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 16:59:48,973:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+[36m(train_lm_task pid=230391)[0m 2026-08-11:16:59:48,973 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 16:59:48,974:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+[36m(train_lm_task pid=230391)[0m 2026-08-11:16:59:48,974 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+[36m(train_lm_task pid=230391)[0m 2026-08-11:16:59:48,978 INFO     [trainer.py:957] Setting per_device_eval_parallelism to 1
+[36m(train_lm_task pid=230391)[0m 2026-08-11:16:59:48,978 INFO     [trainer.py:961] Setting replica_dcn_axis_size to 1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:52 - 0 - levanter.tracker.wandb - wandb.py:251 - INFO :: Setting wandb code_dir to .
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:52 - 0 - levanter.tracker.wandb - wandb.py:273 - WARNING :: Could not find git repo at .
+[36m(train_lm_task pid=230391)[0m wandb: Using wandb-core as the SDK backend.  Please refer to https://wandb.me/wandb-core for more information.
+[36m(train_lm_task pid=230391)[0m wandb: WARNING `resume` will be ignored since W&B syncing is set to `offline`. Starting a new run with run id 300m.
+[36m(train_lm_task pid=230391)[0m wandb: Tracking run with wandb version 0.19.9
+[36m(train_lm_task pid=230391)[0m wandb: W&B syncing is set to `offline` in this directory.  
+[36m(train_lm_task pid=230391)[0m wandb: Run `wandb online` or set WANDB_MODE=online to enable cloud syncing.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:56 - 0 - levanter.tracker.wandb - wandb.py:251 - INFO :: Setting wandb code_dir to .
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:56 - 0 - levanter.tracker.wandb - wandb.py:273 - WARNING :: Could not find git repo at .
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train -/11520 rate:- remaining:? elapsed:00:00 postfix:-
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints at /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.checkpoint - checkpoint.py:127 - INFO :: Found prior temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762. We will delete it after saving a new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/dclm_baseline-0206f1/train
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/starcoderdata-12f018/train
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/proofpile_2-4a35c7/train
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.data.text - text.py:1380 - INFO :: Not waiting for train caches to finish building
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.data.text - text.py:1233 - WARNING :: Defaulting to linear permutation for shuffling. This will change to Feistel in the future.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/dclm_baseline-0206f1/validation
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:57 - 0 - levanter.data.text - text.py:1362 - WARNING :: No source for dclm_baseline in validation split and no cache either, skipping
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/starcoderdata-12f018/validation
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.data.text - text.py:1362 - WARNING :: No source for starcoderdata in validation split and no cache either, skipping
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.store.cache - cache.py:300 - INFO :: Loading cache from /lpai/marin/data/tokenized/official_1p2b_1x_subset_v1/proofpile_2-4a35c7/validation
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.data.text - text.py:1362 - WARNING :: No source for proofpile_2 in validation split and no cache either, skipping
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints at /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 16:59:58,304:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T16:59:58 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:00:01 - 0 - levanter.main.train_lm - train_lm.py:181 - WARNING :: No evaluation datasets provided.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:00:02 - 0 - levanter.main.train_lm - train_lm.py:259 - INFO :: Resuming training from step 5763
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:00:05 - 0 - levanter.data.loader - loader.py:255 - INFO :: Prefetch wasn't fast enough: 2.661.
+[36m(train_lm_task pid=230391)[0m /lpai/marin/envs/marin-97cfef-cuda12/lib/python3.12/site-packages/levanter/layers/attention.py:322: UserWarning: transformer_engine is not installed. Please install it to use NVIDIA's optimized fused attention.. Falling back to the reference implementation.
+[36m(train_lm_task pid=230391)[0m   warnings.warn(f"{msg}. Falling back to the reference implementation.")
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:00:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.77kit/11.5kit rate:52.0it/s remaining:01:50 elapsed:01:02 postfix:loss=3.39
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:02:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.79kit/11.5kit rate:2.3s/it remaining:3:39:38 elapsed:02:03 postfix:loss=3.34
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:03:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.81kit/11.5kit rate:3.1s/it remaining:4:50:12 elapsed:03:04 postfix:loss=3.32
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:04:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.83kit/11.5kit rate:3.1s/it remaining:4:49:21 elapsed:04:05 postfix:loss=3.35
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:05:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.85kit/11.5kit rate:3.1s/it remaining:4:48:37 elapsed:05:06 postfix:loss=3.35
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:06:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.87kit/11.5kit rate:3.0s/it remaining:4:46:41 elapsed:06:07 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:07:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.89kit/11.5kit rate:3.2s/it remaining:4:56:07 elapsed:07:09 postfix:loss=3.36
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:08:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.91kit/11.5kit rate:3.0s/it remaining:4:44:24 elapsed:08:09 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:09:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.93kit/11.5kit rate:3.1s/it remaining:4:44:12 elapsed:09:11 postfix:loss=3.29
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:09:59 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 5948.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:09:59 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 5948 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:00 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 for step 5948
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:10:00,018:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:10:00,019:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:00 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:10:04,514:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:10:07,190:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 for step 5948
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:10:07,202:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:09 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762 in 1.83 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:10:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.95kit/11.5kit rate:4.0s/it remaining:6:09:40 elapsed:10:13 postfix:loss=3.34
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:11:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.97kit/11.5kit rate:3.0s/it remaining:4:40:51 elapsed:11:14 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:12:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 5.99kit/11.5kit rate:3.0s/it remaining:4:39:32 elapsed:12:14 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:13:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.01kit/11.5kit rate:3.0s/it remaining:4:37:59 elapsed:13:15 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:14:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.03kit/11.5kit rate:3.0s/it remaining:4:38:57 elapsed:14:16 postfix:loss=3.34
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:15:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.05kit/11.5kit rate:3.2s/it remaining:4:50:42 elapsed:15:17 postfix:loss=3.33
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:16:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.07kit/11.5kit rate:3.0s/it remaining:4:35:06 elapsed:16:18 postfix:loss=3.3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:17:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.09kit/11.5kit rate:3.0s/it remaining:4:34:50 elapsed:17:19 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:18:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.11kit/11.5kit rate:3.0s/it remaining:4:33:17 elapsed:18:20 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:19:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.13kit/11.5kit rate:3.0s/it remaining:4:32:33 elapsed:19:21 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 6145.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 6145 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 for step 6145
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:04,759:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:04,759:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:04,759:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:05,693:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:08,411:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 for step 6145
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:20:08,426:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:11 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5948 in 3.08 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:20:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.15kit/11.5kit rate:3.1s/it remaining:4:38:34 elapsed:20:23 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:21:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.17kit/11.5kit rate:3.0s/it remaining:4:30:26 elapsed:21:24 postfix:loss=3.29
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:22:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.19kit/11.5kit rate:3.0s/it remaining:4:29:46 elapsed:22:25 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:23:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.21kit/11.5kit rate:3.0s/it remaining:4:29:23 elapsed:23:26 postfix:loss=3.3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:24:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.23kit/11.5kit rate:3.0s/it remaining:4:27:08 elapsed:24:27 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:25:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.25kit/11.5kit rate:3.0s/it remaining:4:27:10 elapsed:25:28 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:26:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.27kit/11.5kit rate:3.0s/it remaining:4:25:26 elapsed:26:28 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:27:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.29kit/11.5kit rate:3.1s/it remaining:4:26:06 elapsed:27:30 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:28:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.31kit/11.5kit rate:3.0s/it remaining:4:24:02 elapsed:28:31 postfix:loss=3.35
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:29:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.33kit/11.5kit rate:3.0s/it remaining:4:22:08 elapsed:29:31 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 6343.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 6343 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 for step 6343
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:08,663:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:08,664:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:08,664:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:09,125:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:11,933:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 for step 6343
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:30:11,951:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:11 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:15 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6145 in 3.35 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:30:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.35kit/11.5kit rate:3.1s/it remaining:4:22:56 elapsed:30:33 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:31:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.37kit/11.5kit rate:3.0s/it remaining:4:21:13 elapsed:31:33 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:32:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.39kit/11.5kit rate:3.0s/it remaining:4:19:02 elapsed:32:34 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:33:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.41kit/11.5kit rate:3.0s/it remaining:4:18:12 elapsed:33:35 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:34:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.43kit/11.5kit rate:3.0s/it remaining:4:17:00 elapsed:34:36 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:35:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.45kit/11.5kit rate:3.0s/it remaining:4:15:55 elapsed:35:37 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:36:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.47kit/11.5kit rate:3.1s/it remaining:4:19:28 elapsed:36:38 postfix:loss=3.25
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:37:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.49kit/11.5kit rate:3.1s/it remaining:4:16:01 elapsed:37:39 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:38:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.51kit/11.5kit rate:3.0s/it remaining:4:13:22 elapsed:38:40 postfix:loss=3.32
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:39:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.53kit/11.5kit rate:3.0s/it remaining:4:12:29 elapsed:39:41 postfix:loss=3.22
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 6541.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 6541 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 for step 6541
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:11,914:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:11,914:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:11,914:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:11 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:12,713:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:15,229:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 for step 6541
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:40:15,244:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:18 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6343 in 3.16 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:40:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.55kit/11.5kit rate:3.0s/it remaining:4:11:56 elapsed:40:42 postfix:loss=3.3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:41:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.57kit/11.5kit rate:3.0s/it remaining:4:10:22 elapsed:41:43 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:42:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.59kit/11.5kit rate:3.1s/it remaining:4:14:37 elapsed:42:44 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:43:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.61kit/11.5kit rate:3.0s/it remaining:4:07:41 elapsed:43:45 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:44:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.63kit/11.5kit rate:3.0s/it remaining:4:07:09 elapsed:44:46 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:45:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.65kit/11.5kit rate:3.0s/it remaining:4:06:47 elapsed:45:47 postfix:loss=3.29
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:46:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.67kit/11.5kit rate:3.0s/it remaining:4:04:54 elapsed:46:47 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:47:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.69kit/11.5kit rate:3.2s/it remaining:4:18:44 elapsed:47:49 postfix:loss=3.24
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:48:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.71kit/11.5kit rate:3.0s/it remaining:4:02:59 elapsed:48:50 postfix:loss=3.25
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:49:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.73kit/11.5kit rate:3.0s/it remaining:4:02:18 elapsed:49:51 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 6738.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 6738 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 for step 6738
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:12,736:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:12,737:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:12,737:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:13,715:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:13 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:15,977:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 for step 6738
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 17:50:15,991:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:19 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6541 in 3.15 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:50:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.75kit/11.5kit rate:3.0s/it remaining:4:01:29 elapsed:50:52 postfix:loss=3.22
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:51:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.77kit/11.5kit rate:3.0s/it remaining:4:00:30 elapsed:51:53 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:52:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.79kit/11.5kit rate:3.0s/it remaining:3:59:05 elapsed:52:54 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:53:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.81kit/11.5kit rate:3.0s/it remaining:3:57:53 elapsed:53:55 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:54:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.83kit/11.5kit rate:3.0s/it remaining:3:56:45 elapsed:54:55 postfix:loss=3.31
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:55:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.85kit/11.5kit rate:3.0s/it remaining:3:56:34 elapsed:55:56 postfix:loss=3.29
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:56:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.87kit/11.5kit rate:3.0s/it remaining:3:55:18 elapsed:56:57 postfix:loss=3.32
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:57:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.89kit/11.5kit rate:3.0s/it remaining:3:53:56 elapsed:57:58 postfix:loss=3.25
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:58:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.91kit/11.5kit rate:3.0s/it remaining:3:52:28 elapsed:58:59 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T17:59:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.93kit/11.5kit rate:3.0s/it remaining:3:51:34 elapsed:1:00:00 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 6936.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 6936 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 for step 6936
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:15,881:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:15,881:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:15,881:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:15 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:16,777:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:16 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:19,712:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 for step 6936
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:00:19,727:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:22 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6738 in 3.16 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:00:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.95kit/11.5kit rate:3.1s/it remaining:3:55:09 elapsed:1:01:02 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:02:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.97kit/11.5kit rate:3.0s/it remaining:3:49:45 elapsed:1:02:03 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:03:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 6.99kit/11.5kit rate:3.0s/it remaining:3:48:48 elapsed:1:03:04 postfix:loss=3.24
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:04:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.01kit/11.5kit rate:3.0s/it remaining:3:48:50 elapsed:1:04:04 postfix:loss=3.32
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:05:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.03kit/11.5kit rate:3.0s/it remaining:3:46:59 elapsed:1:05:05 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:06:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.05kit/11.5kit rate:3.0s/it remaining:3:45:54 elapsed:1:06:06 postfix:loss=3.27
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:07:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.07kit/11.5kit rate:3.0s/it remaining:3:44:31 elapsed:1:07:07 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:08:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.09kit/11.5kit rate:3.0s/it remaining:3:44:16 elapsed:1:08:07 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:09:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.11kit/11.5kit rate:3.1s/it remaining:3:45:32 elapsed:1:09:09 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.13kit/11.5kit rate:3.0s/it remaining:3:41:36 elapsed:1:10:09 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 7134.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 7134 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 for step 7134
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:19,387:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:19,387:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:19,387:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:19 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:20,191:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:22,530:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 for step 7134
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:10:22,543:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:22 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:10:25 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-6936 in 2.90 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:11:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.15kit/11.5kit rate:3.0s/it remaining:3:40:53 elapsed:1:11:11 postfix:loss=3.24
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:12:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.17kit/11.5kit rate:3.2s/it remaining:3:51:28 elapsed:1:12:13 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:13:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.19kit/11.5kit rate:3.0s/it remaining:3:38:40 elapsed:1:13:13 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:14:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.21kit/11.5kit rate:3.0s/it remaining:3:37:45 elapsed:1:14:14 postfix:loss=3.16
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:15:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.23kit/11.5kit rate:3.0s/it remaining:3:37:26 elapsed:1:15:15 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:16:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.25kit/11.5kit rate:3.0s/it remaining:3:35:34 elapsed:1:16:16 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:17:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.27kit/11.5kit rate:3.0s/it remaining:3:34:39 elapsed:1:17:16 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:18:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.29kit/11.5kit rate:3.0s/it remaining:3:33:47 elapsed:1:18:17 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:19:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.31kit/11.5kit rate:3.0s/it remaining:3:33:24 elapsed:1:19:19 postfix:loss=3.12
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.33kit/11.5kit rate:3.2s/it remaining:3:41:44 elapsed:1:20:20 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 7331.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 7331 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 for step 7331
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:20,823:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:20,823:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:20,824:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:20 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:21,152:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:21 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:24,340:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 for step 7331
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:20:24,353:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:20:27 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7134 in 3.17 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:21:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.35kit/11.5kit rate:3.0s/it remaining:3:30:27 elapsed:1:21:21 postfix:loss=3.22
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:22:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.37kit/11.5kit rate:3.1s/it remaining:3:33:39 elapsed:1:22:23 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:23:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.39kit/11.5kit rate:3.0s/it remaining:3:29:10 elapsed:1:23:23 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:24:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.41kit/11.5kit rate:3.1s/it remaining:3:34:18 elapsed:1:24:25 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:25:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.43kit/11.5kit rate:3.0s/it remaining:3:26:49 elapsed:1:25:25 postfix:loss=3.28
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:26:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.45kit/11.5kit rate:3.0s/it remaining:3:25:43 elapsed:1:26:26 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:27:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.47kit/11.5kit rate:3.0s/it remaining:3:24:29 elapsed:1:27:27 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:28:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.49kit/11.5kit rate:3.0s/it remaining:3:24:29 elapsed:1:28:27 postfix:loss=3.16
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:29:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.51kit/11.5kit rate:3.0s/it remaining:3:23:11 elapsed:1:29:28 postfix:loss=3.25
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 7529.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 7529 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 for step 7529
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:24,209:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:24,209:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:24,209:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:24 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:25,227:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:25 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:27,649:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 for step 7529
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:30:27,662:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.53kit/11.5kit rate:3.4s/it remaining:3:44:00 elapsed:1:30:31 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:30:30 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7331 in 3.16 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:31:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.55kit/11.5kit rate:3.1s/it remaining:3:22:46 elapsed:1:31:31 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:32:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.57kit/11.5kit rate:3.0s/it remaining:3:19:39 elapsed:1:32:33 postfix:loss=3.16
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:33:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.59kit/11.5kit rate:3.0s/it remaining:3:19:06 elapsed:1:33:34 postfix:loss=3.22
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:34:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.61kit/11.5kit rate:3.0s/it remaining:3:17:32 elapsed:1:34:35 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:35:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.63kit/11.5kit rate:3.0s/it remaining:3:16:33 elapsed:1:35:35 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:36:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.65kit/11.5kit rate:3.0s/it remaining:3:16:18 elapsed:1:36:36 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:37:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.67kit/11.5kit rate:3.0s/it remaining:3:14:33 elapsed:1:37:37 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:38:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.69kit/11.5kit rate:3.1s/it remaining:3:15:13 elapsed:1:38:38 postfix:loss=3.15
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:39:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.71kit/11.5kit rate:3.0s/it remaining:3:12:46 elapsed:1:39:39 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 7726.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 7726 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 for step 7726
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:26,034:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:26,034:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:26,034:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:26,852:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:26 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:29,635:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 for step 7726
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:40:29,650:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:33 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7529 in 3.36 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:40:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.73kit/11.5kit rate:3.1s/it remaining:3:16:53 elapsed:1:40:41 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:41:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.75kit/11.5kit rate:3.1s/it remaining:3:12:32 elapsed:1:41:43 postfix:loss=3.16
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:42:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.77kit/11.5kit rate:3.0s/it remaining:3:09:24 elapsed:1:42:43 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:43:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.79kit/11.5kit rate:3.0s/it remaining:3:08:10 elapsed:1:43:44 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:44:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.81kit/11.5kit rate:3.1s/it remaining:3:12:11 elapsed:1:44:45 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:45:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.83kit/11.5kit rate:3.0s/it remaining:3:06:22 elapsed:1:45:46 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:46:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.85kit/11.5kit rate:3.1s/it remaining:3:12:34 elapsed:1:46:47 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:47:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.87kit/11.5kit rate:3.1s/it remaining:3:09:56 elapsed:1:47:48 postfix:loss=3.26
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:48:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.89kit/11.5kit rate:3.0s/it remaining:3:03:12 elapsed:1:48:49 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:49:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.91kit/11.5kit rate:3.1s/it remaining:3:04:32 elapsed:1:49:50 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 7923.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 7923 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 for step 7923
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:27,333:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:27,333:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:27,333:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:27 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:28,182:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:30,885:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 for step 7923
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 18:50:30,898:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:30 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:33 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7726 in 3.01 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:50:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.93kit/11.5kit rate:3.1s/it remaining:3:03:15 elapsed:1:50:52 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:51:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.95kit/11.5kit rate:3.0s/it remaining:3:00:45 elapsed:1:51:53 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:52:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.97kit/11.5kit rate:3.0s/it remaining:3:00:14 elapsed:1:52:54 postfix:loss=3.25
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:53:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 7.99kit/11.5kit rate:3.0s/it remaining:2:58:22 elapsed:1:53:55 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:54:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.01kit/11.5kit rate:3.0s/it remaining:2:57:49 elapsed:1:54:55 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:55:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.03kit/11.5kit rate:3.0s/it remaining:2:56:35 elapsed:1:55:56 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:56:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.05kit/11.5kit rate:3.0s/it remaining:2:55:27 elapsed:1:56:57 postfix:loss=3.22
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:57:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.07kit/11.5kit rate:3.0s/it remaining:2:54:31 elapsed:1:57:58 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:58:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.09kit/11.5kit rate:3.0s/it remaining:2:53:18 elapsed:1:58:59 postfix:loss=3.14
+[36m(train_lm_task pid=230391)[0m 2026-08-11T18:59:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.11kit/11.5kit rate:3.0s/it remaining:2:52:21 elapsed:2:00:00 postfix:loss=3.24
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 8120.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 8120 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 for step 8120
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:28,443:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:28,443:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:28,444:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:28 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:29,239:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:29 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:31,802:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 for step 8120
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:00:31,815:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:31 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:00:34 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-7923 in 2.96 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:01:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.13kit/11.5kit rate:3.2s/it remaining:3:00:53 elapsed:2:01:02 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:02:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.15kit/11.5kit rate:3.0s/it remaining:2:50:58 elapsed:2:02:03 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:03:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.17kit/11.5kit rate:3.1s/it remaining:2:51:33 elapsed:2:03:04 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:04:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.19kit/11.5kit rate:3.0s/it remaining:2:48:11 elapsed:2:04:05 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:05:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.21kit/11.5kit rate:3.0s/it remaining:2:47:13 elapsed:2:05:06 postfix:loss=3.21
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:06:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.23kit/11.5kit rate:3.0s/it remaining:2:46:29 elapsed:2:06:07 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:07:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.25kit/11.5kit rate:3.0s/it remaining:2:45:28 elapsed:2:07:08 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:08:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.27kit/11.5kit rate:3.0s/it remaining:2:44:25 elapsed:2:08:08 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:09:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.29kit/11.5kit rate:3.0s/it remaining:2:43:40 elapsed:2:09:09 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.31kit/11.5kit rate:3.0s/it remaining:2:42:26 elapsed:2:10:10 postfix:loss=3.15
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 8318.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 8318 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 for step 8318
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:32,278:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:32,278:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:32,278:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:32 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:33,049:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:33 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:35,554:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 for step 8318
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:10:35,566:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:10:38 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8120 in 2.87 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:11:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.33kit/11.5kit rate:3.2s/it remaining:2:48:05 elapsed:2:11:13 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:12:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.35kit/11.5kit rate:3.0s/it remaining:2:40:01 elapsed:2:12:13 postfix:loss=3.17
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:13:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.37kit/11.5kit rate:3.0s/it remaining:2:39:17 elapsed:2:13:15 postfix:loss=3.19
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:14:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.39kit/11.5kit rate:3.1s/it remaining:2:39:47 elapsed:2:14:16 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:15:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.41kit/11.5kit rate:3.0s/it remaining:2:36:55 elapsed:2:15:16 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:16:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.43kit/11.5kit rate:3.0s/it remaining:2:36:24 elapsed:2:16:17 postfix:loss=3.23
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:17:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.45kit/11.5kit rate:3.0s/it remaining:2:35:27 elapsed:2:17:18 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:18:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.47kit/11.5kit rate:3.0s/it remaining:2:34:02 elapsed:2:18:19 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:19:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.49kit/11.5kit rate:3.0s/it remaining:2:33:13 elapsed:2:19:20 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.51kit/11.5kit rate:3.0s/it remaining:2:32:07 elapsed:2:20:20 postfix:loss=3.12
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:33 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 8515.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 8515 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 for step 8515
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:34,031:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:34,031:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:34,031:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:34,526:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:37,180:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 for step 8515
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:20:37,193:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:20:40 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8318 in 2.94 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:21:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.53kit/11.5kit rate:3.0s/it remaining:2:31:12 elapsed:2:21:22 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:22:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.55kit/11.5kit rate:3.1s/it remaining:2:32:07 elapsed:2:22:24 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:23:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.57kit/11.5kit rate:3.0s/it remaining:2:29:09 elapsed:2:23:24 postfix:loss=2.99
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:24:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.59kit/11.5kit rate:3.0s/it remaining:2:28:18 elapsed:2:24:26 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:25:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.61kit/11.5kit rate:3.1s/it remaining:2:29:48 elapsed:2:25:27 postfix:loss=3.14
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:26:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.63kit/11.5kit rate:3.0s/it remaining:2:25:52 elapsed:2:26:28 postfix:loss=3.14
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:27:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.65kit/11.5kit rate:3.0s/it remaining:2:25:05 elapsed:2:27:28 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:28:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.67kit/11.5kit rate:3.0s/it remaining:2:23:48 elapsed:2:28:29 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:29:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.69kit/11.5kit rate:3.0s/it remaining:2:22:55 elapsed:2:29:30 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.71kit/11.5kit rate:3.0s/it remaining:2:22:10 elapsed:2:30:31 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 8712.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 8712 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 for step 8712
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:34,895:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:34,895:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:34,896:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:34 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:35,277:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:38,224:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 for step 8712
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:30:38,238:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:30:41 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8515 in 3.04 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:31:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.73kit/11.5kit rate:3.1s/it remaining:2:21:56 elapsed:2:31:33 postfix:loss=3.15
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:32:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.75kit/11.5kit rate:3.0s/it remaining:2:19:55 elapsed:2:32:33 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:33:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.77kit/11.5kit rate:3.2s/it remaining:2:25:35 elapsed:2:33:34 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:34:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.79kit/11.5kit rate:3.0s/it remaining:2:17:44 elapsed:2:34:35 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:35:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.81kit/11.5kit rate:3.0s/it remaining:2:17:39 elapsed:2:35:37 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:36:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.83kit/11.5kit rate:3.0s/it remaining:2:15:46 elapsed:2:36:37 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:37:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.85kit/11.5kit rate:3.0s/it remaining:2:14:53 elapsed:2:37:38 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:38:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.87kit/11.5kit rate:3.0s/it remaining:2:14:02 elapsed:2:38:39 postfix:loss=3.01
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:39:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.89kit/11.5kit rate:3.0s/it remaining:2:13:28 elapsed:2:39:40 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 8909.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 8909 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 for step 8909
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:35,508:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:35,508:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:35,508:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:35 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:36,238:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:39,112:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 for step 8909
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:40:39,126:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.91kit/11.5kit rate:3.3s/it remaining:2:22:19 elapsed:2:40:42 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:40:42 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8712 in 2.99 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:41:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.93kit/11.5kit rate:3.0s/it remaining:2:11:23 elapsed:2:41:42 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:42:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.95kit/11.5kit rate:3.1s/it remaining:2:11:42 elapsed:2:42:43 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:43:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.97kit/11.5kit rate:3.0s/it remaining:2:08:55 elapsed:2:43:44 postfix:loss=3.18
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:44:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 8.99kit/11.5kit rate:3.0s/it remaining:2:07:51 elapsed:2:44:45 postfix:loss=3.16
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:45:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.01kit/11.5kit rate:3.0s/it remaining:2:06:52 elapsed:2:45:46 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:46:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.03kit/11.5kit rate:3.1s/it remaining:2:07:19 elapsed:2:46:48 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:47:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.05kit/11.5kit rate:3.0s/it remaining:2:04:46 elapsed:2:47:48 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:48:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.07kit/11.5kit rate:3.1s/it remaining:2:06:23 elapsed:2:48:49 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:49:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.09kit/11.5kit rate:3.0s/it remaining:2:03:15 elapsed:2:49:50 postfix:loss=2.98
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 9106.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 9106 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 for step 9106
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:36,313:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:36,313:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:36,313:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:36 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:37,025:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:39,682:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 for step 9106
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 19:50:39,696:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:42 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-8909 in 2.96 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:50:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.11kit/11.5kit rate:3.1s/it remaining:2:04:56 elapsed:2:50:51 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:51:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.13kit/11.5kit rate:3.0s/it remaining:2:00:44 elapsed:2:51:52 postfix:loss=3.14
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:52:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.15kit/11.5kit rate:3.0s/it remaining:1:59:41 elapsed:2:52:53 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:53:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.17kit/11.5kit rate:3.0s/it remaining:1:58:38 elapsed:2:53:54 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:54:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.19kit/11.5kit rate:3.1s/it remaining:1:59:10 elapsed:2:54:55 postfix:loss=3.2
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:55:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.21kit/11.5kit rate:3.0s/it remaining:1:56:44 elapsed:2:55:56 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:56:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.23kit/11.5kit rate:3.0s/it remaining:1:55:48 elapsed:2:56:57 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:57:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.25kit/11.5kit rate:3.2s/it remaining:2:00:26 elapsed:2:57:58 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:58:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.27kit/11.5kit rate:3.0s/it remaining:1:53:42 elapsed:2:58:59 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T19:59:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.29kit/11.5kit rate:3.0s/it remaining:1:52:41 elapsed:3:00:00 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 9303.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 9303 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 for step 9303
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:37,394:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:37,395:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:37,395:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:37 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:38,422:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:38 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:40,657:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 for step 9303
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:00:40,671:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:43 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9106 in 2.96 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:00:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.31kit/11.5kit rate:3.1s/it remaining:1:53:12 elapsed:3:01:02 postfix:loss=2.95
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:02:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.33kit/11.5kit rate:3.0s/it remaining:1:50:57 elapsed:3:02:03 postfix:loss=3.06
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:03:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.35kit/11.5kit rate:3.1s/it remaining:1:51:26 elapsed:3:03:05 postfix:loss=3.01
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:04:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.37kit/11.5kit rate:3.0s/it remaining:1:48:32 elapsed:3:04:06 postfix:loss=3.02
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:05:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.39kit/11.5kit rate:3.0s/it remaining:1:47:47 elapsed:3:05:06 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:06:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.41kit/11.5kit rate:3.0s/it remaining:1:47:00 elapsed:3:06:07 postfix:loss=3.13
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:07:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.43kit/11.5kit rate:3.0s/it remaining:1:45:52 elapsed:3:07:08 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:08:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.45kit/11.5kit rate:3.0s/it remaining:1:44:51 elapsed:3:08:09 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:09:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.47kit/11.5kit rate:3.0s/it remaining:1:43:31 elapsed:3:09:10 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.49kit/11.5kit rate:3.0s/it remaining:1:42:31 elapsed:3:10:10 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 9500.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 9500 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 for step 9500
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:39,084:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:39,084:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:39,085:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:40,040:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:42,773:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 for step 9500
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:10:42,786:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:10:46 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9303 in 3.33 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:11:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.51kit/11.5kit rate:3.0s/it remaining:1:42:03 elapsed:3:11:13 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:12:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.53kit/11.5kit rate:3.1s/it remaining:1:42:17 elapsed:3:12:14 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:13:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.55kit/11.5kit rate:3.0s/it remaining:1:39:25 elapsed:3:13:15 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:14:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.57kit/11.5kit rate:3.2s/it remaining:1:43:36 elapsed:3:14:16 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:15:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.59kit/11.5kit rate:3.0s/it remaining:1:37:24 elapsed:3:15:17 postfix:loss=3.09
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:16:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.61kit/11.5kit rate:3.0s/it remaining:1:37:00 elapsed:3:16:18 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:17:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.63kit/11.5kit rate:3.0s/it remaining:1:35:42 elapsed:3:17:19 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:18:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.65kit/11.5kit rate:3.0s/it remaining:1:34:29 elapsed:3:18:20 postfix:loss=3.12
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:19:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.67kit/11.5kit rate:3.0s/it remaining:1:33:33 elapsed:3:19:20 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.69kit/11.5kit rate:3.0s/it remaining:1:32:28 elapsed:3:20:21 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 9697.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 9697 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 for step 9697
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:40,061:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:40,061:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:40,061:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:40,881:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:40 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:43,503:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 for step 9697
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:20:43,517:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:43 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:20:46 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9500 in 3.20 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:21:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.71kit/11.5kit rate:3.1s/it remaining:1:34:36 elapsed:3:21:23 postfix:loss=3.02
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:22:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.73kit/11.5kit rate:3.0s/it remaining:1:30:40 elapsed:3:22:24 postfix:loss=3.06
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:23:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.75kit/11.5kit rate:3.0s/it remaining:1:29:19 elapsed:3:23:25 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:24:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.77kit/11.5kit rate:3.1s/it remaining:1:28:58 elapsed:3:24:27 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:25:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.79kit/11.5kit rate:3.0s/it remaining:1:27:29 elapsed:3:25:28 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:26:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.81kit/11.5kit rate:3.1s/it remaining:1:26:55 elapsed:3:26:29 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:27:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.83kit/11.5kit rate:3.0s/it remaining:1:25:20 elapsed:3:27:30 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:28:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.85kit/11.5kit rate:3.0s/it remaining:1:24:18 elapsed:3:28:31 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:29:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.87kit/11.5kit rate:3.0s/it remaining:1:23:19 elapsed:3:29:31 postfix:loss=3.06
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.89kit/11.5kit rate:3.1s/it remaining:1:23:56 elapsed:3:30:32 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 9894.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 9894 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 for step 9894
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:42,067:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:42,067:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:42,067:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:42,382:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:42 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:45,671:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 for step 9894
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:30:45,686:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:30:49 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9697 in 3.35 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:31:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.91kit/11.5kit rate:3.0s/it remaining:1:21:22 elapsed:3:31:34 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:32:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.93kit/11.5kit rate:3.0s/it remaining:1:20:27 elapsed:3:32:34 postfix:loss=2.99
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:33:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.95kit/11.5kit rate:3.0s/it remaining:1:19:12 elapsed:3:33:35 postfix:loss=3.11
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:34:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.97kit/11.5kit rate:3.0s/it remaining:1:18:20 elapsed:3:34:36 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:35:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 9.99kit/11.5kit rate:3.2s/it remaining:1:20:37 elapsed:3:35:37 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - levanter.checkpoint - checkpoint.py:207 - INFO :: Saving checkpoint at step 10000.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 10000 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10000
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10000 for step 10000
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:05,306:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:05,306:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:05,306:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:05 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:06,077:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:06 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:06 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:671 - INFO :: Saving HF-compatible checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/hf/step-10000
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:06 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:685 - INFO :: Saving tokenizer
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:08,940:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10000 for step 10000
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:36:08,954:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:15 - 0 - levanter.compat.hf_checkpoints - hf_checkpoints.py:767 - INFO :: Finished saving HF-compatible checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/hf/step-10000
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:16 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-9894 in 7.09 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:36:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.0kit/11.5kit rate:3.4s/it remaining:1:26:03 elapsed:3:36:40 postfix:loss=3.06
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:37:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.0kit/11.5kit rate:3.0s/it remaining:1:15:35 elapsed:3:37:41 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:38:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.0kit/11.5kit rate:3.0s/it remaining:1:14:25 elapsed:3:38:42 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:39:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.1kit/11.5kit rate:3.0s/it remaining:1:13:31 elapsed:3:39:42 postfix:loss=3.05
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:40:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.1kit/11.5kit rate:3.0s/it remaining:1:12:46 elapsed:3:40:44 postfix:loss=3.08
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:41:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.1kit/11.5kit rate:3.0s/it remaining:1:11:16 elapsed:3:41:45 postfix:loss=3.1
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:42:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.1kit/11.5kit rate:3.0s/it remaining:1:10:23 elapsed:3:42:46 postfix:loss=3.01
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:43:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.1kit/11.5kit rate:3.0s/it remaining:1:09:24 elapsed:3:43:46 postfix:loss=2.95
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:44:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.2kit/11.5kit rate:3.0s/it remaining:1:08:22 elapsed:3:44:48 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:45:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.2kit/11.5kit rate:3.0s/it remaining:1:07:14 elapsed:3:45:49 postfix:loss=2.94
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 10194.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 10194 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 for step 10194
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:07,644:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:07,644:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:07,644:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:07 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:08,376:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:08 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:10,725:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:10 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:10 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 for step 10194
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:46:10,733:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:10 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:46:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.2kit/11.5kit rate:3.0s/it remaining:1:06:20 elapsed:3:46:50 postfix:loss=3.07
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:47:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.2kit/11.5kit rate:3.0s/it remaining:1:05:23 elapsed:3:47:51 postfix:loss=2.95
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:48:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.2kit/11.5kit rate:3.1s/it remaining:1:04:42 elapsed:3:48:52 postfix:loss=2.99
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:49:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.3kit/11.5kit rate:3.1s/it remaining:1:04:15 elapsed:3:49:53 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:50:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.3kit/11.5kit rate:3.0s/it remaining:1:02:08 elapsed:3:50:54 postfix:loss=3.01
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:51:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.3kit/11.5kit rate:3.0s/it remaining:1:01:20 elapsed:3:51:55 postfix:loss=2.96
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:52:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.3kit/11.5kit rate:3.0s/it remaining:1:00:13 elapsed:3:52:56 postfix:loss=3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:53:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.3kit/11.5kit rate:3.1s/it remaining:1:01:19 elapsed:3:53:57 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:54:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.4kit/11.5kit rate:3.0s/it remaining:58:16 elapsed:3:54:58 postfix:loss=3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:55:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.4kit/11.5kit rate:3.0s/it remaining:57:13 elapsed:3:55:59 postfix:loss=3.03
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:08 - 0 - levanter.checkpoint - checkpoint.py:209 - INFO :: Saving temporary checkpoint at step 10391.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:08 - 0 - levanter.checkpoint - checkpoint.py:284 - INFO :: Saving checkpoint at step 10391 to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10391
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:09 - 0 - levanter.checkpoint - checkpoint.py:372 - INFO :: Saving checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10391 for step 10391
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:09,018:jax.experimental.array_serialization.serialization:635: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:635 - INFO :: Waiting for previous serialization to finish.
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:09,018:jax.experimental.array_serialization.serialization:583: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:583 - INFO :: Thread joined successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:09,018:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:09,762:jax.experimental.array_serialization.serialization:528: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:09 - 0 - jax.experimental.array_serialization.serialization - serialization.py:528 - INFO :: Starting commit to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:12,621:jax.experimental.array_serialization.serialization:533: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:533 - INFO :: Finished committing to storage layer by process: 0
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - levanter.checkpoint - checkpoint.py:380 - INFO :: Saved checkpoint to /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10391 for step 10391
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - levanter.checkpoint - checkpoint.py:227 - INFO :: Deleting old temporary checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 after saving new checkpoint.
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - levanter.checkpoint - checkpoint.py:259 - INFO :: Removing checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194
+[36m(train_lm_task pid=230391)[0m INFO:2026-08-11 20:56:12,635:jax.experimental.array_serialization.serialization:548: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - levanter.checkpoint - checkpoint.py:267 - INFO :: Deleting old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:12 - 0 - jax.experimental.array_serialization.serialization - serialization.py:548 - INFO :: on_commit_callback successfully ran!
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:15 - 0 - levanter.checkpoint - checkpoint.py:271 - INFO :: Deleted old checkpoint /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 from /lpai/marin/training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-10194 in 3.12 seconds
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:56:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.4kit/11.5kit rate:3.0s/it remaining:56:24 elapsed:3:57:01 postfix:loss=2.9
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:57:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.4kit/11.5kit rate:3.0s/it remaining:55:09 elapsed:3:58:02 postfix:loss=3
+[36m(train_lm_task pid=230391)[0m 2026-08-11T20:59:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.4kit/11.5kit rate:3.0s/it remaining:54:06 elapsed:3:59:03 postfix:loss=2.97
+[36m(train_lm_task pid=230391)[0m 2026-08-11T21:00:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.5kit/11.5kit rate:3.1s/it remaining:55:00 elapsed:4:00:04 postfix:loss=3.04
+[36m(train_lm_task pid=230391)[0m 2026-08-11T21:01:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:train 10.5kit/11.5kit rate:3.0s/it remaining:52:09 elapsed:4:01:05 postfix:loss=2.97

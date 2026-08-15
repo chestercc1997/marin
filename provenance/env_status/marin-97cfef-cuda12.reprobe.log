@@ -1,0 +1,1158 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (zh_CN.UTF-8)
+{
+  "state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+  "provenance_file_count": 6,
+  "direct_url_count": 3,
+  "prohibited_reference_count": 0,
+  "failures": []
+}
+{
+  "checks": [
+    {
+      "actual": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "expected": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "name": "official_commit",
+      "ok": true
+    },
+    {
+      "actual": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "expected": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "name": "contract_source_commit",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": 3.8,
+        "proofpile_2": 0.055,
+        "starcoderdata": 0.25
+      },
+      "expected": {
+        "dclm_baseline": 3.8,
+        "proofpile_2": 0.055,
+        "starcoderdata": 0.25
+      },
+      "name": "data_mixture_weights",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": "a3b142c",
+        "proofpile_2": "901a927",
+        "starcoderdata": "9fc30b5"
+      },
+      "expected": {
+        "dclm_baseline": "a3b142c",
+        "proofpile_2": "901a927",
+        "starcoderdata": "9fc30b5"
+      },
+      "name": "data_revisions",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+        "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+        "starcoderdata": "tokenized/starcoderdata-12f018/"
+      },
+      "expected": {
+        "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+        "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+        "starcoderdata": "tokenized/starcoderdata-12f018/"
+      },
+      "name": "tokenized_paths",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 512,
+        "intermediate_dim": 2048,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 512,
+        "intermediate_dim": 2048,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "130m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 134217728,
+      "expected": 134217728,
+      "name": "130m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 2684354560,
+      "expected": 2684354560,
+      "name": "130m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 5120,
+      "expected": 5120,
+      "name": "130m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.008,
+      "expected": 0.008,
+      "name": "130m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.1,
+      "expected": 0.1,
+      "name": "130m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-20,
+      "expected": 1e-20,
+      "name": "130m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 2000,
+      "expected": 2000,
+      "name": "130m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 128,
+      "expected": 128,
+      "name": "130m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "130m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "130m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "130m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "130m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "130m.min_lr_ratio",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 768,
+        "intermediate_dim": 3072,
+        "num_heads": 12,
+        "num_kv_heads": 12,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 768,
+        "intermediate_dim": 3072,
+        "num_heads": 12,
+        "num_kv_heads": 12,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "300m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 301989888,
+      "expected": 301989888,
+      "name": "300m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 6039797760,
+      "expected": 6039797760,
+      "name": "300m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 11520,
+      "expected": 11520,
+      "name": "300m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.008,
+      "expected": 0.008,
+      "name": "300m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.1,
+      "expected": 0.1,
+      "name": "300m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-10,
+      "expected": 1e-10,
+      "name": "300m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 2000,
+      "expected": 2000,
+      "name": "300m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 128,
+      "expected": 128,
+      "name": "300m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "300m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "300m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "300m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "300m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "300m.min_lr_ratio",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 1024,
+        "intermediate_dim": 4096,
+        "num_heads": 16,
+        "num_kv_heads": 16,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 1024,
+        "intermediate_dim": 4096,
+        "num_heads": 16,
+        "num_kv_heads": 16,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "520m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 536870912,
+      "expected": 536870912,
+      "name": "520m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 10737418240,
+      "expected": 10737418240,
+      "name": "520m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 10240,
+      "expected": 10240,
+      "name": "520m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.004,
+      "expected": 0.004,
+      "name": "520m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "520m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-10,
+      "expected": 1e-10,
+      "name": "520m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 1000,
+      "expected": 1000,
+      "name": "520m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 256,
+      "expected": 256,
+      "name": "520m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "520m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "520m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "520m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "520m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "520m.min_lr_ratio",
+      "ok": true
+    }
+  ],
+  "contract": "/lpai/marin/training/recipes/OFFICIAL_1X_CONTRACTS.json",
+  "launcher_import_audit": {
+    "import_time_wandb_api": true,
+    "ok": false,
+    "policy": "Do not mutate the pinned source export. Use a documented compatibility overlay before launch.",
+    "utils_simp_symbol_wiring": {
+      "approximate": false,
+      "check_baseline_run": false,
+      "create_configs": false,
+      "grab_best_run": false
+    },
+    "utils_symbol_wiring": {
+      "config_to_train_config": true,
+      "make_sweep_steps": true
+    }
+  },
+  "optimizer_result_files": {
+    "130m": "experiments/optimizer_sweep/Analysis/Results/adamw/130m/1/result.json",
+    "300m": "experiments/optimizer_sweep/Analysis/Results/adamw/300m/1/result.json",
+    "520m": "experiments/optimizer_sweep/Analysis/Results/adamw/520m/1/result.json"
+  },
+  "source_files_sha256": {
+    "experiments/dclm/tokenize_dclm.py": "b68395dd9433c1a648fd4b41767d85d19cb917963295da765ab3b22464e2c4ea",
+    "experiments/pretraining_datasets.py": "7232b6808578f0010a4b154a91b4da2cb1e28d9cbcc60b51c6da68a37d96b801",
+    "marin/optimizer_sweep/models.py": "eb19e75dbfe662cbc1cb4e3c2dda7f6d50cbae173f2f4fefcb396068e2e5192f",
+    "marin/optimizer_sweep/template.py": "bc87dfe8c6cb0dcfc78dce91e0ed9a1110db1b26377771aa6f717f716d4dd97a",
+    "marin/optimizer_sweep/utils.py": "b6acd36b0a69d4166dc5dedad55f2c7be31003d69fd325e7bc450f56866dc24e",
+    "marin/optimizer_sweep/utils_simp.py": "50fd918e1201cf0aefc0fd138f57a8f247b8c64bbe438abe9a8c0e73a597cc53"
+  },
+  "source_root": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c",
+  "source_tokenized_paths": {
+    "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+    "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+    "starcoderdata": "tokenized/starcoderdata-12f018/"
+  },
+  "state": "READY_CONTRACT_ONLY",
+  "strict_contract_ok": true,
+  "training_ready": false,
+  "training_ready_reason": "Training-data and runtime gates are separate and must also pass."
+}
+{
+  "checks": [
+    {
+      "actual": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "expected": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "name": "official_commit",
+      "ok": true
+    },
+    {
+      "actual": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "expected": "97cfef3590679c41908f5b9432d853b0228aac8c",
+      "name": "contract_source_commit",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": 3.8,
+        "proofpile_2": 0.055,
+        "starcoderdata": 0.25
+      },
+      "expected": {
+        "dclm_baseline": 3.8,
+        "proofpile_2": 0.055,
+        "starcoderdata": 0.25
+      },
+      "name": "data_mixture_weights",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": "a3b142c",
+        "proofpile_2": "901a927",
+        "starcoderdata": "9fc30b5"
+      },
+      "expected": {
+        "dclm_baseline": "a3b142c",
+        "proofpile_2": "901a927",
+        "starcoderdata": "9fc30b5"
+      },
+      "name": "data_revisions",
+      "ok": true
+    },
+    {
+      "actual": {
+        "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+        "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+        "starcoderdata": "tokenized/starcoderdata-12f018/"
+      },
+      "expected": {
+        "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+        "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+        "starcoderdata": "tokenized/starcoderdata-12f018/"
+      },
+      "name": "tokenized_paths",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 512,
+        "intermediate_dim": 2048,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 512,
+        "intermediate_dim": 2048,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "130m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 134217728,
+      "expected": 134217728,
+      "name": "130m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 2684354560,
+      "expected": 2684354560,
+      "name": "130m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 5120,
+      "expected": 5120,
+      "name": "130m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.008,
+      "expected": 0.008,
+      "name": "130m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.1,
+      "expected": 0.1,
+      "name": "130m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-20,
+      "expected": 1e-20,
+      "name": "130m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 2000,
+      "expected": 2000,
+      "name": "130m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 128,
+      "expected": 128,
+      "name": "130m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "130m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "130m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "130m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "130m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "130m.min_lr_ratio",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 768,
+        "intermediate_dim": 3072,
+        "num_heads": 12,
+        "num_kv_heads": 12,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 768,
+        "intermediate_dim": 3072,
+        "num_heads": 12,
+        "num_kv_heads": 12,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "300m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 301989888,
+      "expected": 301989888,
+      "name": "300m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 6039797760,
+      "expected": 6039797760,
+      "name": "300m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 11520,
+      "expected": 11520,
+      "name": "300m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.008,
+      "expected": 0.008,
+      "name": "300m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.1,
+      "expected": 0.1,
+      "name": "300m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-10,
+      "expected": 1e-10,
+      "name": "300m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 2000,
+      "expected": 2000,
+      "name": "300m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 128,
+      "expected": 128,
+      "name": "300m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "300m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "300m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "300m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "300m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "300m.min_lr_ratio",
+      "ok": true
+    },
+    {
+      "actual": {
+        "hidden_dim": 1024,
+        "intermediate_dim": 4096,
+        "num_heads": 16,
+        "num_kv_heads": 16,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "expected": {
+        "hidden_dim": 1024,
+        "intermediate_dim": 4096,
+        "num_heads": 16,
+        "num_kv_heads": 16,
+        "num_layers": 32,
+        "seq_len": 4096
+      },
+      "name": "520m.architecture",
+      "ok": true
+    },
+    {
+      "actual": 536870912,
+      "expected": 536870912,
+      "name": "520m.core_parameters",
+      "ok": true
+    },
+    {
+      "actual": 10737418240,
+      "expected": 10737418240,
+      "name": "520m.token_budget",
+      "ok": true
+    },
+    {
+      "actual": 10240,
+      "expected": 10240,
+      "name": "520m.total_steps",
+      "ok": true
+    },
+    {
+      "actual": 0.004,
+      "expected": 0.004,
+      "name": "520m.learning_rate",
+      "ok": true
+    },
+    {
+      "actual": 0.2,
+      "expected": 0.2,
+      "name": "520m.weight_decay",
+      "ok": true
+    },
+    {
+      "actual": 1e-10,
+      "expected": 1e-10,
+      "name": "520m.epsilon",
+      "ok": true
+    },
+    {
+      "actual": 1000,
+      "expected": 1000,
+      "name": "520m.warmup",
+      "ok": true
+    },
+    {
+      "actual": 256,
+      "expected": 256,
+      "name": "520m.train_batch_size",
+      "ok": true
+    },
+    {
+      "actual": 0.9,
+      "expected": 0.9,
+      "name": "520m.beta1",
+      "ok": true
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.98,
+      "name": "520m.beta2",
+      "ok": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "520m.max_grad_norm",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "520m.nesterov",
+      "ok": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "520m.min_lr_ratio",
+      "ok": true
+    }
+  ],
+  "contract": "/lpai/marin/training/recipes/OFFICIAL_1X_CONTRACTS.json",
+  "launcher_import_audit": {
+    "import_time_wandb_api": false,
+    "ok": true,
+    "policy": "Do not mutate the pinned source export. Use a documented compatibility overlay before launch.",
+    "utils_simp_symbol_wiring": {
+      "approximate": true,
+      "check_baseline_run": true,
+      "create_configs": true,
+      "grab_best_run": true
+    },
+    "utils_symbol_wiring": {
+      "config_to_train_config": true,
+      "make_sweep_steps": true
+    }
+  },
+  "optimizer_result_files": {
+    "130m": "experiments/optimizer_sweep/Analysis/Results/adamw/130m/1/result.json",
+    "300m": "experiments/optimizer_sweep/Analysis/Results/adamw/300m/1/result.json",
+    "520m": "experiments/optimizer_sweep/Analysis/Results/adamw/520m/1/result.json"
+  },
+  "source_files_sha256": {
+    "experiments/dclm/tokenize_dclm.py": "b68395dd9433c1a648fd4b41767d85d19cb917963295da765ab3b22464e2c4ea",
+    "experiments/pretraining_datasets.py": "7232b6808578f0010a4b154a91b4da2cb1e28d9cbcc60b51c6da68a37d96b801",
+    "marin/optimizer_sweep/models.py": "eb19e75dbfe662cbc1cb4e3c2dda7f6d50cbae173f2f4fefcb396068e2e5192f",
+    "marin/optimizer_sweep/template.py": "23da3641e43b5a9b1fd9028ca9e9e936704bcf9dc199793a2330ca0d94ccbff4",
+    "marin/optimizer_sweep/utils.py": "e10d28dd8d0c0e4770ab979321fb512669f9b531175e482a779ab4c85804a5a7",
+    "marin/optimizer_sweep/utils_simp.py": "50fd918e1201cf0aefc0fd138f57a8f247b8c64bbe438abe9a8c0e73a597cc53"
+  },
+  "source_root": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
+  "source_tokenized_paths": {
+    "dclm_baseline": "tokenized/dclm_baseline-0206f1/",
+    "proofpile_2": "tokenized/proofpile_2-4a35c7/",
+    "starcoderdata": "tokenized/starcoderdata-12f018/"
+  },
+  "state": "READY_CONTRACT_ONLY",
+  "strict_contract_ok": true,
+  "training_ready": false,
+  "training_ready_reason": "Training-data and runtime gates are separate and must also pass."
+}
+{
+  "embedded_evaluation_technical_ready": false,
+  "environment_ready": true,
+  "generated": [
+    {
+      "model_size": "130m",
+      "path": "/lpai/marin/training/recipes/official_1x_gpu4/130m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    },
+    {
+      "model_size": "300m",
+      "path": "/lpai/marin/training/recipes/official_1x_gpu4/300m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    },
+    {
+      "model_size": "520m",
+      "path": "/lpai/marin/training/recipes/official_1x_gpu4/520m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    }
+  ],
+  "input_gate_ready": false,
+  "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+  "launch_authorized": true,
+  "model_evaluation_authorized": false,
+  "state": "READY",
+  "strict_recipe_technical_ready": false,
+  "strict_training_allowed": false,
+  "training_authorization": "/lpai/marin/training/authorizations/TRAIN_130_300_520_20260810.json"
+}
+{
+  "checked_at_utc": "2026-08-10T14:58:09+00:00",
+  "executor_dry_run_required_before_each_model": true,
+  "failures": [],
+  "files": {
+    "official_executor": {
+      "path": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/execution/executor.py",
+      "sha256": "d81806d087d4f5c10dc057c56745f432fc34855a722b4cd9ab4612eebf67c8d9"
+    },
+    "official_training_impl": {
+      "path": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/training/training.py",
+      "sha256": "e0f750ae16ac6cd7f93a6fdbf8dc656d2ba3208dc5e527617deeb464dabd1996"
+    },
+    "paloma_tokenization_entrypoint": {
+      "missing_invariants": [],
+      "path": "/lpai/marin/training/tools/run_native_paloma_tokenization.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"PYTHONPATH\"] = str(RUNTIME_SOURCE)",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "dataclasses.replace(step, pip_dependency_groups=None)",
+        "ExecutorMainConfig(",
+        "description=\"Native Marin tokenization of the official 16-subset Paloma validation suite\""
+      ],
+      "sha256": "71f08c87509e1a7932602bc5cc4f29bec322119722ae961b9b35d45bd718da90"
+    },
+    "tmux_pipeline": {
+      "missing_invariants": [],
+      "path": "/lpai/marin/training/tools/run_marin_130_300_520_pipeline.sh",
+      "prohibited_references": [],
+      "required_invariants": [
+        "for model in 130m 300m 520m; do",
+        "--model-size \"$model\" --executor-dry-run",
+        "value.get(\"state\")==\"READY_EXECUTOR_DRY_RUN\"",
+        "value.get(\"state\")==\"EXECUTOR_RETURNED_SUCCESS\"",
+        "export CUDA_VISIBLE_DEVICES=0,1,2,3",
+        "export WANDB_MODE=offline",
+        "printf 'model_evaluation\\tDISABLED\\n'"
+      ],
+      "sha256": "93a5223b083b97cbe8544129ff5826cdee498ddd798101d59a720eab57411487"
+    },
+    "tokenization_entrypoint": {
+      "missing_invariants": [],
+      "path": "/lpai/marin/training/tools/run_native_tokenization.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"PYTHONPATH\"] = str(RUNTIME_SOURCE)",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "dataclasses.replace(step, pip_dependency_groups=None)",
+        "ExecutorMainConfig(",
+        "description=\"Native Marin tokenization of locked official 1.2B/1x subset\""
+      ],
+      "sha256": "6c11d566e56f7bff3cca0372771d2198081583e98f6dc0da6f93117f4330f212"
+    },
+    "training_entrypoint": {
+      "missing_invariants": [],
+      "path": "/lpai/marin/training/tools/run_official_1x_gpu4_train.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"CUDA_VISIBLE_DEVICES\"] = \"0,1,2,3\"",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "os.environ[\"PYTHONPATH\"] = str(SOURCE)",
+        "GpuConfig(gpu_count=4).with_env_vars(",
+        "train_step = dataclasses.replace(train_step, pip_dependency_groups=None)",
+        "dry_run=args.executor_dry_run",
+        "\"state\": \"READY_EXECUTOR_DRY_RUN\"",
+        "\"state\": \"EXECUTOR_RETURNED_SUCCESS\"",
+        "data_gate.get(\"strict_training_allowed\") is not True",
+        "environment.get(\"state\") != \"READY_INSTALLED_ENVIRONMENT_ISOLATED\"",
+        "authorization.get(\"model_evaluation_authorized\") is not False"
+      ],
+      "sha256": "589d9832824d81e085770b899849504dce1a5d35114b278bb2edfd649e963883"
+    }
+  },
+  "frozen_marin_environment_reused": "/lpai/marin/envs/marin-97cfef-cuda12",
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "model_evaluation_run": false,
+  "model_order": [
+    "130m",
+    "300m",
+    "520m"
+  ],
+  "official_executor_contract": {
+    "executor_waits_for_all_steps": true,
+    "gpu_task_uses_resource_remote_kwargs": true,
+    "local_gpu_task_waits_for_completion": true,
+    "ray_pip_runtime_is_default_when_step_declares_dependencies": true
+  },
+  "ray_step_pip_runtime_disabled": true,
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY_LOCAL_FROZEN_VENV_GPU4_CHAIN",
+  "training_run": false
+}
+{
+  "state": "IN_PROGRESS_VALID",
+  "failures": []
+}
+{
+  "active_download_partial_files": [],
+  "dclm_download_process_alive": false,
+  "dclm_download_status": {
+    "model_evaluation": "DISABLED",
+    "reason": "User selected official pinned subset sized for Marin 1.2B/1x upper bound",
+    "state": "STOPPED_BY_USER_SUBSET_POLICY",
+    "subset_contract": "/lpai/marin/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "updated_at_utc": "2026-08-10T11:53:57Z"
+  },
+  "dclm_recovery_process_alive": false,
+  "dclm_recovery_status": {
+    "model_evaluation": "DISABLED",
+    "reason": "User selected official pinned subset sized for Marin 1.2B/1x upper bound",
+    "state": "STOPPED_BY_USER_SUBSET_POLICY",
+    "subset_contract": "/lpai/marin/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "updated_at_utc": "2026-08-10T11:53:57Z"
+  },
+  "evaluation_result_entries": [],
+  "external_symlinks": [
+    {
+      "path": "envs/eval-community-d5e3391/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/eval-community-d5e3391/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-community-d5e3391/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-community-d5e3391-linked/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/eval-community-d5e3391-linked/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-community-d5e3391-linked/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-data-download/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/eval-data-download/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-data-download/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df-linked/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df-linked/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/eval-paper-0ba88df-linked/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/marin-97cfef-cuda12/bin/python",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "/platform/conda/bin/python"
+    },
+    {
+      "path": "envs/marin-97cfef-cuda12/bin/python3",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    },
+    {
+      "path": "envs/marin-97cfef-cuda12/bin/python3.12",
+      "resolved_target": "/platform/conda/bin/python3.12",
+      "target": "python"
+    }
+  ],
+  "failures": [],
+  "harness_git_heads": {
+    "code/lm-eval-0ba88df": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "code/lm-eval-d5e3391f": "d5e3391f22cde186c827674d5c3ec7c5f4fe0cab"
+  },
+  "incomplete_material_files": [],
+  "missing_required_paths": [],
+  "parsed_states": {
+    "benchmark_cache_sanitization_state": "READY_SANITIZED_METADATA_ONLY",
+    "benchmark_protocol_state": "READY_PROTOCOL_DATA_ONLY",
+    "community_main_benchmark_drift_state": "READY_NO_BENCHMARK_DRIFT",
+    "dclm_full_snapshot_stop_policy_state": "STOPPED_BY_USER_SUBSET_POLICY",
+    "dclm_local_reuse_state": "NO_REUSABLE_EXACT_OFFICIAL_RAW_SNAPSHOT",
+    "dclm_official_progress_state": "STOPPED_BY_USER_SUBSET_POLICY",
+    "downloader_recovery_test_state": "READY_OFFLINE_RECOVERY_TESTS",
+    "effective_benchmark_snapshot_content_state": "READY_20_OF_22_CONTENT_ADDRESSED",
+    "environment_lock_isolation_state": "READY_LOCK_ISOLATED",
+    "environment_state": "READY",
+    "gated_hf_local_reuse_state": "BLOCKED_AUTH",
+    "gpqa_official_download_state": "BLOCKED_AUTH",
+    "gpu4_contract_index_state": "READY",
+    "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+    "local_execution_chain_state": "READY_LOCAL_FROZEN_VENV_GPU4_CHAIN",
+    "model_asset_audit_state": "READY_CLASSIFIED",
+    "native_tokenization_plan_state": "BLOCKED_INPUTS",
+    "official_marin_gcs_access_state": "BLOCKED_OFFICIAL_ACCESS",
+    "official_raw_input_scope_state": "READY_OFFICIAL_REPOSITORY_WIDE_TRAIN_SCOPE",
+    "official_reference_checkpoints_state": "READY",
+    "official_subset_contract_state": "LOCKED_PENDING_TOKEN_COUNTS_AND_STARCODER_BYTES",
+    "official_subset_pipeline_state": "IN_PROGRESS_VALID",
+    "official_subset_verification_state": "NOT_READY",
+    "optimizer_baseline_selection_state": "READY_FINAL_BEST_CONFIG_SELECTED",
+    "paloma_official_download_state": "BLOCKED_AUTH",
+    "paper_source_state": "READY_PINNED_OFFICIAL_SOURCES",
+    "paper_task_count": 10,
+    "pinned_hf_effective_ready": 20,
+    "pinned_hf_local_reuse_state": "READY",
+    "proofpile_state": "READY",
+    "runtime_contract_state": "READY_CONTRACT_ONLY",
+    "runtime_launcher_import_ok": true,
+    "source_archive_state": "READY_EXACT_SOURCE_TREE",
+    "source_contract_state": "READY_CONTRACT_ONLY",
+    "source_launcher_import_ok": false,
+    "starcoder_local_reuse_state": "NO_REUSABLE_EXACT_OFFICIAL_RAW_SNAPSHOT",
+    "starcoder_probe_state": "ERROR",
+    "starcoder_tree_state": "READY_OFFICIAL_TREE",
+    "strict_training_allowed": false,
+    "tokenizer_equivalence_state": "READY_BEHAVIOR_EQUIVALENT",
+    "training_entrypoint_selection_state": "READY_OPTIMIZER_STUDY_ENTRYPOINT_SELECTED"
+  },
+  "present_prohibited_paths": [],
+  "prohibited_benchmark_cache_metadata": [],
+  "prohibited_external_symlinks": [],
+  "readiness_watcher_states": {
+    "after_dclm_recovery": {
+      "process_alive": false,
+      "status": {
+        "model_evaluation": "DISABLED",
+        "reason": "User selected official pinned subset sized for Marin 1.2B/1x upper bound",
+        "state": "STOPPED_BY_USER_SUBSET_POLICY",
+        "subset_contract": "/lpai/marin/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+        "updated_at_utc": "2026-08-10T11:53:57Z",
+        "watcher_version": "2"
+      }
+    },
+    "after_env_install": {
+      "process_alive": false,
+      "status": {
+        "environment_state": "READY",
+        "finished_at": "2026-08-10T14:55:39Z",
+        "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+        "model_evaluation": "DISABLED",
+        "reconciled_by": "marin_environment_reprobe",
+        "state": "REFRESH_COMPLETE",
+        "watcher_version": "2"
+      }
+    },
+    "after_env_installed_isolation": {
+      "process_alive": false,
+      "status": {
+        "environment_state": "READY",
+        "finished_at": "2026-08-10T14:55:39Z",
+        "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+        "model_evaluation": "DISABLED",
+        "reconciled_by": "marin_environment_reprobe",
+        "state": "REFRESH_COMPLETE",
+        "watcher_version": "2"
+      }
+    }
+  },
+  "root": "/lpai/marin",
+  "state": "IN_PROGRESS_ISOLATED",
+  "structural_isolation_ok": true,
+  "suspicious_material_paths": [],
+  "top_level_entries": [
+    "README.md",
+    "cache",
+    "checkpoints",
+    "code",
+    "data",
+    "docs",
+    "envs",
+    "evaluation",
+    "provenance",
+    "tmp",
+    "training"
+  ],
+  "unexpected_top_level_entries": []
+}
+{
+  "state": "IN_PROGRESS",
+  "blocking_or_missing": [
+    "starcoderdata_official_raw",
+    "native_tokenized_mixture",
+    "official_embedded_evaluation_gate",
+    "paloma_official_snapshot",
+    "gpqa_official_snapshot"
+  ],
+  "in_progress": [
+    "gated_benchmark_asset_pipeline",
+    "native_training_outputs"
+  ],
+  "pending_user_policy": [
+    "evaluation_authorization_gate"
+  ]
+}

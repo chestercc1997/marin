@@ -1,0 +1,6 @@
+state	WAITING_FOR_HF_TOKEN
+stage	authorization
+detail	Waiting for external mode-600 Hugging Face token
+updated_at_utc	2026-08-10T21:07:27Z
+tmux_session	marin_gated_eval_assets
+model_evaluation	DISABLED

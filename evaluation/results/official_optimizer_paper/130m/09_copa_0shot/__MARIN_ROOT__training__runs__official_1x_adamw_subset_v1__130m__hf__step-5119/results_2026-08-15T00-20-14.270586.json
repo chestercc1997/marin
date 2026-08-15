@@ -1,0 +1,148 @@
+{
+  "results": {
+    "copa": {
+      "alias": "copa",
+      "acc,none": 0.62,
+      "acc_stderr,none": 0.04878317312145634,
+      "bpb,none": 1.8958116886259706,
+      "bpb_stderr,none": 0.05106509499470084,
+      "logprob,none": -35.66125,
+      "logprob_stderr,none": 0.6010599197637991,
+      "choice_logprob,none": -1.3085329244658734,
+      "choice_logprob_stderr,none": 0.226437518047316,
+      "choice_prob_norm,none": 0.5051746422254216,
+      "choice_prob_norm_stderr,none": 0.008248987387257812,
+      "choice_logprob_norm,none": -0.6982709227815304,
+      "choice_logprob_norm_stderr,none": 0.01848287563464345
+    }
+  },
+  "group_subtasks": {
+    "copa": []
+  },
+  "configs": {
+    "copa": {
+      "task": "copa",
+      "tag": [
+        "super-glue-lm-eval-v1"
+      ],
+      "dataset_path": "super_glue",
+      "dataset_name": "copa",
+      "training_split": "train",
+      "validation_split": "validation",
+      "doc_to_text": "def doc_to_text(doc):\n    # Drop the period\n    connector = {\n        \"cause\": \"because\",\n        \"effect\": \"therefore\",\n    }[doc[\"question\"]]\n    return doc[\"premise\"].strip()[:-1] + f\" {connector}\"\n",
+      "doc_to_target": "def doc_to_target(doc):\n    correct_choice = doc[\"choice1\"] if doc[\"label\"] == 0 else doc[\"choice2\"]\n    # Connect the sentences\n    return \" \" + convert_choice(correct_choice)\n",
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [\" \" + convert_choice(doc[\"choice1\"]), \" \" + convert_choice(doc[\"choice2\"])]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc"
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1
+      }
+    }
+  },
+  "versions": {
+    "copa": 1
+  },
+  "n-shot": {
+    "copa": 0
+  },
+  "higher_is_better": {
+    "copa": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "copa": {
+      "original": 100,
+      "effective": 100
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119,dtype=bfloat16",
+    "model_num_parameters": 265585152,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "8",
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1786753201.5679476,
+  "transformers_version": "4.53.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 4096,
+  "task_hashes": {},
+  "model_source": "hf",
+  "model_name": "./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119",
+  "model_name_sanitized": "__lpai__marin__training__runs__official_1x_adamw_subset_v1__130m__hf__step-5119",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 10638351.318343764,
+  "end_time": 10638388.770186655,
+  "total_evaluation_time_seconds": "37.451842891052365"
+}

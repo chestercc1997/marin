@@ -1,0 +1,5 @@
+state	WAITING_TRAINING
+detail	Waiting for the unchanged 130M-300M-520M pipeline to complete
+updated_at_utc	2026-08-11T15:22:13Z
+model_evaluation_run	false
+training_configuration_changed	false

@@ -1,0 +1,29 @@
+{
+  "embedded_evaluation_technical_ready": false,
+  "environment_ready": true,
+  "generated": [
+    {
+      "model_size": "130m",
+      "path": "./training/recipes/official_1x_gpu4/130m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    },
+    {
+      "model_size": "300m",
+      "path": "./training/recipes/official_1x_gpu4/300m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    },
+    {
+      "model_size": "520m",
+      "path": "./training/recipes/official_1x_gpu4/520m_gpu4.json",
+      "state": "BLOCKED_INPUTS"
+    }
+  ],
+  "input_gate_ready": false,
+  "installed_environment_isolation_state": "READY_INSTALLED_ENVIRONMENT_ISOLATED",
+  "launch_authorized": true,
+  "model_evaluation_authorized": false,
+  "state": "READY",
+  "strict_recipe_technical_ready": false,
+  "strict_training_allowed": false,
+  "training_authorization": "./training/authorizations/TRAIN_130_300_520_20260810.json"
+}

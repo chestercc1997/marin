@@ -1,0 +1,12 @@
+===SIMULATED_DEVICES_4===
+jax_devices 4
+2026-08-10:17:02:01,077 INFO     [trainer.py:957] Setting per_device_eval_parallelism to 32
+batch 128 PASS data_axis_size 4 per_device_parallelism 32
+2026-08-10:17:02:01,077 INFO     [trainer.py:957] Setting per_device_eval_parallelism to 64
+batch 256 PASS data_axis_size 4 per_device_parallelism 64
+python_rc=0
+===SIMULATED_DEVICES_5===
+jax_devices 5
+batch 128 FAIL ValueError train_batch_size (128) must be divisible by per_device_parallelism * data_axis_size (25, 5)
+batch 256 FAIL ValueError train_batch_size (256) must be divisible by per_device_parallelism * data_axis_size (51, 5)
+python_rc=0

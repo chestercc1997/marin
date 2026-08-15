@@ -1,0 +1,16 @@
+{
+  "state": "ERROR",
+  "manifest": "/lpai/marin/provenance/evaluation/PALOMA_OFFICIAL_DOWNLOAD.json"
+}
+Fetching 1145 files:   0%|          | 0/1145 [00:00<?, ?it/s]Fetching 1145 files:   0%|          | 1/1145 [00:00<12:45,  1.49it/s]Fetching 1145 files:   0%|          | 0/1145 [00:00<?, ?it/s]{
+  "state": "READY_REUSED_LOCAL_EXACT",
+  "manifest": "/lpai/marin/provenance/evaluation/PALOMA_OFFICIAL_DOWNLOAD.json"
+}
+{
+  "state": "READY",
+  "repo_id": "allenai/paloma",
+  "resolved_commit": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+  "verified_file_count": 1145,
+  "verified_regular_file_bytes": 201959420,
+  "failures": []
+}

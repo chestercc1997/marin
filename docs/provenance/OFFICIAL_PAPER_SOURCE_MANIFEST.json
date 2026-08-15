@@ -1,0 +1,39 @@
+{
+  "state": "READY_PINNED_OFFICIAL_SOURCES",
+  "fetched_at_utc": "2026-08-10T09:15:27Z",
+  "paper": {
+    "arxiv_id": "2509.02046v2",
+    "title": "Fantastic Pretraining Optimizers and Where to Find Them",
+    "published": "2025-09-02T07:43:22Z",
+    "updated": "2025-09-04T19:22:04Z",
+    "artifacts": [
+      {
+        "path": "paper/marin_2509.02046v2.pdf",
+        "source_url": "https://arxiv.org/pdf/2509.02046v2",
+        "bytes": 2296847,
+        "sha256": "478846f2e17b3da286a5731f4640bb794d90f6bcf35f72939e1ced504ada1675"
+      },
+      {
+        "path": "paper/marin_2509.02046v2_source.tar",
+        "source_url": "https://export.arxiv.org/e-print/2509.02046v2",
+        "bytes": 723722,
+        "sha256": "cc6f70513efee352a4a01a98bfda474ae19f163f804f26173fbbc370af0b8058"
+      },
+      {
+        "path": "paper/arxiv_2509.02046_atom.xml",
+        "source_url": "https://export.arxiv.org/api/query?id_list=2509.02046",
+        "bytes": 3375,
+        "sha256": "3327035cea8b59a74ca3033a462437bb1b17cd0aaecc0e04e940ffa6996006ad"
+      }
+    ]
+  },
+  "community_record": {
+    "issue": "marin-community/marin#1290",
+    "title": "Fantastic Pretraining Optimizers And Where to Find them",
+    "path": "community/marin_issue_1290.html",
+    "source_url": "https://github.com/marin-community/marin/issues/1290",
+    "bytes": 327498,
+    "sha256": "4e66b6a9041527aa436b69e857c93f0608a8c93a9b379ce4f64a04e5c54efb31"
+  },
+  "pinned_marin_source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c"
+}

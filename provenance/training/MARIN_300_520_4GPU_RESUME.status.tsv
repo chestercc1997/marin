@@ -1,0 +1,9 @@
+state	COMPLETE
+stage	complete
+detail	130M already complete; 300M and 520M four-GPU stages returned success
+updated_at_utc	2026-08-14T05:13:02Z
+tmux_session	marin_official_300_520_4gpu
+gpu_ids	0,1,2,3
+resume_checkpoint	step-10223
+global_batch_changed	false
+model_evaluation	DISABLED

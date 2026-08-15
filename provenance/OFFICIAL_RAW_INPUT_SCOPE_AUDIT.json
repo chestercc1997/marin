@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-08-10T11:58:49+00:00",
+  "empty_hf_urls_glob_means_repository_wide_download": true,
+  "failures": [],
+  "interpretation": "Marin pins and downloads the full Proof-Pile-2 repository without hf_urls_glob, then passes that raw root to default_tokenize with is_validation=False. Therefore repository directory names such as validation or test remain part of the official pretraining raw scope; they are not Marin evaluation splits. The locked subset samples from that same scope.",
+  "model_evaluation_run": false,
+  "proofpile_selected_repository_directory_labels": [
+    "test",
+    "train",
+    "validation"
+  ],
+  "raw_dataset_root_is_passed_as_train_paths": true,
+  "raw_download_contracts": {
+    "dclm_baseline": {
+      "contract_ok": true,
+      "hf_urls_glob_explicitly_set": false,
+      "repo_id": "mlfoundations/dclm-baseline-1.0",
+      "revision": "a3b142c",
+      "uses_default_repository_wide_scope": true
+    },
+    "proofpile_2": {
+      "contract_ok": true,
+      "hf_urls_glob_explicitly_set": false,
+      "repo_id": "EleutherAI/proof-pile-2",
+      "revision": "901a927",
+      "uses_default_repository_wide_scope": true
+    },
+    "starcoderdata": {
+      "contract_ok": true,
+      "hf_urls_glob_explicitly_set": false,
+      "repo_id": "bigcode/starcoderdata",
+      "revision": "9fc30b5",
+      "uses_default_repository_wide_scope": true
+    }
+  },
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY_OFFICIAL_REPOSITORY_WIDE_TRAIN_SCOPE",
+  "tokenization_contracts": {
+    "dclm_baseline": {
+      "contract_ok": true,
+      "dataset_symbol": "dclm_baseline",
+      "entire_raw_root_is_train_path": true,
+      "is_validation": false
+    },
+    "proofpile_2": {
+      "contract_ok": true,
+      "dataset_symbol": "proofpile_2",
+      "entire_raw_root_is_train_path": true,
+      "is_validation": false
+    },
+    "starcoderdata": {
+      "contract_ok": true,
+      "dataset_symbol": "starcoderdata",
+      "entire_raw_root_is_train_path": true,
+      "is_validation": false
+    }
+  },
+  "training_run": false
+}

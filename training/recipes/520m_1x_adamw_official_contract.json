@@ -1,0 +1,77 @@
+{
+  "claim": "Exact recipe-level reproduction of the published Marin 520M/1x AdamW baseline; not bitwise identity across hardware",
+  "source": {
+    "repository": "https://github.com/marin-community/marin",
+    "commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+    "paper": "https://arxiv.org/abs/2509.02046",
+    "experiment_issue": "https://github.com/marin-community/marin/issues/1290",
+    "canonical_result": "https://github.com/marin-community/marin/blob/97cfef3590679c41908f5b9432d853b0228aac8c/experiments/optimizer_sweep/Analysis/Results/adamw/520m/1/result.json"
+  },
+  "implementation": {
+    "framework": "Marin/Levanter/JAX",
+    "levanter_version": "1.2.dev1437",
+    "haliax_version": "1.4.dev378",
+    "jax_version": "0.5.2",
+    "precision_policy": "p=f32,c=bfloat16",
+    "start": "random initialization at step 0",
+    "resume_from_olmo_checkpoint": false
+  },
+  "model": {
+    "family": "Levanter LlamaConfig",
+    "label": "520m",
+    "sequence_length": 4096,
+    "hidden_dimension": 1024,
+    "intermediate_dimension": 4096,
+    "layers": 32,
+    "attention_heads": 16,
+    "kv_heads": 16,
+    "core_parameters": 536870912,
+    "token_budget": 10737418240
+  },
+  "tokenizer": {
+    "id": "meta-llama/Meta-Llama-3.1-8B",
+    "vocabulary_size": 128256
+  },
+  "data": {
+    "mixture_weights": {
+      "dclm_baseline": 3.8,
+      "starcoderdata": 0.25,
+      "proofpile_2": 0.055
+    },
+    "sources": {
+      "dclm_baseline": {
+        "huggingface_id": "mlfoundations/dclm-baseline-1.0",
+        "revision": "a3b142c",
+        "official_tokenized_artifact": "tokenized/dclm_baseline-0206f1/"
+      },
+      "starcoderdata": {
+        "huggingface_id": "bigcode/starcoderdata",
+        "revision": "9fc30b5",
+        "official_tokenized_artifact": "tokenized/starcoderdata-12f018/"
+      },
+      "proofpile_2": {
+        "huggingface_id": "EleutherAI/proof-pile-2",
+        "revision": "901a927",
+        "official_tokenized_artifact": "tokenized/proofpile_2-4a35c7/"
+      }
+    },
+    "forbidden_artifact": "dclm_mixture_config_llama3_wrong"
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.004,
+    "weight_decay": 0.2,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "epsilon": 1e-10,
+    "max_gradient_norm": 1.0,
+    "nesterov": false
+  },
+  "schedule": {
+    "name": "cosine",
+    "warmup_steps": 1000,
+    "minimum_learning_rate_ratio": 0.0,
+    "global_batch_sequences": 256,
+    "total_steps": 10240
+  }
+}

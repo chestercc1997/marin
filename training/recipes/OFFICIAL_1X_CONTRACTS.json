@@ -1,0 +1,81 @@
+{
+  "name": "Marin optimizer-paper AdamW 1x contracts",
+  "claim": "Recipe-level reproduction contract; native implementation is Marin/Levanter/JAX and starts from random initialization",
+  "source": {
+    "repository": "https://github.com/marin-community/marin",
+    "commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+    "paper": "https://arxiv.org/abs/2509.02046v2",
+    "experiment_issue": "https://github.com/marin-community/marin/issues/1290"
+  },
+  "shared": {
+    "sequence_length": 4096,
+    "layers": 32,
+    "tokenizer": "meta-llama/Meta-Llama-3.1-8B",
+    "vocabulary_size": 128256,
+    "precision_policy": "p=f32,c=bfloat16",
+    "learning_rate_schedule": "cosine_to_zero",
+    "optimizer": "AdamW",
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "max_gradient_norm": 1.0,
+    "nesterov": false,
+    "data_mixture_weights": {
+      "dclm_baseline": 3.8,
+      "starcoderdata": 0.25,
+      "proofpile_2": 0.055
+    },
+    "data_revisions": {
+      "dclm_baseline": "a3b142c",
+      "starcoderdata": "9fc30b5",
+      "proofpile_2": "901a927"
+    }
+  },
+  "models": {
+    "130m": {
+      "hidden_dimension": 512,
+      "intermediate_dimension": 2048,
+      "attention_heads": 8,
+      "core_parameters": 134217728,
+      "token_budget": 2684354560,
+      "global_batch_sequences": 128,
+      "total_steps": 5120,
+      "learning_rate": 0.008,
+      "weight_decay": 0.1,
+      "epsilon": 1e-20,
+      "warmup_steps": 2000
+    },
+    "300m": {
+      "hidden_dimension": 768,
+      "intermediate_dimension": 3072,
+      "attention_heads": 12,
+      "core_parameters": 301989888,
+      "token_budget": 6039797760,
+      "global_batch_sequences": 128,
+      "total_steps": 11520,
+      "learning_rate": 0.008,
+      "weight_decay": 0.1,
+      "epsilon": 1e-10,
+      "warmup_steps": 2000
+    },
+    "520m": {
+      "hidden_dimension": 1024,
+      "intermediate_dimension": 4096,
+      "attention_heads": 16,
+      "core_parameters": 536870912,
+      "token_budget": 10737418240,
+      "global_batch_sequences": 256,
+      "total_steps": 10240,
+      "learning_rate": 0.004,
+      "weight_decay": 0.2,
+      "epsilon": 1e-10,
+      "warmup_steps": 1000
+    }
+  },
+  "prohibited_for_native_reproduction": [
+    "resume from an OLMo or imported recipe-port checkpoint",
+    "use dclm_mixture_config_llama3_wrong",
+    "change global batch to match GPU count",
+    "substitute Dolma17 or peS2o for Proof-Pile-2",
+    "report intermediate-checkpoint ranking as final-schedule ranking"
+  ]
+}

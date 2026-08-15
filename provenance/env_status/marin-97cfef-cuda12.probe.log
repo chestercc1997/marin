@@ -1,0 +1,17 @@
+INFO:2026-08-10 14:52:21,807:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-08-10:14:52:21,807 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-08-10 14:52:21,837:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-10:14:52:21,837 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+{
+  "jax": "0.5.2",
+  "jax_devices": [
+    "cuda:0"
+  ],
+  "levanter": "/lpai/marin/envs/marin-97cfef-cuda12/lib/python3.12/site-packages/levanter/__init__.py",
+  "marin": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/__init__.py",
+  "optimizer_template": "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/optimizer_sweep/template.py",
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:50:00) [GCC 14.3.0]",
+  "ray": "2.45.0",
+  "torch": "2.7.1+cu126",
+  "torch_cuda_available": true
+}

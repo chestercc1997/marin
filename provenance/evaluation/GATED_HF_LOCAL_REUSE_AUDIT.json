@@ -1,0 +1,81 @@
+{
+  "effective_manifest": "./evaluation/manifests/pinned_hf_effective_snapshots.json",
+  "effective_ready": 20,
+  "effective_total": 22,
+  "failures": [],
+  "gated_ready": 0,
+  "gated_total": 2,
+  "model_evaluation_run": false,
+  "original_manifest": "./evaluation/manifests/pinned_hf_snapshots.json",
+  "repositories": {
+    "Idavidrein/gpqa": {
+      "broken_symlinks": [],
+      "download_manifest": "./provenance/evaluation/GPQA_OFFICIAL_DOWNLOAD.json",
+      "download_state": "BLOCKED_AUTH",
+      "expected_commit": "90b8e5be2b1d3d2dbfe016cdab47981150600c4a",
+      "file_count": 1,
+      "missing_required_globs": [
+        "gpqa_diamond.csv",
+        "gpqa_experts.csv",
+        "gpqa_extended.csv"
+      ],
+      "regular_file_bytes": 3300,
+      "requested_revision": "90b8e5b",
+      "required_globs": [
+        "gpqa_diamond.csv",
+        "gpqa_experts.csv",
+        "gpqa_extended.csv"
+      ],
+      "snapshot": "./data/evaluation/hf_cache/hub/datasets--Idavidrein--gpqa/snapshots/90b8e5be2b1d3d2dbfe016cdab47981150600c4a",
+      "state": "BLOCKED_AUTH"
+    },
+    "allenai/paloma": {
+      "broken_symlinks": [],
+      "download_manifest": "./provenance/evaluation/PALOMA_OFFICIAL_DOWNLOAD.json",
+      "download_state": "BLOCKED_AUTH",
+      "expected_commit": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+      "file_count": 1,
+      "missing_required_globs": [
+        "4chan_meta_sep/val/val*.jsonl.gz",
+        "c4_100_domains/val/val*.jsonl.gz",
+        "c4_en/val/val*.jsonl.gz",
+        "dolma-v1_5/val/val*.jsonl.gz",
+        "dolma_100_programing_languages/val/val*.jsonl.gz",
+        "dolma_100_subreddits/val/val*.jsonl.gz",
+        "falcon-refinedweb/val/val*.jsonl.gz",
+        "gab/val/val*.jsonl.gz",
+        "m2d2_s2orc_unsplit/val/val*.jsonl.gz",
+        "m2d2_wikipedia_unsplit/val/val*.jsonl.gz",
+        "manosphere_meta_sep/val/val*.jsonl.gz",
+        "mc4/val/val*.jsonl.gz",
+        "ptb/val/val*.jsonl.gz",
+        "redpajama/val/val*.jsonl.gz",
+        "twitterAAE_HELM_fixed/val/val*.jsonl.gz",
+        "wikitext_103/val/val*.jsonl.gz"
+      ],
+      "regular_file_bytes": 26483,
+      "requested_revision": "65cd6fc",
+      "required_globs": [
+        "4chan_meta_sep/val/val*.jsonl.gz",
+        "c4_100_domains/val/val*.jsonl.gz",
+        "c4_en/val/val*.jsonl.gz",
+        "dolma-v1_5/val/val*.jsonl.gz",
+        "dolma_100_programing_languages/val/val*.jsonl.gz",
+        "dolma_100_subreddits/val/val*.jsonl.gz",
+        "falcon-refinedweb/val/val*.jsonl.gz",
+        "gab/val/val*.jsonl.gz",
+        "m2d2_s2orc_unsplit/val/val*.jsonl.gz",
+        "m2d2_wikipedia_unsplit/val/val*.jsonl.gz",
+        "manosphere_meta_sep/val/val*.jsonl.gz",
+        "mc4/val/val*.jsonl.gz",
+        "ptb/val/val*.jsonl.gz",
+        "redpajama/val/val*.jsonl.gz",
+        "twitterAAE_HELM_fixed/val/val*.jsonl.gz",
+        "wikitext_103/val/val*.jsonl.gz"
+      ],
+      "snapshot": "./data/evaluation/hf_cache/hub/datasets--allenai--paloma/snapshots/65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+      "state": "BLOCKED_AUTH"
+    }
+  },
+  "state": "BLOCKED_AUTH"
+}

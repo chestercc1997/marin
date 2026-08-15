@@ -1,0 +1,17 @@
+{
+  "eval/bpb": 1.0027222633361816,
+  "eval/loading_time": 0.09413431212306023,
+  "eval/loss": 3.255530834197998,
+  "eval/paloma/bpb": 1.0027222633361816,
+  "eval/paloma/c4_en/bpb": 1.0027222633361816,
+  "eval/paloma/c4_en/loss": 3.255530834197998,
+  "eval/paloma/micro_loss": 3.255530834197998,
+  "eval/total_time": 16.046548575162888,
+  "metadata": {
+    "checkpoint": "marin/training/runs/official_1x_adamw_subset_v1/300m/hf/step-11519",
+    "dataset": "paloma/c4_en",
+    "dataset_cache": "marin/data/tokenized/paloma/c4_en",
+    "max_eval_batches": null,
+    "size": "300m"
+  }
+}

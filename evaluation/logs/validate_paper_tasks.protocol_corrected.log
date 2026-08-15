@@ -1,0 +1,64 @@
+bash: warning: setlocale: LC_ALL: cannot change locale (zh_CN.UTF-8)
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Using the latest cached version of the dataset since EleutherAI/lambada_openai couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:31,766 WARNING  [load.py:835] Using the latest cached version of the dataset since EleutherAI/lambada_openai couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /lpai/marin/data/evaluation/hf_cache/datasets/EleutherAI___lambada_openai/default/0.0.0/900124bf3b8235c6daf21033af9948b3f07346c4 (last modified on Mon Aug 10 05:45:27 2026).
+2026-08-10:07:53:31,776 WARNING  [cache.py:95] Found the latest cached dataset configuration 'default' at /lpai/marin/data/evaluation/hf_cache/datasets/EleutherAI___lambada_openai/default/0.0.0/900124bf3b8235c6daf21033af9948b3f07346c4 (last modified on Mon Aug 10 05:45:27 2026).
+2026-08-10:07:53:31,922 WARNING  [task.py:326] [Task: lambada_openai] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-10:07:53:31,923 WARNING  [task.py:326] [Task: lambada_openai] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.225, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 5153}, "state": "READY", "suite": "paper", "task": "lambada_openai"}
+Using the latest cached version of the dataset since openbookqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:31,997 WARNING  [load.py:835] Using the latest cached version of the dataset since openbookqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at /lpai/marin/data/evaluation/hf_cache/datasets/openbookqa/main/0.0.0/388097ea7776314e93a529163e0fea805b8a6454 (last modified on Mon Aug 10 05:54:23 2026).
+2026-08-10:07:53:32,005 WARNING  [cache.py:95] Found the latest cached dataset configuration 'main' at /lpai/marin/data/evaluation/hf_cache/datasets/openbookqa/main/0.0.0/388097ea7776314e93a529163e0fea805b8a6454 (last modified on Mon Aug 10 05:54:23 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.207, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 500, "train": 4957, "validation": 500}, "state": "READY", "suite": "paper", "task": "openbookqa"}
+Using the latest cached version of the dataset since winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:32,244 WARNING  [load.py:835] Using the latest cached version of the dataset since winogrande couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'winogrande_xl' at /lpai/marin/data/evaluation/hf_cache/datasets/winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Fri Jul 10 09:44:30 2026).
+2026-08-10:07:53:32,253 WARNING  [cache.py:95] Found the latest cached dataset configuration 'winogrande_xl' at /lpai/marin/data/evaluation/hf_cache/datasets/winogrande/winogrande_xl/0.0.0/01e74176c63542e6b0bcb004dcdea22d94fb67b5 (last modified on Fri Jul 10 09:44:30 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.864, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 1767, "train": 40398, "validation": 1267}, "state": "READY", "suite": "paper", "task": "winogrande"}
+Using the latest cached version of the dataset since piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:33,089 WARNING  [load.py:835] Using the latest cached version of the dataset since piqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'plain_text' at /lpai/marin/data/evaluation/hf_cache/datasets/piqa/plain_text/1.1.0/6c611c1a9bf220943c4174e117d3b660859665baf1d43156230116185312d011 (last modified on Fri Jul 10 09:49:13 2026).
+2026-08-10:07:53:33,100 WARNING  [cache.py:95] Found the latest cached dataset configuration 'plain_text' at /lpai/marin/data/evaluation/hf_cache/datasets/piqa/plain_text/1.1.0/6c611c1a9bf220943c4174e117d3b660859665baf1d43156230116185312d011 (last modified on Fri Jul 10 09:49:13 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.389, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 3084, "train": 16113, "validation": 1838}, "state": "READY", "suite": "paper", "task": "piqa"}
+2026-08-10:07:53:33,478 WARNING  [task.py:801] [Task: boolq] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-08-10:07:53:33,478 WARNING  [task.py:813] [Task: boolq] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+Using the latest cached version of the dataset since super_glue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:33,496 WARNING  [load.py:835] Using the latest cached version of the dataset since super_glue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'boolq' at /lpai/marin/data/evaluation/hf_cache/datasets/super_glue/boolq/0.0.0/3de24cf8022e94f4ee4b9d55a6f539891524d646 (last modified on Mon Aug 10 05:45:47 2026).
+2026-08-10:07:53:33,505 WARNING  [cache.py:95] Found the latest cached dataset configuration 'boolq' at /lpai/marin/data/evaluation/hf_cache/datasets/super_glue/boolq/0.0.0/3de24cf8022e94f4ee4b9d55a6f539891524d646 (last modified on Mon Aug 10 05:45:47 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.265, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 3245, "train": 9427, "validation": 3270}, "state": "READY", "suite": "paper", "task": "boolq"}
+Using the latest cached version of the dataset since winograd_wsc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:33,786 WARNING  [load.py:835] Using the latest cached version of the dataset since winograd_wsc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'wsc273' at /lpai/marin/data/evaluation/hf_cache/datasets/winograd_wsc/wsc273/0.0.0/0651311f3b6dda14889d9a063030a02458395ee50ab9f41cca4cd5a89c0c3dce (last modified on Mon Aug 10 05:50:42 2026).
+2026-08-10:07:53:33,795 WARNING  [cache.py:95] Found the latest cached dataset configuration 'wsc273' at /lpai/marin/data/evaluation/hf_cache/datasets/winograd_wsc/wsc273/0.0.0/0651311f3b6dda14889d9a063030a02458395ee50ab9f41cca4cd5a89c0c3dce (last modified on Mon Aug 10 05:50:42 2026).
+2026-08-10:07:53:33,817 WARNING  [task.py:326] [Task: wsc273] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-10:07:53:33,835 WARNING  [task.py:326] [Task: wsc273] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.118, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 273}, "state": "READY", "suite": "paper", "task": "wsc273"}
+Using the latest cached version of the dataset since hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:33,912 WARNING  [load.py:835] Using the latest cached version of the dataset since hellaswag couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /lpai/marin/data/evaluation/hf_cache/datasets/hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Mon Aug 10 05:40:03 2026).
+2026-08-10:07:53:33,922 WARNING  [cache.py:95] Found the latest cached dataset configuration 'default' at /lpai/marin/data/evaluation/hf_cache/datasets/hellaswag/default/0.0.0/218ec52e09a7e7462a5400043bb9a69a41d06b76 (last modified on Mon Aug 10 05:40:03 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 2.955, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 10003, "train": 39905, "validation": 10042}, "state": "READY", "suite": "paper", "task": "hellaswag"}
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:36,873 WARNING  [load.py:835] Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Challenge' at /lpai/marin/data/evaluation/hf_cache/datasets/allenai___ai2_arc/ARC-Challenge/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Fri Jul 10 10:51:36 2026).
+2026-08-10:07:53:36,884 WARNING  [cache.py:95] Found the latest cached dataset configuration 'ARC-Challenge' at /lpai/marin/data/evaluation/hf_cache/datasets/allenai___ai2_arc/ARC-Challenge/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Fri Jul 10 10:51:36 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.107, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 1172, "train": 1119, "validation": 299}, "state": "READY", "suite": "paper", "task": "arc_challenge"}
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:36,971 WARNING  [load.py:835] Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'ARC-Easy' at /lpai/marin/data/evaluation/hf_cache/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/0870e45fa05e806689dc60f85e55121dffaa668a (last modified on Mon Aug 10 04:25:21 2026).
+2026-08-10:07:53:36,982 WARNING  [cache.py:95] Found the latest cached dataset configuration 'ARC-Easy' at /lpai/marin/data/evaluation/hf_cache/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/0870e45fa05e806689dc60f85e55121dffaa668a (last modified on Mon Aug 10 04:25:21 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.122, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 2376, "train": 2251, "validation": 570}, "state": "READY", "suite": "paper", "task": "arc_easy"}
+2026-08-10:07:53:37,121 WARNING  [task.py:801] [Task: copa] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-08-10:07:53:37,121 WARNING  [task.py:813] [Task: copa] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+Using the latest cached version of the dataset since super_glue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-08-10:07:53:37,128 WARNING  [load.py:835] Using the latest cached version of the dataset since super_glue couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'copa' at /lpai/marin/data/evaluation/hf_cache/datasets/super_glue/copa/0.0.0/764d463d4faeb8322cbc9e7e0e144645ab9edf7e (last modified on Mon Aug 10 04:23:37 2026).
+2026-08-10:07:53:37,136 WARNING  [cache.py:95] Found the latest cached dataset configuration 'copa' at /lpai/marin/data/evaluation/hf_cache/datasets/super_glue/copa/0.0.0/764d463d4faeb8322cbc9e7e0e144645ab9edf7e (last modified on Mon Aug 10 04:23:37 2026).
+{"compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg", "elapsed_seconds": 0.085, "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c", "split_rows": {"test": 500, "train": 400, "validation": 100}, "state": "READY", "suite": "paper", "task": "copa"}
+READY=10/10 MANIFEST=/lpai/marin/evaluation/manifests/paper_lm_eval_0ba88df.json

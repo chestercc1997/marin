@@ -1,0 +1,148 @@
+{
+  "results": {
+    "wsc273": {
+      "alias": "wsc273",
+      "acc,none": 0.575091575091575,
+      "acc_stderr,none": 0.02997310408015007,
+      "bpb,none": 0.6868360744823481,
+      "bpb_stderr,none": 0.022170046285873417,
+      "logprob,none": -28.727564102564102,
+      "logprob_stderr,none": 0.48989838776762923,
+      "choice_logprob,none": -0.7573516488414279,
+      "choice_logprob_stderr,none": 0.04829853912875803,
+      "choice_prob_norm,none": 0.502796076234005,
+      "choice_prob_norm_stderr,none": 0.0011828741071025974,
+      "choice_logprob_norm,none": -0.6883135697809242,
+      "choice_logprob_norm_stderr,none": 0.002333971586674933
+    }
+  },
+  "group_subtasks": {
+    "wsc273": []
+  },
+  "configs": {
+    "wsc273": {
+      "task": "wsc273",
+      "dataset_path": "winograd_wsc",
+      "dataset_name": "wsc273",
+      "test_split": "test",
+      "process_docs": "def process_doc(dataset):\n    def process_fn(doc):\n        # The HF implementation of `wsc273` is not `partial evaluation` friendly.\n        doc[\"text\"] = doc[\"text\"].replace(\"  \", \" \")\n        doc[\"options\"][0] = __normalize_option(doc, doc[\"options\"][0])\n        doc[\"options\"][1] = __normalize_option(doc, doc[\"options\"][1])\n        return doc\n\n    return dataset.map(process_fn)\n",
+      "doc_to_text": "label",
+      "doc_to_target": "{% set index = pronoun_loc + pronoun | length %}{{text[index:]}}",
+      "doc_to_choice": "{% set template = text[:pronoun_loc] %}{{[template+options[0], template+options[1]]}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "text",
+      "metadata": {
+        "version": 1
+      }
+    }
+  },
+  "versions": {
+    "wsc273": 1
+  },
+  "n-shot": {
+    "wsc273": 0
+  },
+  "higher_is_better": {
+    "wsc273": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "wsc273": {
+      "original": 273,
+      "effective": 273
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=./training/runs/official_1x_adamw_subset_v1/300m/hf/step-11519,dtype=bfloat16",
+    "model_num_parameters": 499041024,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "8",
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1786726733.237771,
+  "transformers_version": "4.53.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 4096,
+  "task_hashes": {},
+  "model_source": "hf",
+  "model_name": "./training/runs/official_1x_adamw_subset_v1/300m/hf/step-11519",
+  "model_name_sanitized": "__lpai__marin__training__runs__official_1x_adamw_subset_v1__300m__hf__step-11519",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 10611883.076225203,
+  "end_time": 10611921.078888116,
+  "total_evaluation_time_seconds": "38.00266291387379"
+}

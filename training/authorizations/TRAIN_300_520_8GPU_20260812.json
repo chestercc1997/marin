@@ -1,0 +1,20 @@
+{
+  "authorized_at_utc": "2026-08-11T16:50:00Z",
+  "authorized_by": "user",
+  "request": "switch at the next complete checkpoint to eight GPUs",
+  "scope": {
+    "models": ["300m", "520m"],
+    "gpu_count": 8,
+    "gpu_ids": [0, 1, 2, 3, 4, 5, 6, 7],
+    "execution": "checkpoint-safe tmux sequential resume",
+    "resume_checkpoint": "./training/runs/official_1x_adamw_subset_v1/300m/checkpoints/step-5762",
+    "preserve": [
+      "global batch",
+      "optimizer and learning-rate schedule",
+      "token budget",
+      "data order and trainer state"
+    ]
+  },
+  "model_evaluation_authorized": false,
+  "training_authorized": true
+}

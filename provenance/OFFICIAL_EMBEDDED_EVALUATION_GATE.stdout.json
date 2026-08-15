@@ -1,0 +1,30 @@
+{
+  "core_task_manifest": "./evaluation/manifests/community_core_lm_eval_d5e3391.json",
+  "core_tasks_ready": true,
+  "model_evaluation_authorized": false,
+  "no_model_evaluation_run": true,
+  "official_recipe_behavior": {
+    "core_tasks_model_evaluation_enabled_by_default": true,
+    "paloma_repo_id": "allenai/paloma",
+    "paloma_resolved_commit": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+    "paloma_revision": "65cd6fc",
+    "paloma_subset_count": 16,
+    "paloma_validation_enabled_by_default": true
+  },
+  "paloma_raw_manifest": "./data/manifests/paloma_65cd6fc.json",
+  "paloma_raw_ready": false,
+  "paloma_snapshot_probe": {
+    "elapsed_seconds": 1.754,
+    "error": "GatedRepoError: 401 Client Error. (Request ID: Root=1-6a7958e1-18cde54e40ad499479828839;57a32266-f0bb-4eb4-8676-33d3cb87b865)\n\nCannot access gated repo for url https://huggingface.co/datasets/allenai/paloma/resolve/65cd6fc59dba021b21db414fa5e8d7765ffbe5e6/4chan_meta_sep/val/val-00000002.jsonl.gz.\nAccess to dataset allenai/paloma is restricted. You must have access to it and be authenticated to access it. Please log in.",
+    "repo_id": "allenai/paloma",
+    "requested_revision": "65cd6fc",
+    "state": "ERROR",
+    "suite": "optimizer_paper_97cfef3"
+  },
+  "paloma_tokenization_verification": "./provenance/PALOMA_TOKENIZATION_VERIFICATION.json",
+  "paloma_tokenized_ready": false,
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "BLOCKED_PALOMA_OFFICIAL_ACCESS",
+  "strict_recipe_evaluation_allowed": false,
+  "technical_ready": false
+}

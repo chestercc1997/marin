@@ -1,0 +1,14 @@
+{
+  "completed_at_utc": "2026-08-14T05:12:57+00:00",
+  "global_batch_sequences": 256,
+  "gpu_count": 4,
+  "gradient_accumulation_steps": 64,
+  "model_evaluation_run": false,
+  "model_size": "520m",
+  "official_contract_sha256": "50872f4cbfe97a9ac2c221eaa9d8444b030be8a90ec1ef0b7c798c8b4d2d93db",
+  "per_device_parallelism": 1,
+  "state": "EXECUTOR_RETURNED_SUCCESS",
+  "token_budget": 10737418240,
+  "tokenization_verification_sha256": "07905aa16589ade9f5d909f147dc39371500d246d156d3338871d20d0847fb4e",
+  "total_steps": 10240
+}

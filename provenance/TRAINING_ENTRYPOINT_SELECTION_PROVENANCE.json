@@ -1,0 +1,58 @@
+{
+  "contract": "./training/recipes/OFFICIAL_1X_CONTRACTS.json",
+  "failures": [],
+  "models": {
+    "130m": {
+      "contract_matches_optimizer_study": true,
+      "core_parameters": 134217728,
+      "global_batch_sequences": 128,
+      "optimizer_study_remainder_tokens": 0,
+      "optimizer_study_token_budget": 2684354560,
+      "optimizer_study_total_steps": 5120,
+      "sequence_length": 4096,
+      "speedrun_differs": true,
+      "speedrun_dropped_remainder_tokens": 55808,
+      "speedrun_nominal_parameters": 130000000,
+      "speedrun_token_budget_before_floor": 2600000000,
+      "speedrun_total_steps": 4959
+    },
+    "300m": {
+      "contract_matches_optimizer_study": true,
+      "core_parameters": 301989888,
+      "global_batch_sequences": 128,
+      "optimizer_study_remainder_tokens": 0,
+      "optimizer_study_token_budget": 6039797760,
+      "optimizer_study_total_steps": 11520,
+      "sequence_length": 4096,
+      "speedrun_differs": true,
+      "speedrun_dropped_remainder_tokens": 48128,
+      "speedrun_nominal_parameters": 300000000,
+      "speedrun_token_budget_before_floor": 6000000000,
+      "speedrun_total_steps": 11444
+    },
+    "520m": {
+      "contract_matches_optimizer_study": true,
+      "core_parameters": 536870912,
+      "global_batch_sequences": 256,
+      "optimizer_study_remainder_tokens": 0,
+      "optimizer_study_token_budget": 10737418240,
+      "optimizer_study_total_steps": 10240,
+      "sequence_length": 4096,
+      "speedrun_differs": true,
+      "speedrun_dropped_remainder_tokens": 223232,
+      "speedrun_nominal_parameters": 520000000,
+      "speedrun_token_budget_before_floor": 10400000000,
+      "speedrun_total_steps": 9918
+    }
+  },
+  "rejected_for_paper_budget": "experiments/speedrun/adamw_llama_scaling/adamw_sweep.py",
+  "selected_entrypoint": "marin/optimizer_sweep/template.py",
+  "selection_rule": "Use marin.optimizer_sweep.models.calculate_chinchilla and the optimizer-study final best_config. Do not use experiments/speedrun/adamw_llama_scaling token budgets for the paper 1x reproduction; that helper uses rounded nominal parameter counts. GPU adaptation may replace only ResourceConfig with GpuConfig(gpu_count=4), without changing global batch or optimizer-study token steps.",
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "source_files_sha256": {
+    "experiments/speedrun/adamw_llama_scaling/adamw_sweep.py": "260c0abc94d2d42d8946828876724344863ffc970734247a61f50d831b900d6b",
+    "marin/optimizer_sweep/models.py": "eb19e75dbfe662cbc1cb4e3c2dda7f6d50cbae173f2f4fefcb396068e2e5192f",
+    "marin/optimizer_sweep/template.py": "bc87dfe8c6cb0dcfc78dce91e0ed9a1110db1b26377771aa6f717f716d4dd97a"
+  },
+  "state": "READY_OPTIMIZER_STUDY_ENTRYPOINT_SELECTED"
+}

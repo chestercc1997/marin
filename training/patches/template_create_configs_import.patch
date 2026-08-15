@@ -1,0 +1,21 @@
+--- a/marin/optimizer_sweep/template.py
++++ b/marin/optimizer_sweep/template.py
+@@ -47,12 +47,14 @@
+ from marin.optimizer_sweep.format import map_tag_to_format
+ from marin.optimizer_sweep.models import calculate_chinchilla, map_tag_to_model
+ from marin.optimizer_sweep.utils import (
+-    approximate,
+-    check_baseline_run,
+     config_to_train_config,
+-    create_configs,
+-    grab_best_run,
+     make_sweep_steps,
+ )
++from marin.optimizer_sweep.utils_simp import (
++    approximate,
++    check_baseline_run,
++    create_configs,
++    grab_best_run,
++)
+ 
+ # Sweep to determine optimal training config

@@ -1,0 +1,16 @@
+state	COMPLETE
+started_at_utc	2026-08-15T00:11:47Z
+compat_sha256	8aa017f6d871fa954108544393f2ba948fd9b71b271d2673cf6baeefce2f86e5
+130m_pid	<REDACTED_PID>
+130m_gpu	0
+130m_log	./provenance/evaluation/OFFICIAL_130M_EVAL10_LISTFIX_RESUME_20260815T001147Z.log
+300m_pid	<REDACTED_PID>
+300m_gpu	1
+300m_log	./provenance/evaluation/OFFICIAL_300M_EVAL10_LISTFIX_RESUME_20260815T001147Z.log
+520m_pid	<REDACTED_PID>
+520m_gpu	2
+520m_log	./provenance/evaluation/OFFICIAL_520M_EVAL10_LISTFIX_RESUME_20260815T001147Z.log
+130m_complete	10/10
+300m_complete	10/10
+520m_complete	10/10
+finished_at_utc	2026-08-15T00:20:16Z

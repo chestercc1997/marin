@@ -1,0 +1,157 @@
+{
+  "results": {
+    "openbookqa": {
+      "alias": "openbookqa",
+      "acc,none": 0.176,
+      "acc_stderr,none": 0.01704785202062225,
+      "acc_norm,none": 0.284,
+      "acc_norm_stderr,none": 0.020186703693570774,
+      "bpb,none": 1.9709353239097587,
+      "bpb_stderr,none": 0.050789224476880446,
+      "logprob,none": -20.517359375,
+      "logprob_stderr,none": 0.5451487993028623,
+      "choice_logprob,none": -6.455435748259215,
+      "choice_logprob_stderr,none": 0.3174837094306942,
+      "choice_prob_norm,none": 0.26419611614500177,
+      "choice_prob_norm_stderr,none": 0.005562208798057334,
+      "choice_logprob_norm,none": -1.4673618241207567,
+      "choice_logprob_norm_stderr,none": 0.028423481089544893
+    }
+  },
+  "group_subtasks": {
+    "openbookqa": []
+  },
+  "configs": {
+    "openbookqa": {
+      "task": "openbookqa",
+      "dataset_path": "openbookqa",
+      "dataset_name": "main",
+      "training_split": "train",
+      "validation_split": "validation",
+      "test_split": "test",
+      "doc_to_text": "question_stem",
+      "doc_to_target": "{{choices.label.index(answerKey.lstrip())}}",
+      "doc_to_choice": "{{choices.text}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "question_stem",
+      "metadata": {
+        "version": 1
+      }
+    }
+  },
+  "versions": {
+    "openbookqa": 1
+  },
+  "n-shot": {
+    "openbookqa": 0
+  },
+  "higher_is_better": {
+    "openbookqa": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "openbookqa": {
+      "original": 500,
+      "effective": 500
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119,dtype=bfloat16",
+    "model_num_parameters": 265585152,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "8",
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1786726330.8400815,
+  "transformers_version": "4.53.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 4096,
+  "task_hashes": {},
+  "model_source": "hf",
+  "model_name": "./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119",
+  "model_name_sanitized": "__lpai__marin__training__runs__official_1x_adamw_subset_v1__130m__hf__step-5119",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 10611480.698630955,
+  "end_time": 10611522.387620058,
+  "total_evaluation_time_seconds": "41.688989102840424"
+}

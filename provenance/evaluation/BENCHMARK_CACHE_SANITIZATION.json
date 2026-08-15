@@ -1,0 +1,458 @@
+{
+  "cache": "./data/evaluation/hf_cache",
+  "checked_at_utc": "2026-08-10T08:13:48+00:00",
+  "failures": [],
+  "moved": [
+    {
+      "bytes": 5698,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/.agent_harnesses.json",
+      "sha256": "df4bb03bf41e4ce850db5e7d20a9430e7bbdff173aa0941e39f0be5e8ade0906",
+      "source": "./data/evaluation/hf_cache/.agent_harnesses.json"
+    },
+    {
+      "bytes": 63,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/PREFETCH_COMPLETE",
+      "sha256": "292040a266e18c591f338bea3d6de1e3e9f579eb4587fbe05dafcc43a7f8176c",
+      "source": "./data/evaluation/hf_cache/PREFETCH_COMPLETE"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Challenge_0.0.0_210d026faf9955653af8916fad021475a3f00453.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Challenge_0.0.0_210d026faf9955653af8916fad021475a3f00453.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Easy_0.0.0_0870e45fa05e806689dc60f85e55121dffaa668a.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Easy_0.0.0_0870e45fa05e806689dc60f85e55121dffaa668a.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Easy_0.0.0_210d026faf9955653af8916fad021475a3f00453.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___ai2_arc_ARC-Easy_0.0.0_210d026faf9955653af8916fad021475a3f00453.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___hellaswag_default_0.0.0_55aa56627db098098f50549e650a00be2684f4bf.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___hellaswag_default_0.0.0_55aa56627db098098f50549e650a00be2684f4bf.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___openbookqa_main_0.0.0_388097ea7776314e93a529163e0fea805b8a6454.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___openbookqa_main_0.0.0_388097ea7776314e93a529163e0fea805b8a6454.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___social_i_qa_default_0.1.0_674d85e42ac7430d3dcd4de7007feaffcb1527c535121e09bab2803fbcc925f8.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___social_i_qa_default_0.1.0_674d85e42ac7430d3dcd4de7007feaffcb1527c535121e09bab2803fbcc925f8.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___winogrande_winogrande_xl_0.0.0_01e74176c63542e6b0bcb004dcdea22d94fb67b5.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_allenai___winogrande_winogrande_xl_0.0.0_01e74176c63542e6b0bcb004dcdea22d94fb67b5.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_aps___super_glue_boolq_0.0.0_3de24cf8022e94f4ee4b9d55a6f539891524d646.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_aps___super_glue_boolq_0.0.0_3de24cf8022e94f4ee4b9d55a6f539891524d646.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_abstract_algebra_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_abstract_algebra_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_anatomy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_anatomy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_astronomy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_astronomy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_business_ethics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_business_ethics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_clinical_knowledge_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_clinical_knowledge_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_biology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_biology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_chemistry_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_chemistry_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_computer_science_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_computer_science_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_medicine_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_medicine_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_college_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_computer_security_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_computer_security_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_conceptual_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_conceptual_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_econometrics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_econometrics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_electrical_engineering_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_electrical_engineering_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_elementary_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_elementary_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_formal_logic_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_formal_logic_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_global_facts_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_global_facts_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_biology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_biology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_chemistry_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_chemistry_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_computer_science_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_computer_science_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_european_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_european_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_geography_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_geography_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_government_and_politics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_government_and_politics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_macroeconomics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_macroeconomics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_mathematics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_microeconomics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_microeconomics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_physics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_psychology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_psychology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_statistics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_statistics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_us_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_us_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_world_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_high_school_world_history_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_human_aging_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_human_aging_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_human_sexuality_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_human_sexuality_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_international_law_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_international_law_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_jurisprudence_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_jurisprudence_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_logical_fallacies_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_logical_fallacies_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_machine_learning_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_machine_learning_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_management_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_management_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_marketing_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_marketing_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_medical_genetics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_medical_genetics_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_miscellaneous_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_miscellaneous_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_moral_disputes_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_moral_disputes_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_moral_scenarios_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_moral_scenarios_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_nutrition_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_nutrition_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_philosophy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_philosophy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_prehistory_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_prehistory_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_accounting_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_accounting_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_law_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_law_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_medicine_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_medicine_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_psychology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_professional_psychology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_public_relations_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_public_relations_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_security_studies_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_security_studies_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_sociology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_sociology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_us_foreign_policy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_us_foreign_policy_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_virology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_virology_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_world_religions_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_cais___mmlu_world_religions_0.0.0_c30699e8356da336a370243923dbaf21066bb9fe.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_hails___agieval-lsat-ar_default_0.0.0_033f5a322697327298fe9087f33f5b6cf41fbc2d.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_hails___agieval-lsat-ar_default_0.0.0_033f5a322697327298fe9087f33f5b6cf41fbc2d.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_plain_text_default_0.0.0_ed2373c5fbd97f6d.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_plain_text_default_0.0.0_ed2373c5fbd97f6d.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_super_glue_copa_0.0.0_764d463d4faeb8322cbc9e7e0e144645ab9edf7e.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_super_glue_copa_0.0.0_764d463d4faeb8322cbc9e7e0e144645ab9edf7e.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_tau___commonsense_qa_default_0.0.0_94630fe30dad47192a8546eb75f094926d47e155.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_tau___commonsense_qa_default_0.0.0_94630fe30dad47192a8546eb75f094926d47e155.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_ybisk___piqa_plain_text_0.0.0_b40a463b4ac9c77c6e74e23c5d873f5c2139d8fa.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_ybisk___piqa_plain_text_0.0.0_b40a463b4ac9c77c6e74e23c5d873f5c2139d8fa.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_ybisk___piqa_plain_text_1.1.0_6c611c1a9bf220943c4174e117d3b660859665baf1d43156230116185312d011.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_lpai_ABC-LLM_data_olmes_hf_cache_5a51f5_datasets_ybisk___piqa_plain_text_1.1.0_6c611c1a9bf220943c4174e117d3b660859665baf1d43156230116185312d011.lock"
+    },
+    {
+      "bytes": 0,
+      "destination": "../marin-legacy-quarantine/evaluation_cache_metadata/datasets/_tmp_marin-hf-fetch.hGEAzC_datasets_winograd_wsc_wsc273_0.0.0_0651311f3b6dda14889d9a063030a02458395ee50ab9f41cca4cd5a89c0c3dce.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "./data/evaluation/hf_cache/datasets/_tmp_marin-hf-fetch.hGEAzC_datasets_winograd_wsc_wsc273_0.0.0_0651311f3b6dda14889d9a063030a02458395ee50ab9f41cca4cd5a89c0c3dce.lock"
+    }
+  ],
+  "moved_bytes": 5761,
+  "moved_count": 74,
+  "policy": "Preserve all dataset payloads and task-validated Arrow caches; move only unrelated root markers and stale lock metadata encoding old workspace paths.",
+  "quarantine": "../marin-legacy-quarantine/evaluation_cache_metadata",
+  "remaining_old_path_locks": [],
+  "remaining_temp_locks": [],
+  "state": "READY_SANITIZED_METADATA_ONLY"
+}

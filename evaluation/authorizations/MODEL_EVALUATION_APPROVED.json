@@ -1,0 +1,17 @@
+{
+  "authorized_at_utc": "2026-08-14T16:41:30Z",
+  "authorized_by": "user",
+  "request": "run the completed 130M, 300M, and 520M model downstream evaluations according to the official optimizer-paper protocol",
+  "model_evaluation_authorized": true,
+  "models": [
+    "130m",
+    "300m",
+    "520m"
+  ],
+  "primary_suite": "optimizer_paper_appendix_b4_10_tasks",
+  "model_artifacts": {
+    "130m": "./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119",
+    "300m": "./training/runs/official_1x_adamw_subset_v1/300m/hf/step-11519",
+    "520m": "./training/runs/official_1x_adamw_subset_v1/520m/hf/step-10239"
+  }
+}

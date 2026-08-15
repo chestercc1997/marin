@@ -1,0 +1,56 @@
+{
+  "checked_at_utc": "2026-08-10T14:58:09+00:00",
+  "environment_state": "READY",
+  "failures": [],
+  "model_evaluation_authorized": false,
+  "pipeline_status": {
+    "detail": "environment=READY; starcoderdata=NOT_READY",
+    "gpu_ids": "0,1,2,3",
+    "model_evaluation": "DISABLED",
+    "stage": "prerequisites",
+    "state": "WAITING",
+    "tmux_session": "marin_official_130_300_520",
+    "updated_at_utc": "2026-08-10T14:57:49Z"
+  },
+  "root": ".",
+  "starcoderdata_component_state": "NOT_READY",
+  "starcoderdata_status": {
+    "detail": "Place an authorized bigcode/starcoderdata token in HF_TOKEN environment variable with mode 600",
+    "expected_bytes": "3897000236",
+    "expected_files": "12",
+    "state": "WAITING_FOR_HF_TOKEN",
+    "subset_contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "updated_at_utc": "2026-08-10T14:57:46Z"
+  },
+  "state": "IN_PROGRESS_VALID",
+  "subset_contract_state": "LOCKED_PENDING_TOKEN_COUNTS_AND_STARCODER_BYTES",
+  "subset_verification_state": "NOT_READY",
+  "tmux": {
+    "marin_official_130_300_520": {
+      "alive": true,
+      "error": null,
+      "name": "marin_official_130_300_520",
+      "panes": [
+        {
+          "command": "bash",
+          "dead": false,
+          "pid": "<REDACTED_PID>"
+        }
+      ]
+    },
+    "marin_starcoder_1p2b_subset": {
+      "alive": true,
+      "error": null,
+      "name": "marin_starcoder_1p2b_subset",
+      "panes": [
+        {
+          "command": "bash",
+          "dead": false,
+          "pid": "<REDACTED_PID>"
+        }
+      ]
+    }
+  },
+  "training_authorized": true,
+  "training_data_gate": "BLOCKED_OFFICIAL_1P2B_SUBSET_INPUTS"
+}

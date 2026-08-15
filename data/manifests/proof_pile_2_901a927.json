@@ -1,0 +1,2948 @@
+{
+  "downloaded_file_count": 0,
+  "elapsed_seconds": 51.219,
+  "expected_file_count": 488,
+  "expected_regular_file_bytes": 51080223145,
+  "failures": [],
+  "files": [
+    {
+      "bytes": 2915,
+      "disposition": "reused_verified",
+      "path": ".gitattributes",
+      "sha256": null
+    },
+    {
+      "bytes": 4982,
+      "disposition": "reused_verified",
+      "path": "README.md",
+      "sha256": null
+    },
+    {
+      "bytes": 122777,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/agda-test.jsonl.zst",
+      "sha256": "860b284b392a7dbfc1c16de7e0cb8a5f42dc73637d118b43cfddf1b6190f1711"
+    },
+    {
+      "bytes": 76031,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/c-test.jsonl.zst",
+      "sha256": "cb6b7a091291f0c01e85a24ab2212672acf211a867539551871e9151d9405b41"
+    },
+    {
+      "bytes": 2888416,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/cpp-test.jsonl.zst",
+      "sha256": "969feb0ae6f35601f6d0671b0687fa1514fb2bff5838fe4d1ad5b3e027628cab"
+    },
+    {
+      "bytes": 2563133,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/fortran-test.jsonl.zst",
+      "sha256": "83c71c769a86c1ab7bffb78ff882f1778bf3ee248c7c2c3f091c3001f2e3eda5"
+    },
+    {
+      "bytes": 6750,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/gap-test.jsonl.zst",
+      "sha256": "17b807593b5b079b9401237432f70ac759ce241012f7b00e3f32a14504e1e44a"
+    },
+    {
+      "bytes": 875065,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/github-MATLAB-test-0000.jsonl.zst",
+      "sha256": "8b902af1820b0d558988a795d10fede8d537e8217e63e662d25f4ca4eac04c94"
+    },
+    {
+      "bytes": 1613207,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/github-coq-test-0000.jsonl.zst",
+      "sha256": "33d903b82a48afbefbf9d911b54bf9aa49b9e94290ea2b0b9b86ce4947f805f3"
+    },
+    {
+      "bytes": 562278,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/github-isabelle-test-0000.jsonl.zst",
+      "sha256": "62a2392b25d052775d543d9f1f17e41b3c9cc22e1d66cbf16bd8960cc129c000"
+    },
+    {
+      "bytes": 559164,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/github-lean-test-0000.jsonl.zst",
+      "sha256": "315351d8e7cf8747a18fec85b10380b6dbd76357a7503c4b020b109cb00fe4be"
+    },
+    {
+      "bytes": 41722,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/haskell-test.jsonl.zst",
+      "sha256": "78a613e5adaec95fd8671b39f0ca0a551403b327e6f28f89900ae994c55a03ea"
+    },
+    {
+      "bytes": 36022,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/idris-test.jsonl.zst",
+      "sha256": "97506761e4be0341f4af0c66b1f585c708bdadba66341f48a576c190cf7a7acb"
+    },
+    {
+      "bytes": 487029,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/isa_proofsteps.jsonl.zst",
+      "sha256": "f395c445570d7de8be03380025cd006d4d8de29c112e20a910d02f7cd7243ccf"
+    },
+    {
+      "bytes": 1979607,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/julia-test.jsonl.zst",
+      "sha256": "62c5c59abdabf90d96d07aaf50f515ce5b73f8f63c347d2cc665bfcf116c7f09"
+    },
+    {
+      "bytes": 635818,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/jupyter-notebook-test.jsonl.zst",
+      "sha256": "9d537e2ab0344305da5c58ecf7772f56cd1bc99292921b0a2647845227fa755d"
+    },
+    {
+      "bytes": 30290,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/lean_proofsteps.jsonl.zst",
+      "sha256": "231beaec25d23dcc6ae904b15f1cbbf288503fc745bf6d30eb30a8ea47ebc90d"
+    },
+    {
+      "bytes": 4084,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/maple-test.jsonl.zst",
+      "sha256": "ba389c57726e3cb111e7d008d2fa59bdb519d717c30b7f8026ed2214414ee7a3"
+    },
+    {
+      "bytes": 24696497,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/python-test.jsonl.zst",
+      "sha256": "36782516b278752a02275dfcfe9ba122be6411945f40d91654fd646345aedf8d"
+    },
+    {
+      "bytes": 243127,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/r-test.jsonl.zst",
+      "sha256": "177766ea96fb9bea65c7a5f7c6271a071c786787aae7013a3726ee61ea879ea9"
+    },
+    {
+      "bytes": 2518784,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/test/tex-test.jsonl.zst",
+      "sha256": "2e2885622586a1db559d65396f331cba923ca7a12a458ec5db4b7998837ddb2d"
+    },
+    {
+      "bytes": 23489609,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/agda0000.jsonl.zst",
+      "sha256": "f91684112df7423acad33fdd0d1d478a4ca6b9c2bb09c473cbf51318fd1885d3"
+    },
+    {
+      "bytes": 14341007,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/c0000.jsonl.zst",
+      "sha256": "5a9308b6b2a0ef74e0fecc449a3836e4f03141eb07eaaa81a17daa4aa98a5d11"
+    },
+    {
+      "bytes": 114405443,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/cpp0000.jsonl.zst",
+      "sha256": "13e8c73c8131504d7231eb4e4451177f9bcb4bc495db56b073ef4d598b2ab3db"
+    },
+    {
+      "bytes": 114859103,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/cpp0001.jsonl.zst",
+      "sha256": "0408bce350a0cbd2f696ded74cbc9e5524751623522e2634e36b508fdbe83684"
+    },
+    {
+      "bytes": 115305750,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/cpp0002.jsonl.zst",
+      "sha256": "cbdea87ed40005d3ae6540700939c1ee3816a763148c87285e3d72dccdab725e"
+    },
+    {
+      "bytes": 115756492,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/cpp0003.jsonl.zst",
+      "sha256": "d41e7364eb04c539b63f2aa679fc6d0e0d0f14370c3367be8ce7d86cb887743b"
+    },
+    {
+      "bytes": 72236888,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/cpp0004.jsonl.zst",
+      "sha256": "2aa6794434847e9c7aa0202c32a112fcaf13ae392cafba7a354eb67ffc54e937"
+    },
+    {
+      "bytes": 128540926,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/fortran0000.jsonl.zst",
+      "sha256": "03dd9d1253097ec0f7e3af349f1024882d23a670a6d0b0a620c45b1594c3ac1e"
+    },
+    {
+      "bytes": 126790953,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/fortran0001.jsonl.zst",
+      "sha256": "f982772c330da2f5a0ca4fd0784f01721131ecdc393713730abd09fed1c0ee8a"
+    },
+    {
+      "bytes": 126345876,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/fortran0002.jsonl.zst",
+      "sha256": "b6f9f9e84542ff150a0ce31d5a60f25e1c50cc287c60cc953e84fb3d93892efe"
+    },
+    {
+      "bytes": 30281852,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/fortran0003.jsonl.zst",
+      "sha256": "979639da4cba68a14c58f2ed7d2a03783b596760747237051a7a15e7c71aa2ac"
+    },
+    {
+      "bytes": 1936287,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/gap0000.jsonl.zst",
+      "sha256": "81c6a0755f53d87d5eb80822e2f23b561194b22b471067b84e27ba045c4a0b44"
+    },
+    {
+      "bytes": 50744800,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-MATLAB-train-0000.jsonl.zst",
+      "sha256": "c145ec2dee708f7574c29fd95a0580101948f5f15af1e0b177e8e477185fc2a9"
+    },
+    {
+      "bytes": 13,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-MATLAB-train-0001.jsonl.zst",
+      "sha256": "f96deff1816083fdff8bc3e46c3fe6ca46a6bb49f4d5a00627616c13237a512c"
+    },
+    {
+      "bytes": 13,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-MATLAB-train-0002.jsonl.zst",
+      "sha256": "f96deff1816083fdff8bc3e46c3fe6ca46a6bb49f4d5a00627616c13237a512c"
+    },
+    {
+      "bytes": 13,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-MATLAB-train-0003.jsonl.zst",
+      "sha256": "f96deff1816083fdff8bc3e46c3fe6ca46a6bb49f4d5a00627616c13237a512c"
+    },
+    {
+      "bytes": 159963702,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-coq-train-0000.jsonl.zst",
+      "sha256": "bdd6af156f42b7ef4413a9e156021b6121bd852efa096ce2f342d2ef562027ab"
+    },
+    {
+      "bytes": 13,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-coq-train-0001.jsonl.zst",
+      "sha256": "f96deff1816083fdff8bc3e46c3fe6ca46a6bb49f4d5a00627616c13237a512c"
+    },
+    {
+      "bytes": 13,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-coq-train-0002.jsonl.zst",
+      "sha256": "f96deff1816083fdff8bc3e46c3fe6ca46a6bb49f4d5a00627616c13237a512c"
+    },
+    {
+      "bytes": 149951674,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-isabelle-train-0000.jsonl.zst",
+      "sha256": "fdf127052418af397b28c37019176f34982568932bdf26be17fdb429aa370826"
+    },
+    {
+      "bytes": 102809256,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/github-lean-train-0000.jsonl.zst",
+      "sha256": "d06545086563cc9d98d4b3bead1831fff3edbbf53de893b335bfa576ef3b8523"
+    },
+    {
+      "bytes": 7342825,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/haskell0000.jsonl.zst",
+      "sha256": "45270fa8c651a300ad1290e14af2864d92afc3708cbe180a98659e836bad4738"
+    },
+    {
+      "bytes": 8656552,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/idris0000.jsonl.zst",
+      "sha256": "8bb4f12ecf2a7502cb0ac3146ed688dc92d672b2254441fefbffef86f50f9aa4"
+    },
+    {
+      "bytes": 93217201,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/isa_proofsteps.jsonl.zst",
+      "sha256": "e6ce9d5dc9b4ee2ffa01a416538a0fd5fd4d9bfe022589228d0b203514a25af9"
+    },
+    {
+      "bytes": 69439299,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0000.jsonl.zst",
+      "sha256": "a0707aa88a1c6e702c95eb28e8f0713c35d341a2b5e82f18a9f6add364dd29e8"
+    },
+    {
+      "bytes": 69502849,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0001.jsonl.zst",
+      "sha256": "ef8d84a7d0dc5b218c673e974989d53719cda688ede3f9859c49110576ba6492"
+    },
+    {
+      "bytes": 69390517,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0002.jsonl.zst",
+      "sha256": "d61145a27f1a0cc0a92d0ce15b14b7475eac8131e12e5537430ea865f4b17d7e"
+    },
+    {
+      "bytes": 69351307,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0003.jsonl.zst",
+      "sha256": "57e9ef306d471580418e36ba9c2e7d56f371b4c8c5fcb5c8465ef5959f711549"
+    },
+    {
+      "bytes": 69935988,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0004.jsonl.zst",
+      "sha256": "698cccf7db990fd2019b547873051509c7c8ae4eee17b60b6782a22177c75825"
+    },
+    {
+      "bytes": 58960848,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/julia0005.jsonl.zst",
+      "sha256": "7bf06ffdc7b8b68f51fe9cf60627876f47d01febe2d1f07c13e27182615d92e3"
+    },
+    {
+      "bytes": 133207663,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/jupyter-notebook0000.jsonl.zst",
+      "sha256": "1017dbd56edd1861aa9cc05e9d8d6b81908a56913689f2ad385e81a0bc09c0ff"
+    },
+    {
+      "bytes": 12699102,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/lean_proofsteps.jsonl.zst",
+      "sha256": "c4550cd6b0e57aeefd4be80219c42ebe3bdb3760a874bfd20c5b3565a3a20dc2"
+    },
+    {
+      "bytes": 1274918,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/maple0000.jsonl.zst",
+      "sha256": "e77dd977c7aa528dfb39ddd9ce56aba2f6db9e3b56590336781d8fd45b6b1c13"
+    },
+    {
+      "bytes": 115687724,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0000.jsonl.zst",
+      "sha256": "bd510ecf99bdee4076993fc8f38d2462b59322d9f1e9733fd9bb3868b551e9cc"
+    },
+    {
+      "bytes": 116481606,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0001.jsonl.zst",
+      "sha256": "13a6746efe4400f6199c2f28acdf505d435f9f963718ee3baa86aedeafa9da09"
+    },
+    {
+      "bytes": 116791862,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0002.jsonl.zst",
+      "sha256": "bf108512a02e2d60d82937e52003ccb2cb4ddd68bbbc5e4114131c46f044aefc"
+    },
+    {
+      "bytes": 115869253,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0003.jsonl.zst",
+      "sha256": "e4f45764ff20eab4065968e0a658bd79889c157ff46efe5e1b16a6b5fda32f8a"
+    },
+    {
+      "bytes": 117278131,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0004.jsonl.zst",
+      "sha256": "c37b98341cc7211f0ae2bdaf3bcc011e08e7e846c4c2ed07a17a257fe1632273"
+    },
+    {
+      "bytes": 116621387,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0005.jsonl.zst",
+      "sha256": "a2d0507309af87f982a87d5532d3350ce9126b2229a17f33262d61386f55ecd6"
+    },
+    {
+      "bytes": 115902730,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0006.jsonl.zst",
+      "sha256": "06d1ec995f05bca5afef21a1d3e959b29159f89029776e250c523077bc266627"
+    },
+    {
+      "bytes": 115749540,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0007.jsonl.zst",
+      "sha256": "0fd9710b81c2bda157515500754c15215d6be57cd4d6319ae594ad1898166baf"
+    },
+    {
+      "bytes": 117073377,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0008.jsonl.zst",
+      "sha256": "84c468b9684b0af921f5f659d096c4a612be5c041777b6bacd6d9cd25337a660"
+    },
+    {
+      "bytes": 116195162,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0009.jsonl.zst",
+      "sha256": "9a0eb962d3301b7e02cbb51b09e4592eec7c985270807f308ef60b827de56e1f"
+    },
+    {
+      "bytes": 114488699,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0010.jsonl.zst",
+      "sha256": "7dc71ae2dac0244aedc49df19ae387b25ff2e06383c0b69bd97401efc4ba647e"
+    },
+    {
+      "bytes": 117154720,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0011.jsonl.zst",
+      "sha256": "0f54591e7b433e7e92aa6f919c126b6b17eeefa68cee06ccd8b9a715e7037f57"
+    },
+    {
+      "bytes": 115592974,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0012.jsonl.zst",
+      "sha256": "8cb3d5ede819f7482648e65d7abbef4658bad8335f3a211b9cf28a2a1d5035eb"
+    },
+    {
+      "bytes": 117121791,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0013.jsonl.zst",
+      "sha256": "0f5e764ad13a7f411553116d396077dac7ce46c971223b7c9af9c2d3ea0cb8b5"
+    },
+    {
+      "bytes": 115128591,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0014.jsonl.zst",
+      "sha256": "1935d89dbe89e3b9362d01c929d0facc0df03532d6d1d3472a38ef73e4678be1"
+    },
+    {
+      "bytes": 115595341,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0015.jsonl.zst",
+      "sha256": "43a3abff3840d433d18347869dddee9e2e49a1585235065713bcd9ec09e303c2"
+    },
+    {
+      "bytes": 115203021,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0016.jsonl.zst",
+      "sha256": "3f079e64f7a0803cf968fd55d0c9b35cab455e07f6431aa6f75d27f906da9138"
+    },
+    {
+      "bytes": 115219282,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0017.jsonl.zst",
+      "sha256": "797c8fd322048855af27e40a0023fba051df31fe9eaa2ba3a428079d3eaa274f"
+    },
+    {
+      "bytes": 117918253,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0018.jsonl.zst",
+      "sha256": "b38225cd7ec7e2cc1b9c85ab172e51218ab235fafd0cf7eb5d24b20122b1226f"
+    },
+    {
+      "bytes": 115913338,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0019.jsonl.zst",
+      "sha256": "5645007954f6188081c974bca4e90fd8c5ae41ba310d7cc398949e68a02de1cf"
+    },
+    {
+      "bytes": 115227963,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0020.jsonl.zst",
+      "sha256": "e69d802bee3215cd28c81def589c83b0f4124ee4c21431d64e088c9661232759"
+    },
+    {
+      "bytes": 116377833,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0021.jsonl.zst",
+      "sha256": "d26d5a4707ab9166b7cfefbdefc7e58a87987f03b656f47bf20be5b190711e91"
+    },
+    {
+      "bytes": 116648552,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0022.jsonl.zst",
+      "sha256": "71c9b53bec9e6cc3784c23817fe5d27a0a1f0d5cc781aac903d4b8ae9097bd16"
+    },
+    {
+      "bytes": 116693254,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0023.jsonl.zst",
+      "sha256": "c7e79813273cb089e846d0aacc7bb4b6d40d770e6430bfdcb6a50c3356512187"
+    },
+    {
+      "bytes": 116461839,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0024.jsonl.zst",
+      "sha256": "b58e186916b38f6d3316bbd0a9fe372f318d74931f1b73721b420cb7775f65da"
+    },
+    {
+      "bytes": 114584517,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0025.jsonl.zst",
+      "sha256": "a3a6d65845e64ef9dc4aacde4be7ff196256d2c2518fc7c1c3812b084ecd0e9a"
+    },
+    {
+      "bytes": 115724199,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0026.jsonl.zst",
+      "sha256": "94a5fdbb2530e10188fd34e25beb9cef3702f9fa9b682ea0fff3cbc0d08fda5f"
+    },
+    {
+      "bytes": 115920315,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0027.jsonl.zst",
+      "sha256": "ef010a663e98b39cf2fc912c9377422c7a99aad6e22c0a58f6c553b77d83a609"
+    },
+    {
+      "bytes": 117212721,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0028.jsonl.zst",
+      "sha256": "2792aa4aaaa054ac3e367a159f44f25b4362ea7772c894c39fee03312e3694a2"
+    },
+    {
+      "bytes": 117046041,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0029.jsonl.zst",
+      "sha256": "73492f7c7d741094c4608489de8786eefc3d86cf4a6d3e955684b9e5d9d13ceb"
+    },
+    {
+      "bytes": 114584214,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0030.jsonl.zst",
+      "sha256": "a118db13fed9fcbba09941a7b644ada5f10d4e8179aa833b18fa46ff44391b9a"
+    },
+    {
+      "bytes": 115718582,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0031.jsonl.zst",
+      "sha256": "8cbd936ed453241164fe7313565a0951c9ac477201d5f50b364337204b1c0fcc"
+    },
+    {
+      "bytes": 118636018,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0032.jsonl.zst",
+      "sha256": "d4a68186193d55829378abf2b6902e50fc5b82f95d38b61317d04da2192bc774"
+    },
+    {
+      "bytes": 115715122,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0033.jsonl.zst",
+      "sha256": "4434d1bd8cfa14e091d7b6884cac931f12b0e742056ec81ee806b928398d32fe"
+    },
+    {
+      "bytes": 115508649,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0034.jsonl.zst",
+      "sha256": "9eadb6dd3f1ca2f4c0b04e4fa5a297d8fabacbc280b93a2048b89ab4e0175c00"
+    },
+    {
+      "bytes": 117070878,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0035.jsonl.zst",
+      "sha256": "ee13037eda70431f436be972074bed4c15e240abf9f9004c98d232abc986a966"
+    },
+    {
+      "bytes": 117140188,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0036.jsonl.zst",
+      "sha256": "d1a0fd0d6482115862c81443ab5fb4e9bf49173f0832c42111965cdd9c362fcd"
+    },
+    {
+      "bytes": 115793743,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0037.jsonl.zst",
+      "sha256": "62e03a85d3a7d1f5b7d62736d9d25d9b9d8ceca52866268d0d2ac2478c20c088"
+    },
+    {
+      "bytes": 115864913,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0038.jsonl.zst",
+      "sha256": "103439d7bce1f1c0153cd28be92ccb025ef867497c91318a40c5a262209bcbe6"
+    },
+    {
+      "bytes": 116359471,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0039.jsonl.zst",
+      "sha256": "847a2f814af13be337fb76b7df47f8d500ae1450ac1d9b0c9f7cf15d7fdea0ec"
+    },
+    {
+      "bytes": 115827424,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0040.jsonl.zst",
+      "sha256": "1c26d154ddd979230998eefbe19af33e6242e767a920d977915f92f70da9bfa5"
+    },
+    {
+      "bytes": 100145624,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/python0041.jsonl.zst",
+      "sha256": "b8c217a5cbe0d61fdec0da733e03ce98db652218bb974cea1d0436cf962bc89c"
+    },
+    {
+      "bytes": 54474201,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/r0000.jsonl.zst",
+      "sha256": "f659195744f757c83b969787b2bf6f8e0ec65c034a6d1eb30dfa55c9dd9e686b"
+    },
+    {
+      "bytes": 262218789,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/tex0000.jsonl.zst",
+      "sha256": "a8f1a543c65593b326190ecc02e61fce41459bfbb30886580fafd6480cb2e632"
+    },
+    {
+      "bytes": 259295920,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/tex0001.jsonl.zst",
+      "sha256": "9f31d20024b5311cb62dbfa6c60bc76cbfd2a8f68d0f10d13685a0877ccd890e"
+    },
+    {
+      "bytes": 26274775,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/train/tex0002.jsonl.zst",
+      "sha256": "d23aa51b2f4759088f7abc4ccf0a320e5e9928fd44706ac989357a466a857d3a"
+    },
+    {
+      "bytes": 87669,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/agda-validation.jsonl.zst",
+      "sha256": "a604b46104276ed98396b74dc865476a020848999d482cdbb6ba15a9cd67eae3"
+    },
+    {
+      "bytes": 58438,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/c-validation.jsonl.zst",
+      "sha256": "7635f191e08fc39c5220953db9d81a72489f408153ae76a429f561ddaa2af943"
+    },
+    {
+      "bytes": 2691406,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/cpp-validation.jsonl.zst",
+      "sha256": "f1d30cbd7152981347ac05e4a4d3a06b98f0b74936159586081eb3382209e04c"
+    },
+    {
+      "bytes": 1943225,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/fortran-validation.jsonl.zst",
+      "sha256": "669591cf35553260d786221442bd113359694b092801e24cc4803f52f2c8ce72"
+    },
+    {
+      "bytes": 8347,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/gap-validation.jsonl.zst",
+      "sha256": "2acd97f2d5f06e645115c9032614dec8891ad95744374e2fa49832f31c49a18e"
+    },
+    {
+      "bytes": 761850,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/github-MATLAB-validation-0000.jsonl.zst",
+      "sha256": "14554658f6a95215f013e573ebeaa45e8c41ace0d598d487713168c551df2ef2"
+    },
+    {
+      "bytes": 2058655,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/github-coq-validation-0000.jsonl.zst",
+      "sha256": "f6668131b0d2fb98f4570ee0e62092d8adef8f7d93816ec5d2a27b26e1b357b0"
+    },
+    {
+      "bytes": 775392,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/github-isabelle-validation-0000.jsonl.zst",
+      "sha256": "33f21725ebf2385dbbc5a5dc9e6b1efd44e7271a984edcb22f045fdf178ad3f4"
+    },
+    {
+      "bytes": 695474,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/github-lean-validation-0000.jsonl.zst",
+      "sha256": "bad34f5a3a6880789958aff0cc40b1da07d60bef8d3ade5f835f14deeb072d43"
+    },
+    {
+      "bytes": 28914,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/haskell-validation.jsonl.zst",
+      "sha256": "3f02df1f916d83dd53b923230de820497a9b0c3764b5cc237c373996c3d527fc"
+    },
+    {
+      "bytes": 51404,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/idris-validation.jsonl.zst",
+      "sha256": "8e8e40ccb6326b23cd4945905c9e8a59dcea05f140f7845f01a6c165e42b5580"
+    },
+    {
+      "bytes": 604679,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/isa_proofsteps.jsonl.zst",
+      "sha256": "2b4e8cfd0a3a5e44413ba5aa76ed5b56a6d5eb20e7416427640d6c8767bcfafe"
+    },
+    {
+      "bytes": 2027002,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/julia-validation.jsonl.zst",
+      "sha256": "3d95e674716d5b04348c7b26f8c748b0401924e7143548216e5f96da393ade2c"
+    },
+    {
+      "bytes": 623451,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/jupyter-notebook-validation.jsonl.zst",
+      "sha256": "e2158dd5ae3ece06299034dcf1cdc22122ec29b78076982b8a64108e22b9d905"
+    },
+    {
+      "bytes": 49985,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/lean_proofsteps.jsonl.zst",
+      "sha256": "d7c033a044eda69ee86cab405c74851f27f8cc76a4eea7214c0df1b1a990d68f"
+    },
+    {
+      "bytes": 4116,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/maple-validation.jsonl.zst",
+      "sha256": "6e80909c769718666d1e45fd2b875a38c7ae77f603ddc74108805a735b1d8942"
+    },
+    {
+      "bytes": 24039437,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/python-validation.jsonl.zst",
+      "sha256": "1aca50a25061ae1a5b2ebf94a1c4172816f30c5701f37e83ab9aeaf3e4719566"
+    },
+    {
+      "bytes": 295365,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/r-validation.jsonl.zst",
+      "sha256": "0ac732c29d9da7efacfee30ab2dc4cc3e2f19b01e2211fae0716bcdd66765d73"
+    },
+    {
+      "bytes": 3100822,
+      "disposition": "reused_verified",
+      "path": "algebraic-stack/validation/tex-validation.jsonl.zst",
+      "sha256": "b260b28e20df31c0bcaaa2e1348e27c2b6aba66a8fde708006f6040e84150088"
+    },
+    {
+      "bytes": 923954,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_000.jsonl.zst",
+      "sha256": "6cc63607ba350fe93763454a98ea1f6eae6f0b37986c0d01a76e8e969cf637a6"
+    },
+    {
+      "bytes": 1463263,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_001.jsonl.zst",
+      "sha256": "c9dccb7b2eac96107acad2c7293a8045331ccd94d0d3f362a26883af02464055"
+    },
+    {
+      "bytes": 1308598,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_002.jsonl.zst",
+      "sha256": "5e866b636cbeb978debced53c358c5b31d9036b3f1c3514407faa8fc313dc430"
+    },
+    {
+      "bytes": 1159844,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_003.jsonl.zst",
+      "sha256": "dcdcb19557160ba856f4d3dbab14dc441c0ef1c54672555581971c5e6cb9aae0"
+    },
+    {
+      "bytes": 1315901,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_004.jsonl.zst",
+      "sha256": "2deda6ca1e4ec01a83dc32efca7b71850e73a6450f94113f40c878a4355770e7"
+    },
+    {
+      "bytes": 1079516,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_005.jsonl.zst",
+      "sha256": "8d1fa66ab31c7a132eef141a1ddf97f67ebf0cc6d92a0592baae6df3e7af1bee"
+    },
+    {
+      "bytes": 1557401,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_006.jsonl.zst",
+      "sha256": "22d4435701bbec5d44ffaeec2d1412b58cef8b8faf01098524d92f67aa1afa37"
+    },
+    {
+      "bytes": 1500387,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_007.jsonl.zst",
+      "sha256": "8e4684574595776a7b835a35f4b3a8999c547e982c697f00aca6590f0aeb2c9b"
+    },
+    {
+      "bytes": 1387339,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_008.jsonl.zst",
+      "sha256": "81fb330a6adcd5fda982095588c721067b51551a0467c56cbfeb1bfdab3451c6"
+    },
+    {
+      "bytes": 1091438,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_009.jsonl.zst",
+      "sha256": "8f4dd857e00064683d88aed417c0f2ca5a52008734a528231e9e03fa9cba363f"
+    },
+    {
+      "bytes": 1370862,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_010.jsonl.zst",
+      "sha256": "8abc2bcd69f65a1a9f398ab575c278b7c97955ab7fb506399ee9723980756e02"
+    },
+    {
+      "bytes": 1123682,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_011.jsonl.zst",
+      "sha256": "808fc921f82ae430fa303e7cd502fd91665d918782a4f5ac5a6a2906a6027467"
+    },
+    {
+      "bytes": 1695195,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_012.jsonl.zst",
+      "sha256": "2650b72c8f3afd40c487c14cdd981b32300e7126bac2febedeef12812b90cd90"
+    },
+    {
+      "bytes": 1179927,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_013.jsonl.zst",
+      "sha256": "594fb2ce8431585330958d1a8b0a4cc5ce5dd9011e36487c954c5ed451d65dee"
+    },
+    {
+      "bytes": 1542567,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_014.jsonl.zst",
+      "sha256": "1ad4a458bf93e6257f63e38a1dd8f2bc59ee10524598638da231790a58943aa5"
+    },
+    {
+      "bytes": 1262613,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_015.jsonl.zst",
+      "sha256": "f91f257ab74a507848bb5fce026f6fd220367888855891f32936f87d38e0f886"
+    },
+    {
+      "bytes": 1608453,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_016.jsonl.zst",
+      "sha256": "263b67a4ded01c9289df62b46b34dc09d08bee1d3234ccb58c0fd9d7659f93e9"
+    },
+    {
+      "bytes": 1428540,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_017.jsonl.zst",
+      "sha256": "915f5c3aac2d15df5de099de9c4451b95b1c52fd8127124e8be70533d285c71f"
+    },
+    {
+      "bytes": 1279277,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_018.jsonl.zst",
+      "sha256": "d203632204697c6daab4d23c83ad0169bb15997eec849ccdf0d4a4766cddd454"
+    },
+    {
+      "bytes": 1318127,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_019.jsonl.zst",
+      "sha256": "8918b4ca77d6128910e2a7c308e9883e5824d15fa284d10e6b7f3ebd369855d0"
+    },
+    {
+      "bytes": 1808278,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_020.jsonl.zst",
+      "sha256": "b0680c6a64767730b4571a2fa13e557666aa420eec76cdc3de34a6234c6cde6c"
+    },
+    {
+      "bytes": 1241649,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_021.jsonl.zst",
+      "sha256": "14ba9ddf39a3e743c3dff492ed49927ba2628dc78292c69fc3ae5e77d33f1572"
+    },
+    {
+      "bytes": 1201867,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_022.jsonl.zst",
+      "sha256": "fd05df1ce72280cc1c297e6ba81fa35af4198d40d130c6a912d36417b790aa78"
+    },
+    {
+      "bytes": 1266363,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_023.jsonl.zst",
+      "sha256": "b2c267a34ae3f4303aedefb9528d908d2a23f58d306968b0cfcf02be85058b04"
+    },
+    {
+      "bytes": 1218937,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_024.jsonl.zst",
+      "sha256": "9b36cad7bba9d612abdc70e67b99cf6cc35612c206191e1cd2b8b10631187531"
+    },
+    {
+      "bytes": 1234202,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_025.jsonl.zst",
+      "sha256": "802fe867725762d2d790af0b31976890804c92e64b475e1c5942734d06c6816d"
+    },
+    {
+      "bytes": 1471916,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_026.jsonl.zst",
+      "sha256": "f592aaf0533c9f538f23412312d70f30b024397026979df23f12ed554e3f7cd0"
+    },
+    {
+      "bytes": 1357079,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_027.jsonl.zst",
+      "sha256": "a3a86e560dd00d7b5aa6aa1c582ae172f09206dfea46b7d8453c4244bf5a1b97"
+    },
+    {
+      "bytes": 1299240,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_028.jsonl.zst",
+      "sha256": "89385e1942afd6495822141a204c7070ae2405a90d4d40a8ac2deec00afd6e49"
+    },
+    {
+      "bytes": 1370149,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_029.jsonl.zst",
+      "sha256": "496ea56cebcbfbdb6ec63ebd5bcb9d9ce7647530f4d4f5551c5a8e820d1eda2e"
+    },
+    {
+      "bytes": 1684876,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_030.jsonl.zst",
+      "sha256": "02bdb62943081811d6ec9667ba171496d427db5121c1cf9848e4aa4afebd9b41"
+    },
+    {
+      "bytes": 1116001,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_031.jsonl.zst",
+      "sha256": "c6f86f7045aabf315e68364b05c9e0872de5cc9ae576118af132e7da694380e9"
+    },
+    {
+      "bytes": 1542222,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_032.jsonl.zst",
+      "sha256": "be7633679912a61f914110fea19ed53da22c4a0bf82090d8d27c68f75d240430"
+    },
+    {
+      "bytes": 1825876,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_033.jsonl.zst",
+      "sha256": "aa49932a7639390ef34c5087872c16f0aacc348746e4f34fe259d03305d3cc18"
+    },
+    {
+      "bytes": 1598757,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_034.jsonl.zst",
+      "sha256": "f445f911b56b45282c06b6705dac203c6539cc6ddce1fa4770f602522a4446ed"
+    },
+    {
+      "bytes": 1345445,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_035.jsonl.zst",
+      "sha256": "6099c589f8341d31d8fd8087c2e30b2a33bdedafad92bc3cce6b2ef91cf484f5"
+    },
+    {
+      "bytes": 1607844,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_036.jsonl.zst",
+      "sha256": "06eaa8b08bb7a7cdccd9e1b8b867bc316f60a4ca2edb53e6622d09c441b12305"
+    },
+    {
+      "bytes": 1214544,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_037.jsonl.zst",
+      "sha256": "c5e1bd7d372ef9eefbc9e4dd8966ee42a840d2bcf6c09e516c59410cc1395856"
+    },
+    {
+      "bytes": 1041128,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_038.jsonl.zst",
+      "sha256": "dbf9cc3e5563375f1d498e9deb09a5a662b6b0cf5bf757f8888cda13dc20a461"
+    },
+    {
+      "bytes": 1310037,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_039.jsonl.zst",
+      "sha256": "f7558143ece365ef14e192b5900d0ecee3cfd4ef62163fb469e94bdbf52fe347"
+    },
+    {
+      "bytes": 1311390,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_040.jsonl.zst",
+      "sha256": "3d095713aa1afae6882c626e80cfe5cc21df8c95581d645c618edee4761edbda"
+    },
+    {
+      "bytes": 1264825,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_041.jsonl.zst",
+      "sha256": "630d1dfe8f83ee79a74e48075630abb6992a83938b99e8436b34ef5b06917ebf"
+    },
+    {
+      "bytes": 1292281,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_042.jsonl.zst",
+      "sha256": "02ee1b5ce67309bd3950af05f8efff12ae129604f8cac629d62b1e8e6c842ba0"
+    },
+    {
+      "bytes": 1407010,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_043.jsonl.zst",
+      "sha256": "15553c4d93733129c3be73cccde1d22ea4643ee563ba72f566d2c2ddc9d17abe"
+    },
+    {
+      "bytes": 1009433,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_044.jsonl.zst",
+      "sha256": "2026997485197e9f23804acc2498c8d3bde6a5fe4b8241faacefb5a610d5ec56"
+    },
+    {
+      "bytes": 1317824,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_045.jsonl.zst",
+      "sha256": "b285f054fc4957ba9fbdc1a2ea90fd167074c06bbb3c43a53812cb5ecd842c46"
+    },
+    {
+      "bytes": 1497762,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_046.jsonl.zst",
+      "sha256": "c457f340ff081dc29f42ab4a6e86fc5a8d02dad67439693bd8b0833243c98a0e"
+    },
+    {
+      "bytes": 1025271,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_047.jsonl.zst",
+      "sha256": "c599da1fd198640eff136b8ae57d83355599919430777fc35dbc1f88c5b14932"
+    },
+    {
+      "bytes": 1229588,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_048.jsonl.zst",
+      "sha256": "32b7198eb766d9bbdae70a181ae5c0f6087216fc73fe57e3c5982416b63e4f8b"
+    },
+    {
+      "bytes": 1047040,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_049.jsonl.zst",
+      "sha256": "d0bc04b51b165fdb8709f3461453e420f297a3019648368b6a26bb1ed77f2d5c"
+    },
+    {
+      "bytes": 1472974,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_050.jsonl.zst",
+      "sha256": "7ca728a64e7b5a9aa0acd7933ab40ef8f25aa5d2837ab327c289d47b36363b31"
+    },
+    {
+      "bytes": 1122406,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_051.jsonl.zst",
+      "sha256": "507fb72da062896e254b96d179cfce8fa0969336b416a82f02cde7019be402a5"
+    },
+    {
+      "bytes": 1319258,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_052.jsonl.zst",
+      "sha256": "2956db34dcf1d332792b56951afa0e91be8fe6c8026942f2d24e0ad8e6b9ad3d"
+    },
+    {
+      "bytes": 1478237,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_053.jsonl.zst",
+      "sha256": "dc95cfbfe0974fa5f3656c317e34488ff87c0046b1e023cffda7760f17b12d0e"
+    },
+    {
+      "bytes": 1601542,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_054.jsonl.zst",
+      "sha256": "d0bfabf00d3b792c1f82f724f5e59812b875d1ce15eec7899db1ae989cf924d8"
+    },
+    {
+      "bytes": 1618632,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_055.jsonl.zst",
+      "sha256": "55144936d124f1984bc7159b5f73a2632d3458e18c8ea073a16e328e20a1e984"
+    },
+    {
+      "bytes": 1136217,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_056.jsonl.zst",
+      "sha256": "22ef553b1f2ed3ec01eef89a1bdd6f6d799c922042c6072b5bf4a97d94988893"
+    },
+    {
+      "bytes": 1253057,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_057.jsonl.zst",
+      "sha256": "1cf0ef61c8f14a41e24453efa310a0087ab1cf1cda1600ee3e2058ad6f403e0e"
+    },
+    {
+      "bytes": 1213108,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_058.jsonl.zst",
+      "sha256": "54b9ebc3074174b489f4568c3aa7202ea020ccbc1eb87e0ae296a7560154000d"
+    },
+    {
+      "bytes": 1488619,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_059.jsonl.zst",
+      "sha256": "d723a9e5bf21ff93355796b71c4a3428d2dd0b8c1cae045b445bfb6b2d37d4f0"
+    },
+    {
+      "bytes": 1692087,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_060.jsonl.zst",
+      "sha256": "7f94e983a6b63b64041bfe55a3056e41d3a9daab7ffa5691d2e89d03197537c9"
+    },
+    {
+      "bytes": 1158826,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_061.jsonl.zst",
+      "sha256": "6a2d39d639be13cc14915c2a80ce84f4fb1146ba86472f4f0c24b3d8c9975373"
+    },
+    {
+      "bytes": 1739654,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_062.jsonl.zst",
+      "sha256": "63b8c48356d1c85b6d19ca206528c01aa05c8b01b4f7e9c7585ff2ba92fdcf0c"
+    },
+    {
+      "bytes": 1080641,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_063.jsonl.zst",
+      "sha256": "e7e92aa23acdaee1986be0f91baa88cac0bce81ca15413e282757de17d9fbb42"
+    },
+    {
+      "bytes": 1529982,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_064.jsonl.zst",
+      "sha256": "44d3f54a1a05670223504ec5fddd474deba693e096e6c742492b368035a30177"
+    },
+    {
+      "bytes": 1407000,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_065.jsonl.zst",
+      "sha256": "d8fb9ab1af0a389e2c6255159720eda62870f3ad75c5f306135d475182631c0e"
+    },
+    {
+      "bytes": 1219522,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_066.jsonl.zst",
+      "sha256": "d882078c62cd17090bce8fe4532111f78d85026da23c86f03f44f9c7678157b4"
+    },
+    {
+      "bytes": 1374110,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_067.jsonl.zst",
+      "sha256": "7bbc951014d8de993541a270f1b10b227e9b385f81b12d5a4f56e992916c384a"
+    },
+    {
+      "bytes": 1643257,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_068.jsonl.zst",
+      "sha256": "21f92ef85dd141d3a16efb2b4d18edbc7a23c6a7e6429b194e70c93932539e18"
+    },
+    {
+      "bytes": 1595645,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_069.jsonl.zst",
+      "sha256": "7cf90f32ba19e7dc208a66e8f4449fbd8ad87518da42f318f919f5c797a064f0"
+    },
+    {
+      "bytes": 1030420,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_070.jsonl.zst",
+      "sha256": "4d10ee20964fdc0c0a0ef5bf858ff387a67d38ad213969c7350a1a368e58fc80"
+    },
+    {
+      "bytes": 985338,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_071.jsonl.zst",
+      "sha256": "00e1f7c3f5918ac83c85094ead2bb625d4e7e8b03937108afcba51758a220a46"
+    },
+    {
+      "bytes": 1285115,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_072.jsonl.zst",
+      "sha256": "b1930f7ff2c10c0c8bfc25012a073c005aa270f9f42bb57a5c06453a4d68782a"
+    },
+    {
+      "bytes": 1278802,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_073.jsonl.zst",
+      "sha256": "bfa9faffc47c1062a04ce1dc8bad936dfbbbd6e52b0f69684f1a419d883f2627"
+    },
+    {
+      "bytes": 1280404,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_074.jsonl.zst",
+      "sha256": "cc4c58d2c246080385c1db6aed4570fe30b2349756e259ac7845c88fc979bbb4"
+    },
+    {
+      "bytes": 1368661,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_075.jsonl.zst",
+      "sha256": "e4b8f8f27262f0a9907252fbc5c85ec143dc9406c38d075ddd18978c66dcc4c2"
+    },
+    {
+      "bytes": 1556516,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_076.jsonl.zst",
+      "sha256": "d1adae21033937e11ff08eb7a2581052bd9f027cba1c4902f174dcc7df7d967c"
+    },
+    {
+      "bytes": 1529001,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_077.jsonl.zst",
+      "sha256": "743ce44920cd0c130c440991a16e32ad037cfab67ccc909acfbea5ed568bcaa8"
+    },
+    {
+      "bytes": 1357670,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_078.jsonl.zst",
+      "sha256": "8baa0b176f3b66b8adc67c67a720adcc52558ff256fac1581d5520331b8569ab"
+    },
+    {
+      "bytes": 1363693,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_079.jsonl.zst",
+      "sha256": "39f0f087c7d281606146ed9a15629335ea0608fc3c24837ef0d8d2ec65336d0c"
+    },
+    {
+      "bytes": 1090605,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_080.jsonl.zst",
+      "sha256": "29c0718c72bce481e1b8530df2de4e684b5187c7dbe6e28852e02bf5ed973cb8"
+    },
+    {
+      "bytes": 1365791,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_081.jsonl.zst",
+      "sha256": "2105335784dfb1829bfe64bdae53acdc85344737cfacdb5c6706f11c26e2e2bc"
+    },
+    {
+      "bytes": 1245337,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_082.jsonl.zst",
+      "sha256": "7738a3618ab2a5483b4904fc25cc0db9cb32c636284c6026b187b75ee7a30f8d"
+    },
+    {
+      "bytes": 1632268,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_083.jsonl.zst",
+      "sha256": "75c40abb998a6894b123653447191128d63c6c528d1683eda0558aa7e8a215ed"
+    },
+    {
+      "bytes": 1158198,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_084.jsonl.zst",
+      "sha256": "095d9a9ce65d7d85c24802617a0ed12fb971acb21572657d4bbb6ddb137083b6"
+    },
+    {
+      "bytes": 1457416,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_085.jsonl.zst",
+      "sha256": "3fbf2909ee0753e9969fb01e539f7f59ce840b551b72491c21f95a4c50f54d6d"
+    },
+    {
+      "bytes": 1378066,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_086.jsonl.zst",
+      "sha256": "ca6a5986aa971c46de3622f7ac34185ed362bc17153d61b316f3374de275e5da"
+    },
+    {
+      "bytes": 1360838,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_087.jsonl.zst",
+      "sha256": "9a367056742931c29f29760879583bf5b309043a06cf627cf2cc8ddc00156cb8"
+    },
+    {
+      "bytes": 1088418,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_088.jsonl.zst",
+      "sha256": "5354bc9f070bcc9c83069e3889b7dd9b30396ec93be6b6e506dca09a8e8ca0b3"
+    },
+    {
+      "bytes": 1087098,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_089.jsonl.zst",
+      "sha256": "3cd3014749dde238b4eb4e5a61670cfef743c483501566f9b3818a4f8259f547"
+    },
+    {
+      "bytes": 1347367,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_090.jsonl.zst",
+      "sha256": "a45c322cf0b8dfd1ec91ab2a7f5682f90426e66e02d750fe353c39ed1ff48147"
+    },
+    {
+      "bytes": 1279884,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_091.jsonl.zst",
+      "sha256": "40a0c0d4f3915164184ed0a400d75e01da4eaeea6db3aa12b6a295d5fca49bc2"
+    },
+    {
+      "bytes": 1211369,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_092.jsonl.zst",
+      "sha256": "ecfc3cfaafac0fb93e7cd31288afc1a750f3a431a36db7b35f1991ee3723acce"
+    },
+    {
+      "bytes": 1511739,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_093.jsonl.zst",
+      "sha256": "c5bd75a4532079d2a72cb8493d24997370e565514043522f26ed3b21e6ad0522"
+    },
+    {
+      "bytes": 1498231,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_094.jsonl.zst",
+      "sha256": "682890302bbe2960ff228c85ffcd6e7aecee607ab84428941f9dd6da350e605e"
+    },
+    {
+      "bytes": 1324550,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_095.jsonl.zst",
+      "sha256": "a96750f51d30ff92f6a03c8f44fff8818fa17bba91d30c9fc6093f593304b63a"
+    },
+    {
+      "bytes": 1284606,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_096.jsonl.zst",
+      "sha256": "5b10099bc102947a0ea4586ee26ccf2d77ba7ebb84648fac37adbdbdd14e17d5"
+    },
+    {
+      "bytes": 1680614,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_097.jsonl.zst",
+      "sha256": "354b47b41050f30c4d06c4afd0ff94506af709f8627c779c024ae349b03d47c0"
+    },
+    {
+      "bytes": 1133585,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_098.jsonl.zst",
+      "sha256": "5b12aab61bb395f77ecfaba30b93409fa2897ce3338f65400123e2e9b96c998a"
+    },
+    {
+      "bytes": 1086326,
+      "disposition": "reused_verified",
+      "path": "arxiv/test/arXiv_099.jsonl.zst",
+      "sha256": "085b19e8f2ce5278b8dbc6d75df3c0f1b86379fb7975f3ab10292ce57fcc7205"
+    },
+    {
+      "bytes": 219047026,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_000.jsonl.zst",
+      "sha256": "44afbfe594b8a289fd54e9937461b26629c6c5632dcfb64f78ba65bfbc1edecc"
+    },
+    {
+      "bytes": 226123838,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_001.jsonl.zst",
+      "sha256": "78f60b210253cc790268b1fa6bf9a157331a9a336857ed4d6da63b302b5c769e"
+    },
+    {
+      "bytes": 268678417,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_002.jsonl.zst",
+      "sha256": "35329492e7f1f89d3423561bfe75ad6d36f7636f15b3f34e0ff1364cc5dc7775"
+    },
+    {
+      "bytes": 248381410,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_003.jsonl.zst",
+      "sha256": "d3728a425ad9e87e1efc24c8d7971ea0db24598e1ab882ac45ac4821c40cfa24"
+    },
+    {
+      "bytes": 241852577,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_004.jsonl.zst",
+      "sha256": "bf35fdee1002bc44135b6b1636f5c4e47083e8c1d06485af109cda55e2c6653a"
+    },
+    {
+      "bytes": 260686633,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_005.jsonl.zst",
+      "sha256": "d4c3a8eafce124edbd68ada52b78ffc54b988e092cd7c3bfbe0c35f8f17b4a26"
+    },
+    {
+      "bytes": 272263549,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_006.jsonl.zst",
+      "sha256": "9635ba594810759f8fa4b4d82c5c8272aa8efddbebf83bcbf66db7793004f355"
+    },
+    {
+      "bytes": 262187318,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_007.jsonl.zst",
+      "sha256": "d6ed0d494f8e2dee73c81bece87d3f8f4935689f0d59466f36a3be4e731b013c"
+    },
+    {
+      "bytes": 267396091,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_008.jsonl.zst",
+      "sha256": "fbe21b2aadea2d323e96558a1af0b188cf845fcd4fa81f618785808e1b3b1319"
+    },
+    {
+      "bytes": 216638040,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_009.jsonl.zst",
+      "sha256": "8a65a9721454d41e4c2d8efcf0bf9ea89cd43d0a1bd66a9bcfa75a39d35caaca"
+    },
+    {
+      "bytes": 265009842,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_010.jsonl.zst",
+      "sha256": "080cf84022c74845f1bf597f4273552d123c043328b711fe74cbd8f2ac27250a"
+    },
+    {
+      "bytes": 220825859,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_011.jsonl.zst",
+      "sha256": "83c003c6177e25a1c51f834e2868e0389d1dcc0af9658046e6ec8f2bd1b52c17"
+    },
+    {
+      "bytes": 327250704,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_012.jsonl.zst",
+      "sha256": "326cae67da008cd08991f91308ff9f878dbafc044c8e504e45e7fc55144af317"
+    },
+    {
+      "bytes": 234087595,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_013.jsonl.zst",
+      "sha256": "8ab0a48de310443764bd59da7e1d95fcc450fc96985cb7bad54cda36ae85e61e"
+    },
+    {
+      "bytes": 282042317,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_014.jsonl.zst",
+      "sha256": "3592e725f6f1cc530d7514941090f5f9a75bf9a2c848394575a28da08ddcd973"
+    },
+    {
+      "bytes": 260622653,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_015.jsonl.zst",
+      "sha256": "6c1f0103b0df00a76af1fede1d4f9d8769ae5e91d52a730872f54ef41523015f"
+    },
+    {
+      "bytes": 276008389,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_016.jsonl.zst",
+      "sha256": "4bf65b1128024826520fb7b959912296e0cbed1553341f7531316a4894bd8277"
+    },
+    {
+      "bytes": 285589335,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_017.jsonl.zst",
+      "sha256": "8bd60da86c239556dedfc46a5eebd4cfb9f5098e985859d86e2019f924a6dd02"
+    },
+    {
+      "bytes": 264731528,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_018.jsonl.zst",
+      "sha256": "768cc3fbfdfc70dd60cf38d6bb3fd6163a9bb60ba70dffbb018cc05dd926b881"
+    },
+    {
+      "bytes": 276482067,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_019.jsonl.zst",
+      "sha256": "58246eda1b4e5c75ed72f578e6687933e1691ebb118550d38bd1b98f818e70e4"
+    },
+    {
+      "bytes": 301361565,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_020.jsonl.zst",
+      "sha256": "36230ca0111851ade8e0f32cb49cf256dd2b24c5786ec19ee39bdb0639ea1f62"
+    },
+    {
+      "bytes": 240445297,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_021.jsonl.zst",
+      "sha256": "8c393c6d0c78d3d3b01fde38e8a0a8f366d4b9f1c31a2f90d29f67a1f96720c5"
+    },
+    {
+      "bytes": 263058376,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_022.jsonl.zst",
+      "sha256": "3a204e6e7311e24fc0571fe222d1a10e9e412417b198883aed83f5478505698b"
+    },
+    {
+      "bytes": 250188982,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_023.jsonl.zst",
+      "sha256": "cab7a7f34178fbd51ca75b90cadb48cb723260fe21b7d2e3ce988db523b45984"
+    },
+    {
+      "bytes": 246152941,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_024.jsonl.zst",
+      "sha256": "7ce7ee577705e37205b1f3aa78c8fd04124286bc6572d96e8eed337f1e1f7d04"
+    },
+    {
+      "bytes": 243131289,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_025.jsonl.zst",
+      "sha256": "03cb597a3b7ec27ddc5e79f2f13bc707e5a390dad032f49b3232b86f736ba7df"
+    },
+    {
+      "bytes": 249841670,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_026.jsonl.zst",
+      "sha256": "ef0219e5495cb61a478c912b6d720c6862661d398840a04aa65ff15e3b6cbfb8"
+    },
+    {
+      "bytes": 231585266,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_027.jsonl.zst",
+      "sha256": "cd3c9a77284ca75cce5d1b739bbda17111cbe9e934996b86d740896208151795"
+    },
+    {
+      "bytes": 264112327,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_028.jsonl.zst",
+      "sha256": "73350a1ef2eb1f5771dc7066e219727b4fdf6ae9abc2dee19624109875b25dfe"
+    },
+    {
+      "bytes": 257527311,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_029.jsonl.zst",
+      "sha256": "4fa8efce49d7eaa392f4f7b60debb7441f67fb117525e4b747dd3249bab4eb95"
+    },
+    {
+      "bytes": 324279000,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_030.jsonl.zst",
+      "sha256": "c9b42c932d243afc8945f510c976169e1a46bb3735c8f22f70a5a12679ca94cb"
+    },
+    {
+      "bytes": 229111546,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_031.jsonl.zst",
+      "sha256": "e53286dded56e27afb52d71410760340dcadfbe4b01cb369028e2ac66caa0c50"
+    },
+    {
+      "bytes": 238398435,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_032.jsonl.zst",
+      "sha256": "d5905a4b6911b07207a4756908a5df4b5b87b62900637d9102fd9f99d10481a6"
+    },
+    {
+      "bytes": 295493514,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_033.jsonl.zst",
+      "sha256": "5a4b30ab32751217d196f3cb96202dba53d767dde3d7cdf2cdda1744901e6bfa"
+    },
+    {
+      "bytes": 308160433,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_034.jsonl.zst",
+      "sha256": "26f56a8da3386b40df1a63c66bb5bd7e122d479a2809810fe0fdbb8d7d07b63e"
+    },
+    {
+      "bytes": 267147907,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_035.jsonl.zst",
+      "sha256": "7ec7654ea604872b4b86fb93c2df25e0006e7c1772667b03fc9e90bd2e7d91ec"
+    },
+    {
+      "bytes": 235071831,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_036.jsonl.zst",
+      "sha256": "888d5eb28f3c3908b882e9c7efd3da58fdbdef6db877a1cdf4a85647699d2c9c"
+    },
+    {
+      "bytes": 258211954,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_037.jsonl.zst",
+      "sha256": "f93ac7b9b0cfd13034a75be8dfac208a4bac854e8fb8197d6ecb1fc38e7f3ff4"
+    },
+    {
+      "bytes": 228100055,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_038.jsonl.zst",
+      "sha256": "4eddd8d8d5cd77041471d44d9a8ccbd941f1ee553a83e9410d7523646a868c59"
+    },
+    {
+      "bytes": 254958384,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_039.jsonl.zst",
+      "sha256": "cbc5fb8689e85b6c6d5d5487b32900fd470201bbed0d73589bbda6ffa661e300"
+    },
+    {
+      "bytes": 243161153,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_040.jsonl.zst",
+      "sha256": "c324750429b8bd8d57ac0af1cc529569c6fd154dd03647c96b97a2f12ef44481"
+    },
+    {
+      "bytes": 234284897,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_041.jsonl.zst",
+      "sha256": "b084e4031739539228596c3fffc32f49b3969d35e497395f766a1214aae235b1"
+    },
+    {
+      "bytes": 273393651,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_042.jsonl.zst",
+      "sha256": "9e258f27ef5a5c1078e3a7c25ac5f68c995f6a601890e8bd69e032885a90ff89"
+    },
+    {
+      "bytes": 281858478,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_043.jsonl.zst",
+      "sha256": "df5ecfad5b77aa5e3d1a65e19b8ffb228fed9fe25e5252013f0f6172c40939a4"
+    },
+    {
+      "bytes": 244959213,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_044.jsonl.zst",
+      "sha256": "6ba2d6e484b0e996ceb9cf917c7e40d3c8518ae7dfacb4ca96a5aef8ac2f4dc6"
+    },
+    {
+      "bytes": 258935104,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_045.jsonl.zst",
+      "sha256": "34fc57f96acfe7d1f1a35371ce4fc9e8bd06daa9240bcaae92d6d460b0589bcf"
+    },
+    {
+      "bytes": 283627512,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_046.jsonl.zst",
+      "sha256": "7ba30c8330fc8754bdb125df1ce55fa2bbda334a8d7757633cfe2c0be5460779"
+    },
+    {
+      "bytes": 218204140,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_047.jsonl.zst",
+      "sha256": "59f82922ce9f47c1702598f0bcd3db56502e4b628aac566995d84cce509514c7"
+    },
+    {
+      "bytes": 246422954,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_048.jsonl.zst",
+      "sha256": "1cd713134f2aa5db07f81a3430d2df774d6df352121cbf960a5accca271596b9"
+    },
+    {
+      "bytes": 227302112,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_049.jsonl.zst",
+      "sha256": "dcd0e5d4244c49832b323002f5acfb0fdc1438b913506d9e1bd9827b93548b78"
+    },
+    {
+      "bytes": 271132102,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_050.jsonl.zst",
+      "sha256": "705d72cc4fe1ceba6a8c1712f39a86bcc532d9d96897a2e34ad7e0c2587ecefd"
+    },
+    {
+      "bytes": 274825447,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_051.jsonl.zst",
+      "sha256": "123a87e272813b96889eefadfdc82495dd864e285bc505a71c692fc3c6885bea"
+    },
+    {
+      "bytes": 267411233,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_052.jsonl.zst",
+      "sha256": "6cd50eed6eadcc48bd89e683b0f03ba3da0088022123347fa0a941a816b525bf"
+    },
+    {
+      "bytes": 264321562,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_053.jsonl.zst",
+      "sha256": "a62594fff529e33558a6343821fa803b88cf5818401928f5361788fdbbd8a59a"
+    },
+    {
+      "bytes": 259961263,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_054.jsonl.zst",
+      "sha256": "b447b64e9ec1403f6d73708d539adc042c7d88986d826dc33c5b4de88b103198"
+    },
+    {
+      "bytes": 273188154,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_055.jsonl.zst",
+      "sha256": "64eb34e44289426559b0d3905d1cbf28ad6b6da7241fdb825616951b1e33f8d0"
+    },
+    {
+      "bytes": 212294207,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_056.jsonl.zst",
+      "sha256": "616137fb6e5b04d31a14fc4578fcd989e5054a133b01e129abb2fde7fe89398e"
+    },
+    {
+      "bytes": 254957746,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_057.jsonl.zst",
+      "sha256": "58be3fe5bcbd45a0dc6b0d7ffbdd2652e6acd94f241d7bdccf67d36747955771"
+    },
+    {
+      "bytes": 246238273,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_058.jsonl.zst",
+      "sha256": "5ec4e68cb9d6292a17814a12e0d8073568c8bdca2166c330ec8aab33dc780d0c"
+    },
+    {
+      "bytes": 263553079,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_059.jsonl.zst",
+      "sha256": "bcf9d4929098a614d43c19bbc4188f3189da4de4d929ed83842995ae4c69201e"
+    },
+    {
+      "bytes": 297412704,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_060.jsonl.zst",
+      "sha256": "6b9dd793583ad2ad96d62dbf3ba48b8f44bcd976b8e7c103402795d2d9a465e2"
+    },
+    {
+      "bytes": 224307019,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_061.jsonl.zst",
+      "sha256": "58ef0036c75836ff30b0b36c98e51c58bee37b49c5af80a1bddb5c268654e3c5"
+    },
+    {
+      "bytes": 300945992,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_062.jsonl.zst",
+      "sha256": "a54f5c84e0976c96d733dc3d1d366ec7296406ba9b67dc9749b1dea19a98b253"
+    },
+    {
+      "bytes": 204088490,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_063.jsonl.zst",
+      "sha256": "42c7df220b49c111c7c15dcb7ad8a9e074175391f08271008c66f8145c53a429"
+    },
+    {
+      "bytes": 264051692,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_064.jsonl.zst",
+      "sha256": "8bd4402e154f2308ebb4ee474a1bdfd247ba743be3d960663c6744423990e41d"
+    },
+    {
+      "bytes": 251793786,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_065.jsonl.zst",
+      "sha256": "657a671a8e64b0bbdb726593b3430c429a892bc8de3ddaeaef310a35a588a431"
+    },
+    {
+      "bytes": 223783261,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_066.jsonl.zst",
+      "sha256": "bf1358d497c255c71f4f2114d9f2c4655ee77c4da4f9c61231495048de8e74a8"
+    },
+    {
+      "bytes": 259635074,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_067.jsonl.zst",
+      "sha256": "c2e9d39eeeeff3d58c55486e01574e07d6ccb0602b6da3c060d5e8f259c82bac"
+    },
+    {
+      "bytes": 275165839,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_068.jsonl.zst",
+      "sha256": "f3b1905b37b8f1868530f711f216bf2ca88f022bb1bce3ca52ba6f6ce90537ba"
+    },
+    {
+      "bytes": 265017404,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_069.jsonl.zst",
+      "sha256": "4d07e68de37837f54e0c7339da2e878674f04628db40c7e163969b0e2cc6be8e"
+    },
+    {
+      "bytes": 196622760,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_070.jsonl.zst",
+      "sha256": "1f34f5e77f455647ce33d7da83415448aeda337186b90c67da9f2c8658b88fe3"
+    },
+    {
+      "bytes": 259586112,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_071.jsonl.zst",
+      "sha256": "bc525b84e2786fc70f35632d8bc5562d60ab149ef051fde6532dbe7d571ef94e"
+    },
+    {
+      "bytes": 303344408,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_072.jsonl.zst",
+      "sha256": "00b44dba270e573ecbc9deda155cd18022b3d57214f7486693d6506e9c5e4af7"
+    },
+    {
+      "bytes": 247432248,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_073.jsonl.zst",
+      "sha256": "1162c576a0b32fd5d702af8c048350642fc7e3b2dd77cee89e0f595a0120d472"
+    },
+    {
+      "bytes": 251326394,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_074.jsonl.zst",
+      "sha256": "38b502714f11d5ddf83bc6ab544ef591d33d011765040d771203e53e69b45a70"
+    },
+    {
+      "bytes": 246003971,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_075.jsonl.zst",
+      "sha256": "c7d37397fd4b1035c0b4e8cba536f49c50f23fb7e97c804a29b3186be1026cca"
+    },
+    {
+      "bytes": 263998869,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_076.jsonl.zst",
+      "sha256": "f112c6ecb365b192af1538fdd65096af61910e6b7c34b5f9823373f1d8b88444"
+    },
+    {
+      "bytes": 261819695,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_077.jsonl.zst",
+      "sha256": "7bcacbdbadd8912f8f3213076a41093322dfcc5a1a55309f2b4268fa6eb2530f"
+    },
+    {
+      "bytes": 241983647,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_078.jsonl.zst",
+      "sha256": "f18209c99b8316aa7e0b04e7c7bc5b27c929846f6744bafbc1d9c34a21a947af"
+    },
+    {
+      "bytes": 244362548,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_079.jsonl.zst",
+      "sha256": "483a73440fb5eb9f9bead5c30b98290511e11d18d0d26984aa22f74aa28c222f"
+    },
+    {
+      "bytes": 224260434,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_080.jsonl.zst",
+      "sha256": "73d593a09c27e5a47dd808500831cf9860516a978daec26fdf8d5c2c5370055c"
+    },
+    {
+      "bytes": 251417488,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_081.jsonl.zst",
+      "sha256": "86d698ac16786d66627919de77a57547fa6554a1c45a77801bb3046d56968505"
+    },
+    {
+      "bytes": 272694974,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_082.jsonl.zst",
+      "sha256": "d98a583cb1243fdf6dd3bc3ff6e221de4c952c68fb9b89b12805103c13e75553"
+    },
+    {
+      "bytes": 270887386,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_083.jsonl.zst",
+      "sha256": "8bef937ccc8ee2396f2413b413d4cd04964f72565b526f295112ae5d896343e8"
+    },
+    {
+      "bytes": 267719791,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_084.jsonl.zst",
+      "sha256": "9c616fd0382cb21776b7060bd65fde40a44dd3fa9c7f3d09ade6abc6ba159ee2"
+    },
+    {
+      "bytes": 287811438,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_085.jsonl.zst",
+      "sha256": "a3a7d50f856ddaa4026df1f9b8519b1cf764e4be385a9f1f2bd5ae82426990fc"
+    },
+    {
+      "bytes": 226744823,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_086.jsonl.zst",
+      "sha256": "581d380c99159927c32724b07074f38df5ef5de98be2e7f44ed877b6aa1c4a39"
+    },
+    {
+      "bytes": 255494711,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_087.jsonl.zst",
+      "sha256": "9da8eba7ba667e1df9b3885e9d71d1fbce61913647ec5809c5c559c9941d6725"
+    },
+    {
+      "bytes": 232326461,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_088.jsonl.zst",
+      "sha256": "861e1978bf68bd6bbf5ce9d7ae79d306bd74a3b2e973f189a175ef4953ced5fc"
+    },
+    {
+      "bytes": 231994580,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_089.jsonl.zst",
+      "sha256": "13a6fe3220cff368a5b1545aedaa89586cebc88eef0837fa0e3af4d3d65345d2"
+    },
+    {
+      "bytes": 240144115,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_090.jsonl.zst",
+      "sha256": "0cb569f3a03de665c516f4c1e64f30bd3cdbe6d462ed7905ab76f96cb5c6a746"
+    },
+    {
+      "bytes": 266077450,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_091.jsonl.zst",
+      "sha256": "33978d3a919ed8fd76004b4d1bfbf15cfccb806fae4e9a07125db62c061a1d74"
+    },
+    {
+      "bytes": 260834447,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_092.jsonl.zst",
+      "sha256": "72178fd2e2bcce923baa3d81f3d633c1d8e9743e88b017885bb90057ba7be1c7"
+    },
+    {
+      "bytes": 289464144,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_093.jsonl.zst",
+      "sha256": "ed7a8162d2486c1340382fbb5189a408be3658c4ab896b2dfc22378f65808058"
+    },
+    {
+      "bytes": 266005202,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_094.jsonl.zst",
+      "sha256": "01bf53616504c670bc0738f4f7c9a4c86d05ab82d1f993305a4d0334f20ac1f2"
+    },
+    {
+      "bytes": 231627345,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_095.jsonl.zst",
+      "sha256": "72cc24f1b6328a38f861ff3aa6c98f6d1cce259d58b842f4bb5285346d111e57"
+    },
+    {
+      "bytes": 245000012,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_096.jsonl.zst",
+      "sha256": "382bd5494b0b2f856afbb9b0203aa325ae0132d13198b9ca2f8d0ec526fba76b"
+    },
+    {
+      "bytes": 265407783,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_097.jsonl.zst",
+      "sha256": "d92c4a5fa921acc60220fbf0fa1018adebfc3ddddde4dd1935d5d3f0d4e3028b"
+    },
+    {
+      "bytes": 220501348,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_098.jsonl.zst",
+      "sha256": "f197ad96b590b1ff08ab453898887258f0b6600706de8d8b169d2dd7a30234b2"
+    },
+    {
+      "bytes": 243144157,
+      "disposition": "reused_verified",
+      "path": "arxiv/train/arXiv_099.jsonl.zst",
+      "sha256": "ede7212ecca98df864f0551845bb470b95a83a934adb244dc3928d21c2d6bd3b"
+    },
+    {
+      "bytes": 1276647,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_000.jsonl.zst",
+      "sha256": "267ce757f2f17b111d75ee41cf18617517e6533a58a1ae352116eda5c28b2ccb"
+    },
+    {
+      "bytes": 1061280,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_001.jsonl.zst",
+      "sha256": "49e04ed4385e4438d099f69ce619bd5b748cbdd34ba5412fb7277d5796b45472"
+    },
+    {
+      "bytes": 1205569,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_002.jsonl.zst",
+      "sha256": "367630833153dca1c9e680f9e0f4fd6576c6f6cc9d1719b241eabccdb6a8522f"
+    },
+    {
+      "bytes": 1153701,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_003.jsonl.zst",
+      "sha256": "63a25c6c5ec761744dc9a372e7ceb34b2a2f659d7aedd6153184fc7bab626c23"
+    },
+    {
+      "bytes": 1116807,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_004.jsonl.zst",
+      "sha256": "e36413c1857e98bb2cc83720b2815e9918f3e39523c1051462e46f08e343574c"
+    },
+    {
+      "bytes": 1124158,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_005.jsonl.zst",
+      "sha256": "0a629be9d6e84544933701c2abb78f99123d1d19234ac9b259a2d617f607c1ff"
+    },
+    {
+      "bytes": 1184152,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_006.jsonl.zst",
+      "sha256": "16874ba6cb97a3cedcb362e265fce498d21f1ce723d6d5deb626cfe1624a5e13"
+    },
+    {
+      "bytes": 1395178,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_007.jsonl.zst",
+      "sha256": "7f51a82e5a83e9809b64366ab1b0cc8835e7a52ad323456d676ad499b8b34f9f"
+    },
+    {
+      "bytes": 1195095,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_008.jsonl.zst",
+      "sha256": "63e598087516ae1c05f5b0aa373d8f18a77fb2e2f63a995d5925acfe70eb437e"
+    },
+    {
+      "bytes": 908075,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_009.jsonl.zst",
+      "sha256": "e87619018333a364c105caef9aa6bf76ef9bdbd7e2848eb15c959ff628b69b91"
+    },
+    {
+      "bytes": 1326491,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_010.jsonl.zst",
+      "sha256": "e76bb76b14155869bf96d8f42cac47deb1e93b93e9c626e26545c090341b4371"
+    },
+    {
+      "bytes": 1103015,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_011.jsonl.zst",
+      "sha256": "a0aaf9749add5cf2541fecf7b8e2dc15ba70ec2b99f12c46ea12ff9e729834da"
+    },
+    {
+      "bytes": 1759843,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_012.jsonl.zst",
+      "sha256": "3c625e8292662a7659d0d0e6b61141263f3446e934597ccd3b4a6c62d46d5773"
+    },
+    {
+      "bytes": 1099115,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_013.jsonl.zst",
+      "sha256": "9b76f48ab64860c589fd817010e85c75b8ffd676357db0ce47e6d90affcd7aa0"
+    },
+    {
+      "bytes": 1662729,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_014.jsonl.zst",
+      "sha256": "44fa34e0eb12e123afdcb6758bea428b1fa5d14ad896b7e4ac2e7ce252717322"
+    },
+    {
+      "bytes": 1237072,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_015.jsonl.zst",
+      "sha256": "d14111423a9d956e461ff1f99a08985a87ea95a80baaff67a91b6565c005227d"
+    },
+    {
+      "bytes": 1753572,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_016.jsonl.zst",
+      "sha256": "e966acc74c2d4c59967ec1c3cdf9e581320bf801144b774bbb4bf97ed197cba3"
+    },
+    {
+      "bytes": 1464941,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_017.jsonl.zst",
+      "sha256": "5f38eec267e62bc1861597060f50148511f81ec9b58309d20d7272609e24189a"
+    },
+    {
+      "bytes": 1553652,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_018.jsonl.zst",
+      "sha256": "636010fae74222a6e601dea3022e0a7c8f2223742ce892c98df84e5a9f4fe4cb"
+    },
+    {
+      "bytes": 1533393,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_019.jsonl.zst",
+      "sha256": "1e5a503248bcdb8424fd3c68dbb75d1054e58b4e9c8156bc79e5e6428b52fe05"
+    },
+    {
+      "bytes": 1707836,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_020.jsonl.zst",
+      "sha256": "5b8f5aaf743fc67682bda907cd3368b7476640936f19392cabf7f591c8d18513"
+    },
+    {
+      "bytes": 1188112,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_021.jsonl.zst",
+      "sha256": "92e10526df842f033c527b059e50494e97bf2a67a20bd77dd8c514b30d6fcb47"
+    },
+    {
+      "bytes": 1260372,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_022.jsonl.zst",
+      "sha256": "2ba41e14129492191a52628518d6e33bb4a47c433f51fcb244616fbec40b33e3"
+    },
+    {
+      "bytes": 1398632,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_023.jsonl.zst",
+      "sha256": "e68b27be02a07953efa403ea726e0ce25a031edf42d0afdbc58c723bafcdb046"
+    },
+    {
+      "bytes": 1187942,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_024.jsonl.zst",
+      "sha256": "dc42a0551dc158e3bfa15e18eed52e4be88c6ff4c53cf320cea358ba9193d905"
+    },
+    {
+      "bytes": 1431597,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_025.jsonl.zst",
+      "sha256": "de4d409d66f783a82d92e1095db795c28904cd04835ff006f8fc851418857bad"
+    },
+    {
+      "bytes": 1158584,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_026.jsonl.zst",
+      "sha256": "d1f3539e659ad82d12fa8db75049bd70ac5a4a130ab123b98ca08d45a99cfebf"
+    },
+    {
+      "bytes": 1344698,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_027.jsonl.zst",
+      "sha256": "e3a44efb0194a7042ab8b2deff0e223eccb4708a32c703989c8b169d7d226240"
+    },
+    {
+      "bytes": 1390730,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_028.jsonl.zst",
+      "sha256": "c0b9934243f874511adf6f3b47e85385b13fec8c14835947293920ae2cfedc89"
+    },
+    {
+      "bytes": 1505105,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_029.jsonl.zst",
+      "sha256": "3d36958b06adc8f463a8f8c8421a772af7bb664f451ccb0dc043efb2396f98ed"
+    },
+    {
+      "bytes": 1728693,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_030.jsonl.zst",
+      "sha256": "38ea204ad70a52f235af725dcd7e91e33327cbad1112b926808503bbaea57dbc"
+    },
+    {
+      "bytes": 1228678,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_031.jsonl.zst",
+      "sha256": "78b2da2aca232b46c327bec650b31ce3fe882f60af4ed7f246d828fe7cb81a88"
+    },
+    {
+      "bytes": 1079774,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_032.jsonl.zst",
+      "sha256": "b7b00b617249373adca3cf8520b42438c141505d40db8fcc3bef8bc870ade961"
+    },
+    {
+      "bytes": 1692424,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_033.jsonl.zst",
+      "sha256": "b87a05435f4cfb6ea4344b249e654bc60fef3b50b7326faf14b4dd8df3614e64"
+    },
+    {
+      "bytes": 1399222,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_034.jsonl.zst",
+      "sha256": "6ea43d7a18c9d119bdc7f393e5f9143a41cf124419e21b62116c2b338c007146"
+    },
+    {
+      "bytes": 1732329,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_035.jsonl.zst",
+      "sha256": "0045287f37f9261270e77a2b3518203b74b96dd94d83c7f39cd4f1a0c153b963"
+    },
+    {
+      "bytes": 1148481,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_036.jsonl.zst",
+      "sha256": "8487afdf1d67030941cbeef42c29c13d52e15381a14d0c002ce2a07ab671cae7"
+    },
+    {
+      "bytes": 1379788,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_037.jsonl.zst",
+      "sha256": "3176ffc1959a97957b1bd79a509e9968bf0647f16279e68a71d669d7fadb3acb"
+    },
+    {
+      "bytes": 1117857,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_038.jsonl.zst",
+      "sha256": "a19a05b5846c40ec00e766743b693b35dcb8a152859c993a47dc4cb0982ba959"
+    },
+    {
+      "bytes": 1317958,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_039.jsonl.zst",
+      "sha256": "a06e60c20c9e8461def5d458e5bd3483903b8406e5937e4a0324fbe5879cf24d"
+    },
+    {
+      "bytes": 1190382,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_040.jsonl.zst",
+      "sha256": "1dbd42b6c2ec10f2406b3586b08f9e89e14bb6176b738e313ceef077c52ffda4"
+    },
+    {
+      "bytes": 1059830,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_041.jsonl.zst",
+      "sha256": "8630f6f486c870ae4ebed0520a96c3836d8a7f17b5fc295d4e3451ba651f3b9c"
+    },
+    {
+      "bytes": 1361911,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_042.jsonl.zst",
+      "sha256": "17fd9e1d408a87199706d13d80cce900042b43c0360c4312db8ddc68ab135a89"
+    },
+    {
+      "bytes": 1474011,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_043.jsonl.zst",
+      "sha256": "4faf30df892dc630b14283e0cf9e339fad556da86d53cc4ae41499385a015f6f"
+    },
+    {
+      "bytes": 1307432,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_044.jsonl.zst",
+      "sha256": "59554580c397f9f9ade8fef836a2edf6b1413bc49147dd6c0fef5598f22d3a70"
+    },
+    {
+      "bytes": 1264662,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_045.jsonl.zst",
+      "sha256": "be31cd3d47b1f00fa47928c667906d62df3e6a010cd28bb12ddf5c3719acf300"
+    },
+    {
+      "bytes": 1670964,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_046.jsonl.zst",
+      "sha256": "1fbce430891e842976ef96d3b8008a0e4d52acc50218c842237f3525941fc7b7"
+    },
+    {
+      "bytes": 1002992,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_047.jsonl.zst",
+      "sha256": "a940a09d828561c8d693fb7fae2ef524a1d28b7a475cacc1784617c6f678c7dc"
+    },
+    {
+      "bytes": 1255241,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_048.jsonl.zst",
+      "sha256": "c898e890701cc6c55e5cb3cba88c703e768ecf5589c6c2c93abf348846d06eb9"
+    },
+    {
+      "bytes": 1052790,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_049.jsonl.zst",
+      "sha256": "8b54c0bcbf0ca0a36739b5e59c9b4965901a5723fa1b6325650c1bbdcdb20aea"
+    },
+    {
+      "bytes": 1766876,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_050.jsonl.zst",
+      "sha256": "6a1c606161c0d5aed7d05eff6928015500356891c0aa02effc72a4b634275b6a"
+    },
+    {
+      "bytes": 1245964,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_051.jsonl.zst",
+      "sha256": "257aa71ba726c6ef0730ca71acb8019e85986bb641cc7a5f550e6868d392b70e"
+    },
+    {
+      "bytes": 1488742,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_052.jsonl.zst",
+      "sha256": "43a7dc859d330b456bbd181e22891f6f7dc902b71837d66fb42aa9dc66f4c94a"
+    },
+    {
+      "bytes": 1270082,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_053.jsonl.zst",
+      "sha256": "50f19695b02fa5639aa3b8f9309d571fa293a00c863b4defb6c23ac7acd57d8a"
+    },
+    {
+      "bytes": 1414394,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_054.jsonl.zst",
+      "sha256": "fa9b1f1245d967b112169c85b19d7928da08e0902c9d9b2a85f5eb55ca963fba"
+    },
+    {
+      "bytes": 1515016,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_055.jsonl.zst",
+      "sha256": "e4a5856e7edf3aa1ec50e99fd6f9ef445b03afb82eda5831fb4b8f5737ca47e2"
+    },
+    {
+      "bytes": 1181360,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_056.jsonl.zst",
+      "sha256": "6d3434b59bfecbf636c8b526a3189be853c1e12b8dd1eefc28440f13786e62c1"
+    },
+    {
+      "bytes": 1144143,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_057.jsonl.zst",
+      "sha256": "c6043c6982b8526b93c4ffc6ab34fdc291f5f50a3d4ab9a2343a3407e5cb6006"
+    },
+    {
+      "bytes": 1200829,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_058.jsonl.zst",
+      "sha256": "0fa20acdadefbe906b196012dad41d73feb18692c2c1e4d99944f76aebb034db"
+    },
+    {
+      "bytes": 1472837,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_059.jsonl.zst",
+      "sha256": "293b1da3a9b9e4c898422ae2d5478823e2d496a14d46b80ff247637f6bd3e60d"
+    },
+    {
+      "bytes": 1724204,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_060.jsonl.zst",
+      "sha256": "211648d3bfca6be01bcf1b7c806580b71bd6be324763fb8d50f3e4203af502a7"
+    },
+    {
+      "bytes": 1190589,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_061.jsonl.zst",
+      "sha256": "bb3d856d004ac19a2d2344c72e63a9736f98b7c09361796c14a1865c08ac3a52"
+    },
+    {
+      "bytes": 1284448,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_062.jsonl.zst",
+      "sha256": "4ef95659a69f252e34ed8e4f4726178d8cf09c6c721ca371291922eb73eb9e66"
+    },
+    {
+      "bytes": 880837,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_063.jsonl.zst",
+      "sha256": "12a3c18f70abe799282915965f7d3ee44f52b8712a1cb4f20f6e55479a7999f8"
+    },
+    {
+      "bytes": 1318919,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_064.jsonl.zst",
+      "sha256": "ebf1441fd205e17b1e6d5f0b223a09156c733ba979270ad0795b5788b458a0c6"
+    },
+    {
+      "bytes": 1402778,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_065.jsonl.zst",
+      "sha256": "9a7ed278bf89be0583f8957b14ac2595514a8c64552aa032041ef5d1168dbf89"
+    },
+    {
+      "bytes": 1334194,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_066.jsonl.zst",
+      "sha256": "92722b7b3fd5873e616145fc24a819b885415d7d147dbcb64efb09d91d9d8dd2"
+    },
+    {
+      "bytes": 1399158,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_067.jsonl.zst",
+      "sha256": "599ce9797e6e759fda516a263c39c4b8d1c0c7b0a5ef62168a913505b5eb5cdd"
+    },
+    {
+      "bytes": 1359029,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_068.jsonl.zst",
+      "sha256": "782a95ae9aecdcf0db2ad3f69eefb4e652c18344b62cb33d0fea772658b13bb3"
+    },
+    {
+      "bytes": 1384868,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_069.jsonl.zst",
+      "sha256": "54f2bd76e5676fbfed1860e78cddf65b5f3047ab2af6aefef0865017d1f74514"
+    },
+    {
+      "bytes": 1308602,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_070.jsonl.zst",
+      "sha256": "aeab5ab165eca93ef1f36ca351a7aed0987bb8c5e3bcbb20479d86203727e4c4"
+    },
+    {
+      "bytes": 1000896,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_071.jsonl.zst",
+      "sha256": "4a130eb6e3161e942db5df9baced2bed6804eb8087313b8809ec0beaa61b7374"
+    },
+    {
+      "bytes": 1441774,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_072.jsonl.zst",
+      "sha256": "7fec36f78cc2df4814a911963d8df9394ff3a24aa5652061259710a5aa33549f"
+    },
+    {
+      "bytes": 1311677,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_073.jsonl.zst",
+      "sha256": "103c4ebeade1394cc0abccc2d3a3e0c53c16dc15f1a9f58da87ab59c200c8f73"
+    },
+    {
+      "bytes": 1125250,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_074.jsonl.zst",
+      "sha256": "456331c44931acfb77d8af26b37bbfb050c4dd436498e41d9c3a16373b5f23f1"
+    },
+    {
+      "bytes": 1281403,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_075.jsonl.zst",
+      "sha256": "7fc16780f0ff53f94d8ec65add0c920afe7145a2c2f13c448ab06a52b71c88f5"
+    },
+    {
+      "bytes": 1289291,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_076.jsonl.zst",
+      "sha256": "559bcea6a95c6f4d10ee88591b12474e07a85c0d8cbb980b54f9389d72f41e35"
+    },
+    {
+      "bytes": 1539927,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_077.jsonl.zst",
+      "sha256": "834463ca0de1974344bcf14d8660470c0d21602b958088732fdc4cee6e147a02"
+    },
+    {
+      "bytes": 1272105,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_078.jsonl.zst",
+      "sha256": "330582c4a57fc17d670a2c7f5373af93aa634507ee55b2d26cd8a492963f5ee7"
+    },
+    {
+      "bytes": 1202591,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_079.jsonl.zst",
+      "sha256": "df7c9e53323a36a010ab5599f30a47efd27cbfdb8d31ef2d69ce53dffab1cc3a"
+    },
+    {
+      "bytes": 1137384,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_080.jsonl.zst",
+      "sha256": "5edf82fc63b224458d6b462b066459a204fa2f7983ed539ea1dc37fbc6d02b7b"
+    },
+    {
+      "bytes": 1157772,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_081.jsonl.zst",
+      "sha256": "a7edbe8a5e82a2bc9a423f48c8c0035f195dc22aa7a129fdfd82a344788c0275"
+    },
+    {
+      "bytes": 1433145,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_082.jsonl.zst",
+      "sha256": "b83bb699b0e62f133eef0419e0f57e7cc52c9e9fccf04e2516af07e5f78181ad"
+    },
+    {
+      "bytes": 1454110,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_083.jsonl.zst",
+      "sha256": "a9f9f17fd52188bb6c4989c415addced51697431c3f813a6a59ba3b36d1924be"
+    },
+    {
+      "bytes": 1586036,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_084.jsonl.zst",
+      "sha256": "fe11209d954318f2cca68fdda556527c46688026bf545a05d95cb4274ec66c41"
+    },
+    {
+      "bytes": 1326902,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_085.jsonl.zst",
+      "sha256": "caea8efba82d4e2de413e4d53b3631a8a06289a7a5cdff95be726c52d13389bc"
+    },
+    {
+      "bytes": 1318467,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_086.jsonl.zst",
+      "sha256": "b03d148acd52cffc08c217a442c26ae728b57a19e5255afffb7e37c5747ac963"
+    },
+    {
+      "bytes": 1429327,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_087.jsonl.zst",
+      "sha256": "2cd27bfe6d8c8be9512ffa3b80eacb19784d21f65df279be7c1170fb2d7c0673"
+    },
+    {
+      "bytes": 1214579,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_088.jsonl.zst",
+      "sha256": "48125ace69d06769e227863f5c6472e787097e019045fc419b56973af9727e8d"
+    },
+    {
+      "bytes": 1344652,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_089.jsonl.zst",
+      "sha256": "eb1f2bf86abb7fb005909fafa740ded878e8b026785f4442f747f9d234d7e4d4"
+    },
+    {
+      "bytes": 1047698,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_090.jsonl.zst",
+      "sha256": "2cae608118408a740a23d4fa1cbfc647a942d34863df147506729dcdf93d6dba"
+    },
+    {
+      "bytes": 1452620,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_091.jsonl.zst",
+      "sha256": "cf07d69c9927da2c9906bb8cca47de965b060a898d7b26a62ff6593c5db88985"
+    },
+    {
+      "bytes": 1243482,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_092.jsonl.zst",
+      "sha256": "9e448a76c7af5ec8a5fdcfb94038fbcb9d618dc7f6ba5d4cee9845ea0992376a"
+    },
+    {
+      "bytes": 1420967,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_093.jsonl.zst",
+      "sha256": "496b2141b13e56ebe1153a7473fbaa4ecaf366711f46a9e191af1ca4f7eff3ef"
+    },
+    {
+      "bytes": 1179016,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_094.jsonl.zst",
+      "sha256": "8f94c0cc0d740365a25c671045ae082a3a576c84d8bf2303a5da0a0b3c908021"
+    },
+    {
+      "bytes": 1131822,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_095.jsonl.zst",
+      "sha256": "8fa72a2e636c9ab2f418009d27f352f1b6882576fc87332943ea0b5424d0167f"
+    },
+    {
+      "bytes": 1375299,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_096.jsonl.zst",
+      "sha256": "054f6fa6ee20b9e6d648cb266a71c952441b7557a0b9f6d65779275dee0ad945"
+    },
+    {
+      "bytes": 1506509,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_097.jsonl.zst",
+      "sha256": "15a0bd908be3023ceec13421b5dfa0eb29a3d5357211906043045dd3fecb5b4e"
+    },
+    {
+      "bytes": 1016785,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_098.jsonl.zst",
+      "sha256": "bda192315c6b747b468dcb5d98f052daa999b1f115519d5bdf61c582f0913e76"
+    },
+    {
+      "bytes": 1282232,
+      "disposition": "reused_verified",
+      "path": "arxiv/validation/arXiv_099.jsonl.zst",
+      "sha256": "d1ff790d970b18ba9abde5cf4ada6974c0f141784ec99aa51c08dbf34b2bf35d"
+    },
+    {
+      "bytes": 88139269,
+      "disposition": "reused_verified",
+      "path": "open-web-math/test/test.jsonl.zst",
+      "sha256": "9fc35609a26e3b14892c99bb9fc789576cd53e7e9a39ce50e65e1fc8b3c45e9a"
+    },
+    {
+      "bytes": 278055674,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0000.jsonl.zst",
+      "sha256": "b47f63cc015ea07a9234bf76290a8187a87a31043fe0c1bcaa5db8b284dc0592"
+    },
+    {
+      "bytes": 276114689,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0001.jsonl.zst",
+      "sha256": "48fa75225bdb4c21afa72163a73909ba033a6f72bc0374ee0f46e24478e496e4"
+    },
+    {
+      "bytes": 280249722,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0002.jsonl.zst",
+      "sha256": "a41e1cde84c054722b1526902c99091e62b4dbf93aa6eddba2a6462739670ecb"
+    },
+    {
+      "bytes": 274475229,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0003.jsonl.zst",
+      "sha256": "fde8dc0a68a6d3f75806d4485b8dbf1817ce197a73a06f7cbbe2f07f58960c7a"
+    },
+    {
+      "bytes": 278553271,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0004.jsonl.zst",
+      "sha256": "f75bb2cd9d711dcbac404520d86fe001371c5ad35e9e5a24255dd01f92a2933c"
+    },
+    {
+      "bytes": 280019711,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0005.jsonl.zst",
+      "sha256": "f96a4124f46dfc73c6ad15067c4efc41315c0d64e080001121d1a82d50aa0dc8"
+    },
+    {
+      "bytes": 279534208,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0006.jsonl.zst",
+      "sha256": "2963b99dccc5facee73e37e36cfb519079b4aea642780eb2bf53c06c6554ea44"
+    },
+    {
+      "bytes": 276441299,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0007.jsonl.zst",
+      "sha256": "0b7c557a5c04ff51d6606df2a7da94829b5b58f9e20dc0ec3faae27abc73b0c2"
+    },
+    {
+      "bytes": 275665931,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0008.jsonl.zst",
+      "sha256": "806caf7279463c1e818c424fafd78f0658c8e49c3956ab57fbef36d1601a08f1"
+    },
+    {
+      "bytes": 278072700,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0009.jsonl.zst",
+      "sha256": "1d5dd3d7b2186da47ab6d79559d8decc6a8c7300c3802042deadf479a928a4ea"
+    },
+    {
+      "bytes": 276835349,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0010.jsonl.zst",
+      "sha256": "11d940d033b7d3daedc04487bb59c313a5748d7e59598c37b85fa6114ea60d8b"
+    },
+    {
+      "bytes": 277377209,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0011.jsonl.zst",
+      "sha256": "dd52efb20a864f0f01011065ccc2191367744ddc81571f110ebfe38e456777d2"
+    },
+    {
+      "bytes": 280002877,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0012.jsonl.zst",
+      "sha256": "51f8fadc2403976383d446ad39f1dee98b9dfa5ded83855cdef1106356b96052"
+    },
+    {
+      "bytes": 277830630,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0013.jsonl.zst",
+      "sha256": "7f4fd6417f660c2fe30fda8f74ad32e1762d7d1fcbc15111652a0f61d85a02fb"
+    },
+    {
+      "bytes": 274862164,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0014.jsonl.zst",
+      "sha256": "969b8bef2d7a91e56469e95f133292aec69dafb268691f926dcc92a44d00d56c"
+    },
+    {
+      "bytes": 278249084,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0015.jsonl.zst",
+      "sha256": "2d3e01ffe6ca8e01b7c7de2f06b9f5a81f3eaf48b5e8012f8bec0c7b5092fa4f"
+    },
+    {
+      "bytes": 280895533,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0016.jsonl.zst",
+      "sha256": "3f3e45da830c580566d3245de4e35c142b44f00d750092a56da7fe5df88aef5e"
+    },
+    {
+      "bytes": 278796743,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0017.jsonl.zst",
+      "sha256": "9bb4a48ed8f8b9991fac4a55a75d019b6edf45d9be62fa4b41cc8e656ef0b55e"
+    },
+    {
+      "bytes": 277553162,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0018.jsonl.zst",
+      "sha256": "40cfce008dc056a9d7f34add0b5775b86663ea7896ba7ad7daddb4610686330b"
+    },
+    {
+      "bytes": 277521548,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0019.jsonl.zst",
+      "sha256": "7b1ab046a19fed210833e20cf0ee4f55c4d59d1200b887dfb698df10c9cca1bb"
+    },
+    {
+      "bytes": 276326238,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0020.jsonl.zst",
+      "sha256": "3b11ee561f325ae530867750437d9f7e19022ccd438a0786d0eacdbdf17b5184"
+    },
+    {
+      "bytes": 279180153,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0021.jsonl.zst",
+      "sha256": "11069e476edb6185bb8ef88e1700139d6ec0b15e093287ca004cbfaca9b84036"
+    },
+    {
+      "bytes": 275312453,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0022.jsonl.zst",
+      "sha256": "13ac6662a7dfd78f1ff087a67b03d5e352cbe9e39797284e2c49c48b913b632f"
+    },
+    {
+      "bytes": 278133252,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0023.jsonl.zst",
+      "sha256": "5e81f1242893bc3ced0f0b131ea3d52dcab99084bbc2a50dacc86b448447cf98"
+    },
+    {
+      "bytes": 277660449,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0024.jsonl.zst",
+      "sha256": "32159666508a89e27a75d571067b953e28808641feab592e88636efefa041768"
+    },
+    {
+      "bytes": 276084827,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0025.jsonl.zst",
+      "sha256": "d51615f2fb2e761a282865bacdd644947ede1e5e11b82c63a1ebc34d65b16b32"
+    },
+    {
+      "bytes": 279793915,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0026.jsonl.zst",
+      "sha256": "330a78f020fcf2e8884269dd02230a55f91708e46af0e4d7e2672c0d8558ac26"
+    },
+    {
+      "bytes": 278758193,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0027.jsonl.zst",
+      "sha256": "a9728fba6b26825a1dcf702d76b1c4b11317faa915e32f4d508e85ded43f8659"
+    },
+    {
+      "bytes": 275757234,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0028.jsonl.zst",
+      "sha256": "fbc0c6c2fda097c97e2dc11de39aa0e73e42b1b94f6495756dadc532e77c9889"
+    },
+    {
+      "bytes": 278021085,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0029.jsonl.zst",
+      "sha256": "8d361970e9e95663a7b35915fc07699875b4c0bb873b8817a4c28683a2330ca4"
+    },
+    {
+      "bytes": 280388084,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0030.jsonl.zst",
+      "sha256": "dcadf4156671edf55f3b37fc5d76353e084938170ceab1ab344e7e978555649b"
+    },
+    {
+      "bytes": 280558009,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0031.jsonl.zst",
+      "sha256": "1657491d8546b8b72c8714da72a66f0e9d71207265b8bab83145e00b2eee94b6"
+    },
+    {
+      "bytes": 276514276,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0032.jsonl.zst",
+      "sha256": "449e93a92b4a215cb6135bb4353643249246f7602fb9a0a55b8111c62a56d762"
+    },
+    {
+      "bytes": 277557889,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0033.jsonl.zst",
+      "sha256": "7fd4beb45bd8c0c9eadc84af10b7ee6b97d095dda07f4fcd87f03846058f5526"
+    },
+    {
+      "bytes": 277970695,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0034.jsonl.zst",
+      "sha256": "024a29d598fe4159ad146a36aefea148e006c619e0f126753aa84f351826ca1c"
+    },
+    {
+      "bytes": 278193465,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0035.jsonl.zst",
+      "sha256": "8fc86264157c8e8acabcc2f9c1f1c72023a1de90dec5e1929d44da24162e81ab"
+    },
+    {
+      "bytes": 279851407,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0036.jsonl.zst",
+      "sha256": "5121a1dddded0899146786a679a7302e254cd3179d7a16de0a7382da5b6ec801"
+    },
+    {
+      "bytes": 277527367,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0037.jsonl.zst",
+      "sha256": "a5071bbaacff26b4f4290c5eeb30ba04df1dd0205460ea196566afcd5bcf3cf1"
+    },
+    {
+      "bytes": 279349942,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0038.jsonl.zst",
+      "sha256": "dab04b49e68f5a9a3be0920acf82217a4c330c59e4697a3d644202fdec1c04e8"
+    },
+    {
+      "bytes": 282664055,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0039.jsonl.zst",
+      "sha256": "77d265ca54b73bac6c97d93d4d5c052e08286d19d167e4623e93f98e5b45b730"
+    },
+    {
+      "bytes": 274450063,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0040.jsonl.zst",
+      "sha256": "5e780fb13be42bb3a3b4d37061127acffe61e6550ccefac98c67eaaabc85a196"
+    },
+    {
+      "bytes": 282353636,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0041.jsonl.zst",
+      "sha256": "5810d4d054e99d0f7b721610a93fa195715b7c6c8fe34fd099651b2a849ce08d"
+    },
+    {
+      "bytes": 279263800,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0042.jsonl.zst",
+      "sha256": "ee75da4e4f1730edb733ae15fa59bf6aa554e61a26bd931c09baa34b98037560"
+    },
+    {
+      "bytes": 276123888,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0043.jsonl.zst",
+      "sha256": "a336a3145adc16415f5b60df8658a8f0b7984cd4dd43fa49ce720dd9bcb9b433"
+    },
+    {
+      "bytes": 280086142,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0044.jsonl.zst",
+      "sha256": "c0793074ea8cb72653a82635b5f33975a543808de0b545ccdb60224b58d78607"
+    },
+    {
+      "bytes": 276558992,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0045.jsonl.zst",
+      "sha256": "6b4ea37e22383e4c8e9287f54f80c58d6d2b043ce235e4708ab15e215615c344"
+    },
+    {
+      "bytes": 278727064,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0046.jsonl.zst",
+      "sha256": "e6d75deffb3a70b41487a8e4e2ea7ca73a85b553c651ec930ded6053c97dd8e1"
+    },
+    {
+      "bytes": 279368211,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0047.jsonl.zst",
+      "sha256": "ad34bc3443f4cb258bb0f9beffd7ffcbf87cd30a58db282d8e7cf0ad46840451"
+    },
+    {
+      "bytes": 278313022,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0048.jsonl.zst",
+      "sha256": "e52e2f8449504094721548440e16a6702391f0a57f697e016d5a51e3e364591b"
+    },
+    {
+      "bytes": 280507330,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0049.jsonl.zst",
+      "sha256": "e894283ff20e013ed97103bc9edf9df2989e45dea5461f048f2f06f1a03541d7"
+    },
+    {
+      "bytes": 278815678,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0050.jsonl.zst",
+      "sha256": "3fb0ba36a9baf5366f6e46bb65daaba55f63071536974c652eabbb7d5387392c"
+    },
+    {
+      "bytes": 278091731,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0051.jsonl.zst",
+      "sha256": "c27bfdd2648f9b9a267b7d97d15a80e3d4d38a9c7d38157fb7f2c8a47a41af2b"
+    },
+    {
+      "bytes": 279440960,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0052.jsonl.zst",
+      "sha256": "ac2b471fd3c8f9bc975ed2861ea940183eef481748672e3a8b121405ed95d63a"
+    },
+    {
+      "bytes": 280127655,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0053.jsonl.zst",
+      "sha256": "b93e65055398b14327cbbb8944f49a98310ac407ab7a24a35b816b983462d2e6"
+    },
+    {
+      "bytes": 274872217,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0054.jsonl.zst",
+      "sha256": "39c44759f2e74b01a85fc9203103445c7836bca0c0a59556d695d9f03e8717d9"
+    },
+    {
+      "bytes": 279748665,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0055.jsonl.zst",
+      "sha256": "562efba42689dc2cf73013cb3091a094352288a8b4ef230a1f3c9681146f012e"
+    },
+    {
+      "bytes": 278462638,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0056.jsonl.zst",
+      "sha256": "b1501b5937b7b828db3f0c33ed1b7932004cf1d6b7f7a12142c0f867491ae7c1"
+    },
+    {
+      "bytes": 277158376,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0057.jsonl.zst",
+      "sha256": "0b5d876040f270ad17cf5a610db5717c85f1e53f8e66df046ad27a2466ac8d4a"
+    },
+    {
+      "bytes": 274906600,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0058.jsonl.zst",
+      "sha256": "1535256aa7a480e79a69ac15ebf9907f0e492b1f29ec48b4701bd248ccdf0111"
+    },
+    {
+      "bytes": 274882852,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0059.jsonl.zst",
+      "sha256": "9aab8010c82dd4feb21d7cdd00575bc36e5ff4a570abc37ecf79dd6027d019cb"
+    },
+    {
+      "bytes": 277811785,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0060.jsonl.zst",
+      "sha256": "af3e4f862849c161ef5808edb053d1d5b8a0b88b0d294b7cfaf3309b59501bea"
+    },
+    {
+      "bytes": 277176542,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0061.jsonl.zst",
+      "sha256": "1b3dbb9028a844d9f974721332e6676a349ee50c195d866c2ef878f6702a7170"
+    },
+    {
+      "bytes": 147349779,
+      "disposition": "reused_verified",
+      "path": "open-web-math/train/shard-0062.jsonl.zst",
+      "sha256": "7e29c395c6053801c64442c5d1f617074dd3d3165fd3e6b30ae9892f2b4a63dc"
+    },
+    {
+      "bytes": 87402280,
+      "disposition": "reused_verified",
+      "path": "open-web-math/validation/val.jsonl.zst",
+      "sha256": "b96d60b812244614e354473fd5e8d4b0d499c55bf5c351af51b3f29df9a8a878"
+    },
+    {
+      "bytes": 7144,
+      "disposition": "reused_verified",
+      "path": "proof-pile-2.py",
+      "sha256": null
+    },
+    {
+      "bytes": 122996,
+      "disposition": "reused_verified",
+      "path": "proofpile_logo.jpg",
+      "sha256": "66851a518fffeebcf59ff1472ab32f59d64e4005ec94056b6a74207285662cbc"
+    },
+    {
+      "bytes": 708,
+      "disposition": "reused_verified",
+      "path": "test_dataloader.py",
+      "sha256": null
+    },
+    {
+      "bytes": 499723,
+      "disposition": "reused_verified",
+      "path": "tokenizer.model",
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    }
+  ],
+  "hash_policy": "verify all available LFS SHA256 values",
+  "local_dir": "./data/raw/proof_pile_2_901a927",
+  "official_endpoint": "https://huggingface.co",
+  "repo_id": "EleutherAI/proof-pile-2",
+  "repository_file_count": 488,
+  "requested_revision": "901a927",
+  "resolved_commit": "901a9273a770e9d4138c5ddd91802f9c5c6cdc4b",
+  "reused_file_count": 488,
+  "state": "READY",
+  "verified_file_count": 488,
+  "verified_regular_file_bytes": 51080223145
+}

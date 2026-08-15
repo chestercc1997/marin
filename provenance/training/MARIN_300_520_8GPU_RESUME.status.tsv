@@ -1,0 +1,9 @@
+state	RUNNING
+stage	300m
+detail	Eight-GPU resume; official global batch and token schedule preserved
+updated_at_utc	2026-08-11T16:57:09Z
+tmux_session	marin_official_300_520_8gpu
+gpu_ids	0,1,2,3,4,5,6,7
+resume_checkpoint	step-5762
+global_batch_changed	false
+model_evaluation	DISABLED

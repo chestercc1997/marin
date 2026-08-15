@@ -1,0 +1,92 @@
+{
+  "claim": "Behavior-equivalent to every official published Marin optimizer-paper tokenizer export; not byte-identical.",
+  "failures": [],
+  "references": {
+    "adamw_130m_1": {
+      "all_checks_pass": true,
+      "checks": {
+        "added_token_count": true,
+        "base_vocab_count": true,
+        "bos_token": true,
+        "effective_vocab_size": true,
+        "eos_token": true,
+        "merge_count": true,
+        "model_except_merge_representation": true,
+        "normalized_merges": true,
+        "tokenizer_config_only_allowed_difference": true,
+        "top_level_components": true
+      },
+      "config_differences": {
+        "extra_special_tokens": [
+          null,
+          {}
+        ]
+      },
+      "merge_representation": {
+        "reference": "list",
+        "training": "str"
+      },
+      "reference": "./checkpoints/official_reference/adamw_130m_1",
+      "reference_tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+      "training_tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    },
+    "adamw_300m_1": {
+      "all_checks_pass": true,
+      "checks": {
+        "added_token_count": true,
+        "base_vocab_count": true,
+        "bos_token": true,
+        "effective_vocab_size": true,
+        "eos_token": true,
+        "merge_count": true,
+        "model_except_merge_representation": true,
+        "normalized_merges": true,
+        "tokenizer_config_only_allowed_difference": true,
+        "top_level_components": true
+      },
+      "config_differences": {
+        "extra_special_tokens": [
+          null,
+          {}
+        ]
+      },
+      "merge_representation": {
+        "reference": "list",
+        "training": "str"
+      },
+      "reference": "./checkpoints/official_reference/adamw_300m_1",
+      "reference_tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+      "training_tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    },
+    "adamw_520m_1": {
+      "all_checks_pass": true,
+      "checks": {
+        "added_token_count": true,
+        "base_vocab_count": true,
+        "bos_token": true,
+        "effective_vocab_size": true,
+        "eos_token": true,
+        "merge_count": true,
+        "model_except_merge_representation": true,
+        "normalized_merges": true,
+        "tokenizer_config_only_allowed_difference": true,
+        "top_level_components": true
+      },
+      "config_differences": {
+        "extra_special_tokens": [
+          null,
+          {}
+        ]
+      },
+      "merge_representation": {
+        "reference": "list",
+        "training": "str"
+      },
+      "reference": "./checkpoints/official_reference/adamw_520m_1",
+      "reference_tokenizer_sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+      "training_tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa"
+    }
+  },
+  "state": "READY_BEHAVIOR_EQUIVALENT",
+  "training_tokenizer": "./data/tokenizer/llama3_1_8b"
+}

@@ -1,0 +1,93 @@
+{
+  "aggregate_policy": "Average only the ten downstream primary metrics; report Paloma C4-EN loss separately",
+  "dataset_cache": "./data/evaluation/hf_cache",
+  "execution_authorized": false,
+  "generated_at_utc": "2026-08-14T16:41:20+00:00",
+  "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+  "harness_root": "./code/lm-eval-0ba88df",
+  "model_artifact": {
+    "hf_model_path": "./training/runs/official_1x_adamw_subset_v1/520m/hf/step-10239",
+    "hf_step": 10239,
+    "missing": [],
+    "pipeline_success_marker": "./training/runs/official_1x_adamw_subset_v1/520m/PIPELINE_STAGE_SUCCESS.json",
+    "pipeline_success_present": true,
+    "state": "READY"
+  },
+  "model_evaluation_run": false,
+  "model_size": "520m",
+  "primary_suite": "optimizer_paper_appendix_b4_10_tasks",
+  "result_root": "./evaluation/results/official_optimizer_paper/520m",
+  "state": "READY",
+  "tasks": [
+    {
+      "evaluation_split": "test",
+      "harness_config": "lm_eval/tasks/lambada/lambada_openai.yaml",
+      "primary_metric": "acc",
+      "shots": 0,
+      "task": "lambada_openai"
+    },
+    {
+      "evaluation_split": "test",
+      "harness_config": "lm_eval/tasks/openbookqa/openbookqa.yaml",
+      "primary_metric": "acc_norm",
+      "shots": 0,
+      "task": "openbookqa"
+    },
+    {
+      "evaluation_split": "validation",
+      "harness_config": "lm_eval/tasks/winogrande/default.yaml",
+      "primary_metric": "acc",
+      "shots": 0,
+      "task": "winogrande"
+    },
+    {
+      "evaluation_split": "validation",
+      "harness_config": "lm_eval/tasks/piqa/piqa.yaml",
+      "primary_metric": "acc_norm",
+      "shots": 10,
+      "task": "piqa"
+    },
+    {
+      "evaluation_split": "validation",
+      "harness_config": "lm_eval/tasks/super_glue/boolq/default.yaml",
+      "primary_metric": "acc",
+      "shots": 10,
+      "task": "boolq"
+    },
+    {
+      "evaluation_split": "test",
+      "harness_config": "lm_eval/tasks/wsc273/default.yaml",
+      "primary_metric": "acc",
+      "shots": 0,
+      "task": "wsc273"
+    },
+    {
+      "evaluation_split": "validation",
+      "harness_config": "lm_eval/tasks/hellaswag/hellaswag.yaml",
+      "primary_metric": "acc_norm",
+      "shots": 0,
+      "task": "hellaswag"
+    },
+    {
+      "evaluation_split": "test",
+      "harness_config": "lm_eval/tasks/arc/arc_challenge.yaml",
+      "primary_metric": "acc_norm",
+      "shots": 10,
+      "task": "arc_challenge"
+    },
+    {
+      "evaluation_split": "test",
+      "harness_config": "lm_eval/tasks/arc/arc_easy.yaml",
+      "primary_metric": "acc_norm",
+      "shots": 10,
+      "task": "arc_easy"
+    },
+    {
+      "evaluation_split": "validation",
+      "harness_config": "lm_eval/tasks/super_glue/copa/default.yaml",
+      "primary_metric": "acc",
+      "shots": 0,
+      "task": "copa"
+    }
+  ]
+}

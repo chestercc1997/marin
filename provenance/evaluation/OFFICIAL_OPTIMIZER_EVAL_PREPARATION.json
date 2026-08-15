@@ -1,0 +1,64 @@
+{
+  "failures": [],
+  "full_core": {
+    "harness_commit": "d5e3391f22cde186c827674d5c3ec7c5f4fe0cab",
+    "manifest": "./evaluation/manifests/community_core_lm_eval_d5e3391.json",
+    "manifest_sha256": "8ec699e9bfb464cac4186a9c989e085737287c537e77578308cf06a756532215",
+    "setting_count": 13,
+    "state": "READY",
+    "unique_dataset_count": 12
+  },
+  "generated_at_utc": "2026-08-14T16:41:20+00:00",
+  "model_evaluation_authorized": false,
+  "model_evaluation_run": false,
+  "models": {
+    "130m": {
+      "hf_model_path": "./training/runs/official_1x_adamw_subset_v1/130m/hf/step-5119",
+      "hf_step": 5119,
+      "missing": [],
+      "pipeline_success_marker": "./training/runs/official_1x_adamw_subset_v1/130m/PIPELINE_STAGE_SUCCESS.json",
+      "pipeline_success_present": true,
+      "state": "READY"
+    },
+    "300m": {
+      "hf_model_path": "./training/runs/official_1x_adamw_subset_v1/300m/hf/step-11519",
+      "hf_step": 11519,
+      "missing": [],
+      "pipeline_success_marker": "./training/runs/official_1x_adamw_subset_v1/300m/PIPELINE_STAGE_SUCCESS.json",
+      "pipeline_success_present": true,
+      "state": "READY"
+    },
+    "520m": {
+      "hf_model_path": "./training/runs/official_1x_adamw_subset_v1/520m/hf/step-10239",
+      "hf_step": 10239,
+      "missing": [],
+      "pipeline_success_marker": "./training/runs/official_1x_adamw_subset_v1/520m/PIPELINE_STAGE_SUCCESS.json",
+      "pipeline_success_present": true,
+      "state": "READY"
+    }
+  },
+  "paloma_validation": {
+    "reason": "accepted-access HF token is unavailable",
+    "repo_id": "allenai/paloma",
+    "revision": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+    "state": "BLOCKED_AUTH",
+    "subset_count": 16
+  },
+  "paper_downstream": {
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "manifest": "./evaluation/manifests/paper_lm_eval_0ba88df.json",
+    "manifest_sha256": "2606ec3b605ac6df78ec2141279088a0dc83d9fe54cb0b06c27c50f590ca64ca",
+    "setting_count": 10,
+    "state": "READY"
+  },
+  "plans": {
+    "130m": "./evaluation/plans/official_optimizer_paper/130m.json",
+    "300m": "./evaluation/plans/official_optimizer_paper/300m.json",
+    "520m": "./evaluation/plans/official_optimizer_paper/520m.json"
+  },
+  "runner": "./evaluation/tools/run_official_optimizer_eval.py",
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY_DOWNSTREAM_DATA_ONLY",
+  "training_configuration_changed": false,
+  "training_process_touched": false
+}

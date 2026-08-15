@@ -1,0 +1,128 @@
+[
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.267,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 5153
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "lambada_openai"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.204,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 500,
+      "train": 4957,
+      "validation": 500
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "openbookqa"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.816,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 1767,
+      "train": 40398,
+      "validation": 1267
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "winogrande"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.373,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 3084,
+      "train": 16113,
+      "validation": 1838
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "piqa"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.252,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 3245,
+      "train": 9427,
+      "validation": 3270
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "boolq"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.081,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 273
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "wsc273"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 2.967,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 10003,
+      "train": 39905,
+      "validation": 10042
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "hellaswag"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.107,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 1172,
+      "train": 1119,
+      "validation": 299
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "arc_challenge"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.119,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 2376,
+      "train": 2251,
+      "validation": 570
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "arc_easy"
+  },
+  {
+    "compatibility_shim": "drop_removed_datasets_trust_remote_code_kwarg",
+    "elapsed_seconds": 0.066,
+    "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+    "split_rows": {
+      "test": 500,
+      "train": 400,
+      "validation": 100
+    },
+    "state": "READY",
+    "suite": "paper",
+    "task": "copa"
+  }
+]

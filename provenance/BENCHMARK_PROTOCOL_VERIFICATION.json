@@ -1,0 +1,588 @@
+{
+  "checks": [
+    {
+      "actual": [
+        "lambada_openai",
+        "openbookqa",
+        "winogrande",
+        "piqa",
+        "boolq",
+        "wsc273",
+        "hellaswag",
+        "arc_challenge",
+        "arc_easy",
+        "copa"
+      ],
+      "expected": [
+        "lambada_openai",
+        "openbookqa",
+        "winogrande",
+        "piqa",
+        "boolq",
+        "wsc273",
+        "hellaswag",
+        "arc_challenge",
+        "arc_easy",
+        "copa"
+      ],
+      "name": "paper_task_order",
+      "ok": true
+    },
+    {
+      "actual": [
+        [
+          "lambada_openai",
+          0
+        ],
+        [
+          "openbookqa",
+          0
+        ],
+        [
+          "winogrande",
+          0
+        ],
+        [
+          "piqa",
+          10
+        ],
+        [
+          "boolq",
+          10
+        ],
+        [
+          "wsc273",
+          0
+        ],
+        [
+          "hellaswag",
+          0
+        ],
+        [
+          "arc_challenge",
+          10
+        ],
+        [
+          "arc_easy",
+          10
+        ],
+        [
+          "copa",
+          0
+        ]
+      ],
+      "expected": "each pair present in pinned Marin CORE_TASKS",
+      "name": "paper_shots_source_derived",
+      "ok": true
+    },
+    {
+      "actual": [
+        [
+          "lambada_openai",
+          "READY"
+        ],
+        [
+          "openbookqa",
+          "READY"
+        ],
+        [
+          "winogrande",
+          "READY"
+        ],
+        [
+          "piqa",
+          "READY"
+        ],
+        [
+          "boolq",
+          "READY"
+        ],
+        [
+          "wsc273",
+          "READY"
+        ],
+        [
+          "hellaswag",
+          "READY"
+        ],
+        [
+          "arc_challenge",
+          "READY"
+        ],
+        [
+          "arc_easy",
+          "READY"
+        ],
+        [
+          "copa",
+          "READY"
+        ]
+      ],
+      "expected": [
+        [
+          "lambada_openai",
+          "READY"
+        ],
+        [
+          "openbookqa",
+          "READY"
+        ],
+        [
+          "winogrande",
+          "READY"
+        ],
+        [
+          "piqa",
+          "READY"
+        ],
+        [
+          "boolq",
+          "READY"
+        ],
+        [
+          "wsc273",
+          "READY"
+        ],
+        [
+          "hellaswag",
+          "READY"
+        ],
+        [
+          "arc_challenge",
+          "READY"
+        ],
+        [
+          "arc_easy",
+          "READY"
+        ],
+        [
+          "copa",
+          "READY"
+        ]
+      ],
+      "name": "paper_manifest_exact_10_ready",
+      "ok": true
+    },
+    {
+      "actual": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+      "expected": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+      "name": "paper_harness_commit",
+      "ok": true
+    },
+    {
+      "actual": "d5e3391f22cde186c827674d5c3ec7c5f4fe0cab",
+      "expected": "d5e3391f22cde186c827674d5c3ec7c5f4fe0cab",
+      "name": "community_harness_commit",
+      "ok": true
+    },
+    {
+      "actual": "70dd8f2cf9a790954bca6a97f65ff0871e50fb99",
+      "expected": "70dd8f2cf9a790954bca6a97f65ff0871e50fb99",
+      "name": "community_source_commit",
+      "ok": true
+    },
+    {
+      "actual": [
+        [
+          "agieval_lsat_ar",
+          3
+        ],
+        [
+          "arc_easy",
+          10
+        ],
+        [
+          "arc_challenge",
+          10
+        ],
+        [
+          "boolq",
+          10
+        ],
+        [
+          "commonsense_qa",
+          10
+        ],
+        [
+          "copa",
+          0
+        ],
+        [
+          "hellaswag",
+          0
+        ],
+        [
+          "hellaswag",
+          10
+        ],
+        [
+          "lambada_openai",
+          0
+        ],
+        [
+          "openbookqa",
+          0
+        ],
+        [
+          "piqa",
+          10
+        ],
+        [
+          "wsc273",
+          0
+        ],
+        [
+          "winogrande",
+          0
+        ]
+      ],
+      "expected": [
+        [
+          "agieval_lsat_ar",
+          3
+        ],
+        [
+          "arc_easy",
+          10
+        ],
+        [
+          "arc_challenge",
+          10
+        ],
+        [
+          "boolq",
+          10
+        ],
+        [
+          "commonsense_qa",
+          10
+        ],
+        [
+          "copa",
+          0
+        ],
+        [
+          "hellaswag",
+          0
+        ],
+        [
+          "hellaswag",
+          10
+        ],
+        [
+          "lambada_openai",
+          0
+        ],
+        [
+          "openbookqa",
+          0
+        ],
+        [
+          "piqa",
+          10
+        ],
+        [
+          "wsc273",
+          0
+        ],
+        [
+          "winogrande",
+          0
+        ]
+      ],
+      "name": "community_13_settings_source_derived",
+      "ok": true
+    },
+    {
+      "actual": [
+        [
+          "agieval_lsat_ar",
+          "READY"
+        ],
+        [
+          "arc_challenge",
+          "READY"
+        ],
+        [
+          "arc_easy",
+          "READY"
+        ],
+        [
+          "boolq",
+          "READY"
+        ],
+        [
+          "commonsense_qa",
+          "READY"
+        ],
+        [
+          "copa",
+          "READY"
+        ],
+        [
+          "hellaswag",
+          "READY"
+        ],
+        [
+          "lambada_openai",
+          "READY"
+        ],
+        [
+          "openbookqa",
+          "READY"
+        ],
+        [
+          "piqa",
+          "READY"
+        ],
+        [
+          "winogrande",
+          "READY"
+        ],
+        [
+          "wsc273",
+          "READY"
+        ]
+      ],
+      "expected": [
+        [
+          "agieval_lsat_ar",
+          "READY"
+        ],
+        [
+          "arc_challenge",
+          "READY"
+        ],
+        [
+          "arc_easy",
+          "READY"
+        ],
+        [
+          "boolq",
+          "READY"
+        ],
+        [
+          "commonsense_qa",
+          "READY"
+        ],
+        [
+          "copa",
+          "READY"
+        ],
+        [
+          "hellaswag",
+          "READY"
+        ],
+        [
+          "lambada_openai",
+          "READY"
+        ],
+        [
+          "openbookqa",
+          "READY"
+        ],
+        [
+          "piqa",
+          "READY"
+        ],
+        [
+          "winogrande",
+          "READY"
+        ],
+        [
+          "wsc273",
+          "READY"
+        ]
+      ],
+      "name": "community_manifest_12_unique_ready",
+      "ok": true
+    },
+    {
+      "actual": [
+        "bbh_cot_fewshot",
+        "gsm8k_cot",
+        "leaderboard_bbh",
+        "leaderboard_mmlu_pro",
+        "mmlu",
+        "nq_open",
+        "triviaqa"
+      ],
+      "expected": [
+        "bbh_cot_fewshot",
+        "gsm8k_cot",
+        "leaderboard_bbh",
+        "leaderboard_mmlu_pro",
+        "mmlu",
+        "nq_open",
+        "triviaqa"
+      ],
+      "name": "community_extended_7_ready",
+      "ok": true
+    },
+    {
+      "actual": [
+        "leaderboard_gpqa"
+      ],
+      "expected": [
+        "leaderboard_gpqa"
+      ],
+      "name": "community_extended_gpqa_only_blocker",
+      "ok": true
+    },
+    {
+      "actual": {
+        "blocked": [
+          [
+            "Idavidrein/gpqa",
+            "90b8e5b"
+          ],
+          [
+            "allenai/paloma",
+            "65cd6fc"
+          ]
+        ],
+        "ready": 20,
+        "total": 22
+      },
+      "expected": {
+        "blocked": [
+          [
+            "Idavidrein/gpqa",
+            "90b8e5b"
+          ],
+          [
+            "allenai/paloma",
+            "65cd6fc"
+          ]
+        ],
+        "ready": 20,
+        "total": 22
+      },
+      "name": "effective_pinned_hf_snapshots_20_of_22_ready",
+      "ok": true
+    },
+    {
+      "actual": {
+        "failures": [],
+        "state": "READY"
+      },
+      "expected": {
+        "failures": [],
+        "state": "READY"
+      },
+      "name": "removed_revision_local_reuse_audit",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/lambada/lambada_openai.yaml",
+      "expected": {
+        "metric": "acc",
+        "split": "test"
+      },
+      "name": "paper_task_config:lambada_openai",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/openbookqa/openbookqa.yaml",
+      "expected": {
+        "metric": "acc_norm",
+        "split": "test"
+      },
+      "name": "paper_task_config:openbookqa",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/winogrande/default.yaml",
+      "expected": {
+        "metric": "acc",
+        "split": "validation"
+      },
+      "name": "paper_task_config:winogrande",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/piqa/piqa.yaml",
+      "expected": {
+        "metric": "acc_norm",
+        "split": "validation"
+      },
+      "name": "paper_task_config:piqa",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/super_glue/boolq/default.yaml",
+      "expected": {
+        "metric": "acc",
+        "split": "validation"
+      },
+      "name": "paper_task_config:boolq",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/wsc273/default.yaml",
+      "expected": {
+        "metric": "acc",
+        "split": "test"
+      },
+      "name": "paper_task_config:wsc273",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/hellaswag/hellaswag.yaml",
+      "expected": {
+        "metric": "acc_norm",
+        "split": "validation"
+      },
+      "name": "paper_task_config:hellaswag",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/arc/arc_challenge.yaml",
+      "expected": {
+        "metric": "acc_norm",
+        "split": "test"
+      },
+      "name": "paper_task_config:arc_challenge",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/arc/arc_easy.yaml",
+      "expected": {
+        "metric": "acc_norm",
+        "split": "test"
+      },
+      "name": "paper_task_config:arc_easy",
+      "ok": true
+    },
+    {
+      "actual": "./code/lm-eval-0ba88df/lm_eval/tasks/super_glue/copa/default.yaml",
+      "expected": {
+        "metric": "acc",
+        "split": "validation"
+      },
+      "name": "paper_task_config:copa",
+      "ok": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "evaluation_not_authorized",
+      "ok": true
+    },
+    {
+      "actual": [],
+      "expected": [],
+      "name": "no_evaluation_results",
+      "ok": true
+    }
+  ],
+  "community_setting_count": 13,
+  "community_unique_task_count": 12,
+  "contract": "./evaluation/protocols/BENCHMARK_PROTOCOL_CONTRACT.json",
+  "effective_pinned_snapshot_count": 22,
+  "effective_pinned_snapshot_ready_count": 20,
+  "failures": [],
+  "model_evaluation_run": false,
+  "paper_task_count": 10,
+  "state": "READY_PROTOCOL_DATA_ONLY"
+}

@@ -1,0 +1,38 @@
+{
+  "blocking_components": [],
+  "checked_at_utc": "2026-08-10T16:57:07+00:00",
+  "components": {
+    "dclm_baseline": {
+      "expected_bytes": 65388558439,
+      "expected_files": 256,
+      "failures": [],
+      "local_root": "./data/raw/dclm_baseline_official_a3b142c",
+      "state": "READY",
+      "verified_bytes": 65388558439,
+      "verified_files": 256
+    },
+    "proofpile_2": {
+      "expected_bytes": 1177782526,
+      "expected_files": 8,
+      "failures": [],
+      "local_root": "./data/raw/proof_pile_2_901a927",
+      "state": "READY",
+      "verified_bytes": 1177782526,
+      "verified_files": 8
+    },
+    "starcoderdata": {
+      "expected_bytes": 3897000236,
+      "expected_files": 12,
+      "failures": [],
+      "local_root": "./data/raw/starcoderdata_9fc30b5",
+      "state": "READY",
+      "verified_bytes": 3897000236,
+      "verified_files": 12
+    }
+  },
+  "contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+  "model_evaluation_run": false,
+  "state": "READY",
+  "tokenization_run": false,
+  "training_run": false
+}

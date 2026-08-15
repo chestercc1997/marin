@@ -1,0 +1,152 @@
+{
+  "results": {
+    "boolq": {
+      "alias": "boolq",
+      "acc,none": 0.5770642201834862,
+      "acc_stderr,none": 0.008640558744656307,
+      "bpb,none": 0.4504377391582387,
+      "bpb_stderr,none": 0.005613049346146721,
+      "logprob,none": -0.7400354041236621,
+      "logprob_stderr,none": 0.007334869255027553,
+      "choice_logprob,none": -0.6897232394021938,
+      "choice_logprob_stderr,none": 0.007316036659951277,
+      "choice_prob_norm,none": 0.5382529965381816,
+      "choice_prob_norm_stderr,none": 0.0026768191622028323,
+      "choice_logprob_norm,none": -0.66646356131224,
+      "choice_logprob_norm_stderr,none": 0.0056316649668656646
+    }
+  },
+  "group_subtasks": {
+    "boolq": []
+  },
+  "configs": {
+    "boolq": {
+      "task": "boolq",
+      "tag": [
+        "super-glue-lm-eval-v1"
+      ],
+      "dataset_path": "super_glue",
+      "dataset_name": "boolq",
+      "training_split": "train",
+      "validation_split": "validation",
+      "doc_to_text": "{{passage}}\nQuestion: {{question}}?\nAnswer:",
+      "doc_to_target": "label",
+      "doc_to_choice": [
+        "no",
+        "yes"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc"
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "passage",
+      "metadata": {
+        "version": 2
+      }
+    }
+  },
+  "versions": {
+    "boolq": 2
+  },
+  "n-shot": {
+    "boolq": 10
+  },
+  "higher_is_better": {
+    "boolq": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "boolq": {
+      "original": 3270,
+      "effective": 3270
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=./training/runs/official_1x_adamw_subset_v1/520m/hf/step-10239,dtype=bfloat16",
+    "model_num_parameters": 799605760,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "8",
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": null,
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1786726589.9214976,
+  "transformers_version": "4.53.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 4096,
+  "task_hashes": {},
+  "model_source": "hf",
+  "model_name": "./training/runs/official_1x_adamw_subset_v1/520m/hf/step-10239",
+  "model_name_sanitized": "__lpai__marin__training__runs__official_1x_adamw_subset_v1__520m__hf__step-10239",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 10611739.922167072,
+  "end_time": 10611858.266277596,
+  "total_evaluation_time_seconds": "118.34411052428186"
+}

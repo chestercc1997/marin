@@ -1,0 +1,98 @@
+{
+  "checked_at_utc": "2026-08-10T14:58:09+00:00",
+  "executor_dry_run_required_before_each_model": true,
+  "failures": [],
+  "files": {
+    "official_executor": {
+      "path": "./code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/execution/executor.py",
+      "sha256": "d81806d087d4f5c10dc057c56745f432fc34855a722b4cd9ab4612eebf67c8d9"
+    },
+    "official_training_impl": {
+      "path": "./code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/training/training.py",
+      "sha256": "e0f750ae16ac6cd7f93a6fdbf8dc656d2ba3208dc5e527617deeb464dabd1996"
+    },
+    "paloma_tokenization_entrypoint": {
+      "missing_invariants": [],
+      "path": "./training/tools/run_native_paloma_tokenization.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"PYTHONPATH\"] = str(RUNTIME_SOURCE)",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "dataclasses.replace(step, pip_dependency_groups=None)",
+        "ExecutorMainConfig(",
+        "description=\"Native Marin tokenization of the official 16-subset Paloma validation suite\""
+      ],
+      "sha256": "71f08c87509e1a7932602bc5cc4f29bec322119722ae961b9b35d45bd718da90"
+    },
+    "tmux_pipeline": {
+      "missing_invariants": [],
+      "path": "./training/tools/run_marin_130_300_520_pipeline.sh",
+      "prohibited_references": [],
+      "required_invariants": [
+        "for model in 130m 300m 520m; do",
+        "--model-size \"$model\" --executor-dry-run",
+        "value.get(\"state\")==\"READY_EXECUTOR_DRY_RUN\"",
+        "value.get(\"state\")==\"EXECUTOR_RETURNED_SUCCESS\"",
+        "export CUDA_VISIBLE_DEVICES=0,1,2,3",
+        "export WANDB_MODE=offline",
+        "printf 'model_evaluation\\tDISABLED\\n'"
+      ],
+      "sha256": "93a5223b083b97cbe8544129ff5826cdee498ddd798101d59a720eab57411487"
+    },
+    "tokenization_entrypoint": {
+      "missing_invariants": [],
+      "path": "./training/tools/run_native_tokenization.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"PYTHONPATH\"] = str(RUNTIME_SOURCE)",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "dataclasses.replace(step, pip_dependency_groups=None)",
+        "ExecutorMainConfig(",
+        "description=\"Native Marin tokenization of locked official 1.2B/1x subset\""
+      ],
+      "sha256": "6c11d566e56f7bff3cca0372771d2198081583e98f6dc0da6f93117f4330f212"
+    },
+    "training_entrypoint": {
+      "missing_invariants": [],
+      "path": "./training/tools/run_official_1x_gpu4_train.py",
+      "prohibited_references": [],
+      "required_invariants": [
+        "os.environ[\"CUDA_VISIBLE_DEVICES\"] = \"0,1,2,3\"",
+        "os.environ[\"WANDB_MODE\"] = \"offline\"",
+        "os.environ[\"PYTHONPATH\"] = str(SOURCE)",
+        "GpuConfig(gpu_count=4).with_env_vars(",
+        "train_step = dataclasses.replace(train_step, pip_dependency_groups=None)",
+        "dry_run=args.executor_dry_run",
+        "\"state\": \"READY_EXECUTOR_DRY_RUN\"",
+        "\"state\": \"EXECUTOR_RETURNED_SUCCESS\"",
+        "data_gate.get(\"strict_training_allowed\") is not True",
+        "environment.get(\"state\") != \"READY_INSTALLED_ENVIRONMENT_ISOLATED\"",
+        "authorization.get(\"model_evaluation_authorized\") is not False"
+      ],
+      "sha256": "589d9832824d81e085770b899849504dce1a5d35114b278bb2edfd649e963883"
+    }
+  },
+  "frozen_marin_environment_reused": "./envs/marin-97cfef-cuda12",
+  "gpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "model_evaluation_run": false,
+  "model_order": [
+    "130m",
+    "300m",
+    "520m"
+  ],
+  "official_executor_contract": {
+    "executor_waits_for_all_steps": true,
+    "gpu_task_uses_resource_remote_kwargs": true,
+    "local_gpu_task_waits_for_completion": true,
+    "ray_pip_runtime_is_default_when_step_declares_dependencies": true
+  },
+  "ray_step_pip_runtime_disabled": true,
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY_LOCAL_FROZEN_VENV_GPU4_CHAIN",
+  "training_run": false
+}
