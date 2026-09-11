@@ -10129,7 +10129,7 @@
       "size": 1040
     }
   ],
-  "root_contract": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1",
+  "root_contract": "data/tokenized/official_1p2b_1x_subset_v1",
   "schema_version": 1,
   "state": "READY",
   "total_bytes": 152429746282

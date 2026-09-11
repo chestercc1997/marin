@@ -8,6 +8,11 @@ dispatch them.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import cluster_value, repo_path
+
 import argparse
 import json
 import os
@@ -20,16 +25,16 @@ from pathlib import Path
 import ray
 
 
-RAY = "/root/marin/envs/marin-v100-jax052/bin/ray"
-HEAD_IP = "192.0.2.10"
+RAY = str(repo_path('envs/marin-v100-jax052/bin/ray'))
+HEAD_IP = cluster_value('zju-k39')
 DEFAULT_CLUSTER_ID = "a19c508ad7b8b6a3515c7d583c6b753514083a8906cad2a1fdd795a4"
 NODES = {
-    "192.0.2.10": "zju_k39",
-    "192.0.2.11": "zju_k42",
-    "192.0.2.12": "zju_k51",
-    "192.0.2.13": "zju_k53",
+    cluster_value('zju-k39'): "zju_k39",
+    cluster_value('zju-k42'): "zju_k42",
+    cluster_value('zju-k51'): "zju_k51",
+    cluster_value('zju-k53'): "zju_k53",
 }
-LOG_DIR = Path("/root/marin/training/logs")
+LOG_DIR = repo_path('training/logs')
 
 
 def ray_start_command(ip: str, resource: str) -> str:
@@ -106,7 +111,7 @@ sleep {start_delay}
             "-lc",
             command,
         ],
-        cwd="/root/marin",
+        cwd=str(repo_path('')),
         check=True,
     )
     return {

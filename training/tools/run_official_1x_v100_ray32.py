@@ -27,6 +27,9 @@ import sys
 import threading
 import time
 from pathlib import Path
+import sys as _path_sys
+_path_sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from marin_paths import repo_path, resolve_cluster_paths
 from typing import Any
 
 
@@ -39,7 +42,7 @@ from verify_v100_runtime_tree import verify as verify_runtime_tree  # noqa: E402
 from verify_v100_tokenized_replica import verify as verify_tokenized_replica  # noqa: E402
 
 
-DEFAULT_MANIFEST = REPO_ROOT / "training/configs/V100_32GPU_CLUSTER.json"
+DEFAULT_MANIFEST = repo_path(os.environ.get('MARIN_CLUSTER_CONFIG', 'training/configs/V100_32GPU_CLUSTER.json'))
 EXAMPLE_MANIFEST = REPO_ROOT / "training/configs/V100_32GPU_CLUSTER.example.json"
 AUTHORIZATION_REL = Path("training/authorizations/TRAIN_130M_V100_4NODE_32GPU_20260823.json")
 CONTRACT_REL = Path("training/recipes/OFFICIAL_1X_CONTRACTS.json")
@@ -168,7 +171,7 @@ def _atomic_json(path: Path, value: dict[str, Any]) -> None:
 
 
 def _load_and_validate_manifest(path: Path, *, allow_example: bool) -> tuple[dict[str, Any], dict[str, Any]]:
-    manifest = _read_json(path)
+    manifest = resolve_cluster_paths(_read_json(path))
     result = validate_manifest(manifest, allow_placeholders=allow_example)
     valid_states = {"READY", "EXAMPLE_READY"} if allow_example else {"READY"}
     if result["state"] not in valid_states:

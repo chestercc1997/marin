@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+
+
 import argparse
 import datetime as dt
 import hashlib
@@ -20,7 +25,7 @@ COMPONENTS = (
     "proofpile_2-4a35c7",
 )
 NODE_ALIASES = ("zju-k39", "zju-k42", "zju-k51", "zju-k53")
-ROOT_CONTRACT = "/root/marin/data/tokenized/official_1p2b_1x_subset_v1"
+ROOT_CONTRACT = "data/tokenized/official_1p2b_1x_subset_v1"
 
 
 def _sha256(path: Path) -> str:

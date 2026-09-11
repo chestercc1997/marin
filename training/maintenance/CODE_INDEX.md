@@ -1,6 +1,6 @@
 # 本地代码分类索引
 
-由 `python3 /root/marin/workspace.py check` 自动生成。分类不代表授权直接运行；训练入口仍需遵守既有合同与 gate。
+由 `python3 workspace.py check` 自动生成。分类不代表授权直接运行；训练入口仍需遵守既有合同与 gate。
 
 ## 01_model_and_optimizer
 
@@ -10,12 +10,14 @@
 
 ## 02_workspace_maintenance
 
+- [marin_paths.py](../../marin_paths.py) — syntax PASS
 - [training/maintenance/inventory.py](../../training/maintenance/inventory.py) — syntax PASS
 - [workspace.py](../../workspace.py) — syntax PASS
 
 ## 03_tests
 
 - [training/tests/test_calibrated_finalize.py](../../training/tests/test_calibrated_finalize.py) — syntax PASS
+- [training/tests/test_portable_workspace.py](../../training/tests/test_portable_workspace.py) — syntax PASS
 - [training/tests/test_scaling_reference.py](../../training/tests/test_scaling_reference.py) — syntax PASS
 - [training/tests/test_training_trajectory.py](../../training/tests/test_training_trajectory.py) — syntax PASS
 - [training/tests/test_vertikv_marin.py](../../training/tests/test_vertikv_marin.py) — syntax PASS
@@ -25,6 +27,7 @@
 
 ## 04_analysis_current
 
+- [training/analysis/vertikv_scaling_audit/artifact_paths.py](../../training/analysis/vertikv_scaling_audit/artifact_paths.py) — syntax PASS
 - [training/analysis/vertikv_scaling_audit/audit_exponent_reference.py](../../training/analysis/vertikv_scaling_audit/audit_exponent_reference.py) — syntax PASS
 - [training/analysis/vertikv_scaling_audit/audit_sampling.py](../../training/analysis/vertikv_scaling_audit/audit_sampling.py) — syntax PASS
 - [training/analysis/vertikv_scaling_audit/audit_training_trajectory.py](../../training/analysis/vertikv_scaling_audit/audit_training_trajectory.py) — syntax PASS
@@ -113,6 +116,7 @@
 - [training/tools/benchmark_v100_private_link.py](../../training/tools/benchmark_v100_private_link.py) — syntax PASS
 - [training/tools/bootstrap_current_environment.sh](../../training/tools/bootstrap_current_environment.sh) — syntax PASS
 - [training/tools/bootstrap_v100_environment.sh](../../training/tools/bootstrap_v100_environment.sh) — syntax PASS
+- [training/tools/cluster_value.py](../../training/tools/cluster_value.py) — syntax PASS
 - [training/tools/generate_gpu4_run_contracts.py](../../training/tools/generate_gpu4_run_contracts.py) — syntax PASS
 - [training/tools/launch_vertikv_130m_bf16_full_when_ray_ready.sh](../../training/tools/launch_vertikv_130m_bf16_full_when_ray_ready.sh) — syntax PASS
 - [training/tools/launch_vertikv_130m_bf16_when_ray_ready.sh](../../training/tools/launch_vertikv_130m_bf16_when_ray_ready.sh) — syntax PASS
@@ -134,10 +138,12 @@
 - [training/tools/validate_v100_32gpu_cluster.py](../../training/tools/validate_v100_32gpu_cluster.py) — syntax PASS
 - [training/tools/vertikv_k39_tmux_via_ray.py](../../training/tools/vertikv_k39_tmux_via_ray.py) — syntax PASS
 - [training/tools/watch_ray_head_and_start_local_node.sh](../../training/tools/watch_ray_head_and_start_local_node.sh) — syntax PASS
+- [training/tools/workspace_paths.sh](../../training/tools/workspace_paths.sh) — syntax PASS
 
 ## 保护的官方快照
 
 以下目录保留原位置与内容；依赖环境和数据不作为可清理的业务代码。
 
+- `code/lm-eval-0ba88df`：275 Python / 4 shell 文件。
 - `code/marin-97cfef3590679c41908f5b9432d853b0228aac8c`：501 Python / 5 shell 文件。
 - `code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime`：501 Python / 5 shell 文件。

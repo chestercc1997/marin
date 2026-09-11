@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-ROOT=/root/marin
-BASELINE_ROOT=/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_520m_1
+ROOT=${MARIN_ROOT}
+BASELINE_ROOT=${MARIN_CHECKPOINT_ROOT}/baselines/OptimizerStudy/adamw_520m_1
 MODEL=$BASELINE_ROOT/model.safetensors
 PARTIAL=$BASELINE_ROOT/model.safetensors.partial
 EXPECTED_SIZE=3198456520

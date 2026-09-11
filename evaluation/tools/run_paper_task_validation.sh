@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-ROOT=.
+ROOT="$MARIN_ROOT"
 ENV="$ROOT/envs/eval-paper-0ba88df-linked"
 export HF_ENDPOINT=https://huggingface.co
 export HF_HUB_DISABLE_XET=1

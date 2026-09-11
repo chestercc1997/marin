@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -Eeuo pipefail
 
-ROOT=.
+ROOT="$MARIN_ROOT"
 PIPELINE_STATUS="$ROOT/provenance/training/MARIN_130_300_520_PIPELINE.status.tsv"
 STATUS="$ROOT/provenance/evaluation/OFFICIAL_OPTIMIZER_EVAL_FINALIZER.status.tsv"
 LOG="$ROOT/evaluation/logs/official_optimizer_eval_finalizer.log"

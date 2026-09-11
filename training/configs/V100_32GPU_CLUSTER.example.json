@@ -17,8 +17,8 @@
     "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
     "uv_lock_sha256": "9b1bdb880eac658540d8b09f0a5c9ba29992ad5afbe67446ed90d6406f0d088c",
     "pyproject_sha256": "aa113c1940e36ab4a6db56c96bf51dbc8ac68352ada908086dd815ebc19786d2",
-    "runtime_tree_manifest": "/root/marin/training/manifests/V100_RUNTIME_TREE_MANIFEST.json",
-    "runtime_tree_manifest_sha256": "91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859",
+    "runtime_tree_manifest": "training/manifests/V100_RUNTIME_TREE_MANIFEST.json",
+    "runtime_tree_manifest_sha256": "8c58c51e79dff5e9cad6acd6a1e9f70874c06922f1f12b82c7f2b343539874cc",
     "runtime_tree_sha256": "1b31c4351f06864cc43686d54afbf1986131a542fc6063be33ccef22c5126626",
     "gpu_name_contains": "Tesla V100",
     "compute_capability": "7.0",
@@ -38,11 +38,11 @@
     }
   },
   "storage": {
-    "marin_root": "/root/marin",
-    "tokenized_root": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1",
-    "tokenized_manifest": "/root/marin/data/manifests/V100_TOKENIZED_CACHE_MANIFEST.json",
-    "tokenized_replica_status": "/root/marin/provenance/v100/TOKENIZED_REPLICA_READY.json",
-    "checkpoint_root": "/mnt/marin-checkpoints/official_1x_v100_fp16/130m"
+    "marin_root": ".",
+    "tokenized_root": "data/tokenized/official_1p2b_1x_subset_v1",
+    "tokenized_manifest": "data/manifests/V100_TOKENIZED_CACHE_MANIFEST.json",
+    "tokenized_replica_status": "provenance/v100/TOKENIZED_REPLICA_READY.json",
+    "checkpoint_root": "checkpoints/official_1x_v100_fp16/130m"
   },
   "nodes": [
     {

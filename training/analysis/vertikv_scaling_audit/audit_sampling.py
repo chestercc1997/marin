@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """Reconstruct sampler indices from archived settings, without reading training tokens."""
+
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[3]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
 import ast
 import csv
 import hashlib
@@ -11,15 +17,15 @@ import numpy as np
 import yaml
 
 OUT=Path(__file__).resolve().parent
-SUP=Path('/root/vertikv-supplementary')
-MARIN=Path('/root/marin')
+SUP=supplementary_path()
+MARIN=repo_path()
 CODE=MARIN/'code/marin-97cfef3590679c41908f5b9432d853b0228aac8c'
-LEV=MARIN/'envs/marin-v100-jax052/lib/python3.12/site-packages/levanter'
+LEV=levanter_source()
 MANIFEST={}
 
 
 def read(p):
-    data=p.read_bytes();MANIFEST[str(p)]=hashlib.sha256(data).hexdigest();return data.decode()
+    data=p.read_bytes();MANIFEST[artifact_id(p)]=hashlib.sha256(data).hexdigest();return data.decode()
 
 
 def main():
@@ -36,7 +42,7 @@ def main():
         paths=cfg.get('data',{}).get('paths') or []
         if not paths:continue
         rel=['/'.join(Path(x).parts[-2:]) for x in paths]
-        configs.append({'path':str(p),'seed':cfg.get('seed'),
+        configs.append({'path':artifact_id(p),'seed':cfg.get('seed'),
             'data_seed':cfg['data'].get('seed',cfg.get('seed')),
             'ordered_paths_match_manifest':rel==logical,'files':len(paths),
             'paths_sha256':hashlib.sha256(json.dumps(paths).encode()).hexdigest(),

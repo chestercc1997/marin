@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import tempfile
 import sys
 import unittest
 from unittest import mock
@@ -117,13 +118,26 @@ class VertiKVLauncherContractTests(unittest.TestCase):
         self.assertEqual(probe.call_args.kwargs["expected_gpu_allocator"], "cuda_async")
 
     def test_training_gate_binds_sources_and_new_authorization(self) -> None:
-        # Baseline data/runtime evidence is deliberately present only on the
-        # K39 driver.  Isolate this unit test to the VertiKV-specific wrapper;
-        # the live K39 smoke exercises the inherited gates end to end.
-        with mock.patch.object(
-            launcher, "_ORIGINAL_REQUIRE_TRAINING_GATES", return_value={"baseline": "ready"}
-        ):
-            hashes = launcher._require_training_gates_for_model(ROOT, model="130m")
+        # Supply a local shape/weight fixture instead of depending on the
+        # original machine's downloaded 130M checkpoint. Only the weight hash
+        # is mocked; the method, authorization and source files remain real.
+        with tempfile.TemporaryDirectory() as directory:
+            baseline = Path(directory)
+            (baseline / 'config.json').write_text(json.dumps({
+                'hidden_size': 512, 'num_hidden_layers': 32,
+                'num_attention_heads': 8, 'num_key_value_heads': 8,
+            }))
+            weights = baseline / 'model.safetensors'
+            with weights.open('wb') as stream:
+                stream.truncate(100_000_000)
+            original_hash = launcher.core._sha256_file
+            record = dict(launcher.BASELINE_CHECKPOINTS['130m'], path=str(baseline))
+            with mock.patch.object(launcher, '_ORIGINAL_REQUIRE_TRAINING_GATES',
+                                   return_value={'baseline': 'ready'}), \
+                    mock.patch.dict(launcher.BASELINE_CHECKPOINTS, {'130m': record}), \
+                    mock.patch.object(launcher.core, '_sha256_file', side_effect=lambda path:
+                                      record['weights_sha256'] if path == weights else original_hash(path)):
+                hashes = launcher._require_training_gates_for_model(ROOT, model="130m")
         self.assertEqual(hashes["baseline"], "ready")
         self.assertEqual(set(hashes["vertikv_source_sha256"]), {str(p) for p in launcher.METHOD_SOURCE_RELS})
         self.assertIn("vertikv_method_contract_sha256", hashes)

@@ -1,12 +1,16 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../../../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-PYTHON_BIN=${PYTHON_BIN:-/root/marin/envs/marin-v100-jax052/bin/python}
-SCORES=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/task_scores.csv
+PYTHON_BIN=${PYTHON_BIN:-python3}
+SCORES=${MARIN_ROOT}/evaluation/results/vertikv_ours/eval_marin_core/300m_step11520/task_scores.csv
 PALOMA_RESULT=$ROOT/results/vertikv_300m_paloma_c4_en.json
 PALOMA_130_RESULT=$ROOT/../vertikv_130m_incremental/results/vertikv_130m_paloma_c4_en.json
-SCORES_130=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/130m_step5120/task_scores.csv
+SCORES_130=${MARIN_ROOT}/evaluation/results/vertikv_ours/eval_marin_core/130m_step5120/task_scores.csv
 
 test -s "$SCORES"
 test -s "$PALOMA_RESULT"

@@ -13,19 +13,19 @@
 
 ```bash
 # 不启动训练：语法检查与更新代码分类索引
-python3 /root/marin/workspace.py check
+python3 workspace.py check
 
 # 重新绘制技术文档中的全部图；默认仅更新审计目录
-python3 /root/marin/workspace.py scaling
+python3 workspace.py scaling
 
 # 同时备份并更新520M目录的校准图与对比图
-python3 /root/marin/workspace.py scaling --install
+python3 workspace.py scaling --install
 
 # 验证公式、数据来源、图哈希和文档链接
-python3 /root/marin/workspace.py verify
+python3 workspace.py verify
 ```
 
-`workspace.py` 不提供自动训练/删除功能；scaling 命令自动使用现有固定 Python 环境，保留历史下游分数和评测完成记录。
+`workspace.py` 不提供自动训练/删除功能；scaling 命令使用当前 Python 环境和仓库内归档输入，保留历史下游分数和评测完成记录。
 
 ## 目录职责
 

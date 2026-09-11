@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import json
 import os
@@ -12,7 +17,7 @@ from pathlib import Path
 import ray
 
 
-ROOT = Path("/root/marin")
+ROOT = repo_path('')
 FAMILY_RUNNER = ROOT / "training/tools/run_vertikv_downstream_family.py"
 TASKS = (
     "marin_agieval_lsat_ar_3shot",
@@ -43,16 +48,6 @@ def evaluate_task(model: str, task: str, checkpoint: str, output: str, limit: in
     # Ray workers were launched without the shell proxy variables.  Every
     # cluster node exposes the same local proxy endpoint, while direct Hub
     # access from the workers times out.
-    environment.update({
-        "HTTP_PROXY": "http://127.0.0.1:6000",
-        "HTTPS_PROXY": "http://127.0.0.1:6000",
-        "ALL_PROXY": "socks5://127.0.0.1:6000",
-        "http_proxy": "http://127.0.0.1:6000",
-        "https_proxy": "http://127.0.0.1:6000",
-        "all_proxy": "socks5://127.0.0.1:6000",
-        "NO_PROXY": "localhost,127.0.0.1,::1",
-        "no_proxy": "localhost,127.0.0.1,::1",
-    })
     destination = Path(output) / task
     destination.mkdir(parents=True, exist_ok=True)
     command = [

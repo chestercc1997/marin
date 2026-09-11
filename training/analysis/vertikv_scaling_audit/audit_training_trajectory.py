@@ -9,6 +9,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
 
 import matplotlib
 matplotlib.use('Agg')
@@ -43,7 +44,7 @@ def analyze(audit):
     for model in audit['olmo']:
         size = model['size']
         path = base.OLMO/'runs'/size/'derived'/f'{size.lower()}_baseline_history.csv'
-        sources += [path, Path(model['config_path'])]
+        sources += [path, artifact_path(model['config_path'])]
         with path.open() as stream:
             history = list(csv.DictReader(stream))
         rows = [r for r in history if r[METRICS['macro']]]
@@ -64,7 +65,7 @@ def analyze(audit):
                 samples[metric][str(fraction)] = point
                 points.append({'size': size, 'metric': metric, 'budget_fraction': fraction, **point})
         cfg = model['config']
-        models.append({'size': size, 'history_path': str(path), 'eval_count': len(rows),
+        models.append({'size': size, 'history_path': artifact_id(path), 'eval_count': len(rows),
                        'final_step': last, 'completed_fraction': last/cfg['max_duration'],
                        'configured_final_lr': cfg['optimizer']['learning_rate']*cfg['scheduler']['alpha_f'],
                        'runtime_lr_observed': False,
@@ -97,7 +98,7 @@ def analyze(audit):
         assert len(losses) == 1
         missing_validation = [s for s in log.splitlines() if 'No source for' in s and 'validation split' in s]
         assert missing_validation
-        marin.append({'size': size, 'log_path': str(logpath), 'completion_marker': str(markerpath),
+        marin.append({'size': size, 'log_path': artifact_id(logpath), 'completion_marker': artifact_id(markerpath),
                       'completion': marker, 'wandb_final_train_loss_not_eval': float(losses[0]),
                       'missing_validation_warnings': len(missing_validation),
                       'paloma_endpoint_recovered_from_these_logs': False})
@@ -111,10 +112,10 @@ def analyze(audit):
     result = {'scope': 'Read-only archived-evidence analysis; no new training/eval. Interpolated intermediate checkpoints are not compute-optimal endpoints.',
               'fractions': FRACTIONS, 'olmo_models': models, 'trajectory_fits': fits,
               'marin_training_provenance': marin,
-              'original_loss_figure': str(source_figure),
+              'original_loss_figure': artifact_id(source_figure),
               'original_figure_visual_check': 'Legend says Our reconstruction. Point losses are not printed; final-checkpoint differences are printed. Does not resolve raw-eval vs fitted-curve provenance.',
               'lm_engine_counting_check': {'commit': 'a5c65ed15e67f6ab5471744d16ccc97e2d481acf',
-                  'source': str(wrapper),
+                  'source': artifact_id(wrapper),
                   'url': 'https://github.com/open-lm-engine/lm-engine/blob/a5c65ed15e67f6ab5471744d16ccc97e2d481acf/lm_engine/training/model_wrapper/base.py',
                   'finding': 'Fallback total-parameter counting sums model.parameters().numel(), with no explicit output-head exclusion in that loop; cached metadata path also exists.',
                   'limit': 'Current pinned public implementation, NOT an identified Dynamic Conv paper training commit/config. Does not resolve Table 8 vs untied-embedding discrepancy.'}}
@@ -150,7 +151,7 @@ def main():
     (OUT/'training_trajectory_audit.json').write_text(json.dumps(result,indent=2)+'\n')
     with (OUT/'olmo_fraction_aligned_validation.csv').open('w') as stream:
         writer = csv.DictWriter(stream,fieldnames=list(points[0])); writer.writeheader(); writer.writerows(points)
-    (OUT/'training_trajectory_sources.json').write_text(json.dumps({str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},indent=2)+'\n')
+    (OUT/'training_trajectory_sources.json').write_text(json.dumps({artifact_id(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},indent=2)+'\n')
     plot(result)
     print('Training trajectory and Marin baseline provenance audit complete (CPU only).')
 

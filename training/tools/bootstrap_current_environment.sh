@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-root=${MARIN_ROOT:-.}
+root=${MARIN_ROOT}
 source_root="$root/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c"
 runtime_root="${source_root}-runtime"
 env_root="$root/envs/marin-97cfef-cuda12"

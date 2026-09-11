@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import resolve_cluster_paths, repo_path
+
 import argparse
 import json
 import shlex
@@ -75,10 +80,10 @@ def main() -> int:
     parser.add_argument(
         "--environment",
         type=Path,
-        default=Path("/root/marin/envs/marin-v100-jax052"),
+        default=repo_path('envs/marin-v100-jax052'),
     )
     args = parser.parse_args()
-    manifest = json.loads(args.manifest.read_text())
+    manifest = resolve_cluster_paths(json.loads(args.manifest.read_text()))
     validation = validate_manifest(manifest, allow_placeholders=args.allow_placeholders)
     if validation["state"] not in ({"READY", "EXAMPLE_READY"} if args.allow_placeholders else {"READY"}):
         raise SystemExit("manifest is not ready: " + "; ".join(validation["failures"]))
@@ -118,7 +123,7 @@ def main() -> int:
         "driver_command_after_all_nodes_ready": _command(
             [
                 str(args.environment / "bin/python"),
-                "/root/marin/training/tools/run_official_1x_v100_ray32.py",
+                str(repo_path('training/tools/run_official_1x_v100_ray32.py')),
                 "--manifest",
                 str(args.manifest),
                 "--execute",

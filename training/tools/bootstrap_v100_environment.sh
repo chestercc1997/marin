@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 # Build the frozen Marin CUDA 12 environment on one V100 node.
 # Default mode is read-only. Pass --execute only after the node's NVIDIA driver
 # audit is READY. The script never installs or changes the host driver.
@@ -56,7 +60,7 @@ if [[ ! "$expected_driver_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
   exit 2
 fi
 
-root=${MARIN_ROOT:-/root/marin}
+root="$MARIN_ROOT"
 source_root="$root/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c"
 runtime_root="${source_root}-runtime"
 env_root="$root/envs/marin-v100-jax052"
@@ -75,7 +79,7 @@ status="$status_dir/${node_alias:-UNRESOLVED_NODE_ALIAS}.json"
 expected_lock=9b1bdb880eac658540d8b09f0a5c9ba29992ad5afbe67446ed90d6406f0d088c
 expected_project=aa113c1940e36ab4a6db56c96bf51dbc8ac68352ada908086dd815ebc19786d2
 expected_uv_wheel=1482d1462b1aecd18ee33627363fe1c63d6a194f12d40d37efc446d9e0d800a1
-expected_runtime_manifest=91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859
+expected_runtime_manifest=8c58c51e79dff5e9cad6acd6a1e9f70874c06922f1f12b82c7f2b343539874cc
 expected_runtime_tree=1b31c4351f06864cc43686d54afbf1986131a542fc6063be33ccef22c5126626
 
 printf 'mode=%s\nnode_alias=%s\nhostname=%s\nexpected_driver_version=%s\nroot=%s\nenvironment=%s\nsource=%s\nruntime=%s\n' \
@@ -88,8 +92,7 @@ for required in \
   "$runtime_root" \
   "$runtime_manifest" \
   "$runtime_verifier" \
-  "$wheel" \
-  "$lm_eval_seed"; do
+  "$wheel"; do
   if [ ! -e "$required" ]; then
     printf 'MISSING: %s\n' "$required" >&2
     exit 1
@@ -116,10 +119,12 @@ python3 "$runtime_verifier" \
   --root "$runtime_root" \
   --manifest "$runtime_manifest" \
   --verify >/dev/null
-git -C "$lm_eval_seed" cat-file -e "${lm_eval_commit}^{commit}" || {
-  printf 'ERROR: local lm-eval seed does not contain commit %s\n' "$lm_eval_commit" >&2
-  exit 1
-}
+if [ -d "$lm_eval_seed" ]; then
+  git -C "$lm_eval_seed" cat-file -e "${lm_eval_commit}^{commit}" || {
+    printf 'ERROR: local lm-eval seed does not contain commit %s\n' "$lm_eval_commit" >&2
+    exit 1
+  }
+fi
 
 if ! command -v nvidia-smi >/dev/null 2>&1; then
   printf 'MISSING: nvidia-smi\n' >&2
@@ -183,11 +188,13 @@ UV_CACHE_DIR="$uv_cache" "$uv_bin" python install 3.12.13 \
 # verified local bare repository so every node resolves the same commit without
 # repeatedly depending on a large GitHub fetch. These settings apply only to
 # this bootstrap process; no global or repository Git configuration is changed.
-export GIT_CONFIG_COUNT=2
-export GIT_CONFIG_KEY_0=protocol.file.allow
-export GIT_CONFIG_VALUE_0=always
-export GIT_CONFIG_KEY_1="url.file://${lm_eval_seed}.insteadOf"
-export GIT_CONFIG_VALUE_1=https://github.com/stanford-crfm/lm-evaluation-harness.git
+if [ -d "$lm_eval_seed" ]; then
+  export GIT_CONFIG_COUNT=2
+  export GIT_CONFIG_KEY_0=protocol.file.allow
+  export GIT_CONFIG_VALUE_0=always
+  export GIT_CONFIG_KEY_1="url.file://${lm_eval_seed}.insteadOf"
+  export GIT_CONFIG_VALUE_1=https://github.com/stanford-crfm/lm-evaluation-harness.git
+fi
 
 if [ ! -e "$env_root" ]; then
   UV_CACHE_DIR="$uv_cache" UV_PYTHON_INSTALL_DIR="$python_root" \

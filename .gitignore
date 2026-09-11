@@ -5,6 +5,7 @@ __pycache__/
 /compilation-cache/
 /.baseline-downloads/
 /envs/
+/.venv-analysis/
 /checkpoints/
 /data/raw/
 /data/tokenized/

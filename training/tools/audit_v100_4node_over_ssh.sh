@@ -1,4 +1,16 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
+MARIN_K42_IP=${MARIN_K42_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k42)}
+export MARIN_K42_IP
+MARIN_K51_IP=${MARIN_K51_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k51)}
+export MARIN_K51_IP
+MARIN_K53_IP=${MARIN_K53_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k53)}
+export MARIN_K53_IP
 # Collect a read-only four-node V100/Marin audit on one cluster node.
 #
 # The current node is audited locally. Other nodes are reached over their
@@ -9,9 +21,9 @@ set -uo pipefail
 
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 NODE_AUDIT="$SCRIPT_DIR/audit_v100_multihost_node.sh"
-DEFAULT_OUTPUT_DIR="/root/marin/training/audits/live_4node_$(date +%Y%m%d_%H%M%S)"
+DEFAULT_OUTPUT_DIR="${MARIN_ROOT}/training/audits/live_4node_$(date +%Y%m%d_%H%M%S)"
 OUTPUT_DIR=$DEFAULT_OUTPUT_DIR
-EXPECTED_ED25519_FINGERPRINT="SHA256:BAmpBVvhM0/ENUl5xYNNYSvGfSCM2qc3PUpfTjOtGdg"
+EXPECTED_ED25519_FINGERPRINT=${MARIN_SSH_HOST_FINGERPRINT:?Set MARIN_SSH_HOST_FINGERPRINT to the expected cluster host fingerprint}
 IDENTITY_FILE=""
 
 usage() {
@@ -77,7 +89,7 @@ KNOWN_HOSTS="$OUTPUT_DIR/known_hosts"
 chmod 600 "$KNOWN_HOSTS"
 
 NODE_NAMES=(zju-k39 zju-k42 zju-k51 zju-k53)
-NODE_IPS=(192.0.2.10 192.0.2.11 192.0.2.12 192.0.2.13)
+NODE_IPS=(${MARIN_K39_IP} ${MARIN_K42_IP} ${MARIN_K51_IP} ${MARIN_K53_IP})
 
 LOCAL_ADDRESSES=$(hostname -I 2>/dev/null || true)
 if [[ -z "$LOCAL_ADDRESSES" ]] && command -v ip >/dev/null 2>&1; then
@@ -106,8 +118,8 @@ run_live_probe() {
   echo 'live_gpu_inventory_begin'
   nvidia-smi --query-gpu=index,uuid,name,memory.total,driver_version --format=csv,noheader 2>&1 || true
   echo 'live_gpu_inventory_end'
-  if [[ -x /root/marin/envs/marin-v100-jax052/bin/python ]]; then
-    env JAX_PLATFORMS=cuda /root/marin/envs/marin-v100-jax052/bin/python -c \
+  if [[ -x "${MARIN_ROOT}/envs/marin-v100-jax052/bin/python" ]]; then
+    env JAX_PLATFORMS=cuda "${MARIN_ROOT}/envs/marin-v100-jax052/bin/python" -c \
       'import importlib.metadata, jax; print("live_jax_version=" + importlib.metadata.version("jax")); print("live_ray_version=" + importlib.metadata.version("ray")); print("live_jax_devices=" + ",".join(str(x) for x in jax.devices()))' \
       2>&1 || true
   else
@@ -128,8 +140,8 @@ nvidia-smi --query-gpu=driver_version --format=csv,noheader 2>/dev/null | sort -
 echo 'live_gpu_inventory_begin'
 nvidia-smi --query-gpu=index,uuid,name,memory.total,driver_version --format=csv,noheader 2>&1 || true
 echo 'live_gpu_inventory_end'
-if [ -x /root/marin/envs/marin-v100-jax052/bin/python ]; then
-  env JAX_PLATFORMS=cuda /root/marin/envs/marin-v100-jax052/bin/python -c 'import importlib.metadata, jax; print("live_jax_version=" + importlib.metadata.version("jax")); print("live_ray_version=" + importlib.metadata.version("ray")); print("live_jax_devices=" + ",".join(str(x) for x in jax.devices()))' 2>&1 || true
+if [ -x "${MARIN_ROOT}/envs/marin-v100-jax052/bin/python" ]; then
+  env JAX_PLATFORMS=cuda "${MARIN_ROOT}/envs/marin-v100-jax052/bin/python" -c 'import importlib.metadata, jax; print("live_jax_version=" + importlib.metadata.version("jax")); print("live_ray_version=" + importlib.metadata.version("ray")); print("live_jax_devices=" + ",".join(str(x) for x in jax.devices()))' 2>&1 || true
 else
   echo 'live_environment=MISSING'
 fi
@@ -193,7 +205,7 @@ for index in "${!NODE_NAMES[@]}"; do
 
   printf '[%s] host key verified; connecting as root\n' "$node_name"
   printf '[%s] SSH may prompt for the remote root password in this terminal.\n' "$node_name"
-  if ssh "${SSH_OPTIONS[@]}" root@"$private_ip" "$REMOTE_PROBE" \
+  if ssh "${SSH_OPTIONS[@]}" root@"$private_ip" "export MARIN_ROOT=$(printf %q "${MARIN_REMOTE_ROOT:-$MARIN_ROOT}"); $REMOTE_PROBE" \
       < "$NODE_AUDIT" > "$report" 2>&1; then
     printf '[%s] report saved: %s\n' "$node_name" "$report"
   else

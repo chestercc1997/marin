@@ -9,6 +9,11 @@ training loss.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[4]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
+
 import argparse
 import json
 import re
@@ -25,8 +30,7 @@ DEFAULT_BASELINE_TASKS = ROOT / "data/baseline_task_values.csv"
 DEFAULT_BASELINE_MACROS = ROOT / "data/baseline_macro_values.csv"
 DEFAULT_BASELINE_LOSS = ROOT / "data/baseline_loss_scaling.json"
 DEFAULT_CANDIDATE_SCORES = Path(
-    "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/"
-    "eval_marin_core/130m_step5120/task_scores.csv"
+    str(repo_path('evaluation/results/vertikv_ours/eval_marin_core/130m_step5120/task_scores.csv'))
 )
 
 

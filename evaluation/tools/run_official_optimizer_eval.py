@@ -8,6 +8,11 @@ model evaluation.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import datetime as dt
 import json
@@ -16,7 +21,7 @@ import subprocess
 from pathlib import Path
 
 
-ROOT = Path(os.environ.get("MARIN_ROOT", ".")).resolve()
+ROOT = repo_path()
 CONTRACT = ROOT / "evaluation/protocols/BENCHMARK_PROTOCOL_CONTRACT.json"
 AUTHORIZATION = ROOT / "evaluation/authorizations/MODEL_EVALUATION_APPROVED.json"
 PAPER_PYTHON = ROOT / "envs/marin-97cfef-cuda12/bin/python"

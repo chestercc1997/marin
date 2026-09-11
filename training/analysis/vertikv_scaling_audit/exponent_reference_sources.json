@@ -1,9 +1,9 @@
 {
-  "/root/marin/training/analysis/vertikv_scaling_audit/audit.json": "46b7b6491100bfa87419b27b9b7e32079bbc5c8a5d4cea4790c4c9b98d4443a2",
-  "/root/marin/training/analysis/vertikv_scaling_audit/audit_exponent_reference.py": "ba5b34718723077cbe1f973e385657709fc7e16681f59a68f98073dc73455185",
-  "/root/marin/training/analysis/downstream_crosscheck/vertikv_300m_incremental/data/baseline_loss_scaling.json": "93266c9b49f0acc3e3b9f01029207544f87c9cb4df65b45ae3e8711a7e90c9ff",
-  "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_qkv.svg": "ababa8e1a21c8361bb18c66195d138ecc2764a027d246348d2e866e06908182f",
-  "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_all_linear.svg": "488a3d8f6cde03893cf4ff5834e92e83769e984591292ed074cf70a4eedad101",
-  "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_short_conv_2606.03825v1.pdf": "bb0a06a3e17a71ee49e4c1d206db749b31682566379d9f7f574e3c882ea3a858",
-  "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_short_conv_2606.03825v1.html": "878b1a6f2a48bb5ac8dde5b44d1e1880224f4e5b497478bf8e6007c2ecd3373e"
+  "training/analysis/vertikv_scaling_audit/audit.json": "b7a442da92868ee9e7a57c9f91f81bc14bfa7dff7df221a77e9d522ee6c214da",
+  "training/analysis/vertikv_scaling_audit/audit_exponent_reference.py": "4501b719b4d3f81a5411ef990bade495b61b133e3341ea0df67e98a5f36713e6",
+  "training/analysis/downstream_crosscheck/vertikv_300m_incremental/data/baseline_loss_scaling.json": "93266c9b49f0acc3e3b9f01029207544f87c9cb4df65b45ae3e8711a7e90c9ff",
+  "training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_qkv.svg": "ababa8e1a21c8361bb18c66195d138ecc2764a027d246348d2e866e06908182f",
+  "training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_all_linear.svg": "488a3d8f6cde03893cf4ff5834e92e83769e984591292ed074cf70a4eedad101",
+  "training/analysis/vertikv_scaling_audit/public_sources/dynamic_short_conv_2606.03825v1.pdf": "bb0a06a3e17a71ee49e4c1d206db749b31682566379d9f7f574e3c882ea3a858",
+  "training/analysis/vertikv_scaling_audit/public_sources/dynamic_short_conv_2606.03825v1.html": "878b1a6f2a48bb5ac8dde5b44d1e1880224f4e5b497478bf8e6007c2ecd3373e"
 }

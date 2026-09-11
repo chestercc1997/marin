@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 # Read-only inventory for one prospective Marin V100 worker.
 # This script performs no network probes and changes no system state.
 
@@ -99,11 +103,11 @@ run_if_present ibv_devinfo
 printf 'iperf3=%s\n' "$(command -v iperf3 2>/dev/null || printf MISSING)"
 
 section storage
-run_if_present df -hT /root /root/marin
-run_if_present findmnt -T /root/marin
+run_if_present df -hT "$MARIN_ROOT" "$MARIN_ROOT"
+run_if_present findmnt -T ${MARIN_ROOT}
 printf 'nfs_server=%s\n' "$(command -v exportfs 2>/dev/null || printf MISSING)"
 printf 'nfs_client=%s\n' "$(command -v mount.nfs 2>/dev/null || printf MISSING)"
-for path in /root/marin/data /root/marin/data/tokenized /root/marin/training/runs; do
+for path in "$MARIN_ROOT/data" "$MARIN_ROOT/data/tokenized" "$MARIN_ROOT/training/runs"; do
   if [ -e "$path" ]; then
     printf 'path_present=%s\n' "$path"
   else
@@ -117,11 +121,11 @@ for command_name in slurmd srun mpirun orted munge; do
 done
 
 section marin_environment
-printf 'workspace_commit=%s\n' "$(git -C /root/marin rev-parse HEAD 2>/dev/null || printf MISSING)"
-source_root=/root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c
+printf 'workspace_commit=%s\n' "$(git -C ${MARIN_ROOT} rev-parse HEAD 2>/dev/null || printf MISSING)"
+source_root=${MARIN_ROOT}/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c
 runtime_root=${source_root}-runtime
-runtime_manifest=/root/marin/training/manifests/V100_RUNTIME_TREE_MANIFEST.json
-runtime_verifier=/root/marin/training/tools/verify_v100_runtime_tree.py
+runtime_manifest=${MARIN_ROOT}/training/manifests/V100_RUNTIME_TREE_MANIFEST.json
+runtime_verifier=${MARIN_ROOT}/training/tools/verify_v100_runtime_tree.py
 printf 'frozen_source_pin=%s\n' "$(cat "$source_root/PINNED_COMMIT" 2>/dev/null || printf MISSING)"
 printf 'runtime_source_pin=%s\n' "$(cat "$runtime_root/PINNED_COMMIT" 2>/dev/null || printf MISSING)"
 if [ -f "$source_root/uv.lock" ] && [ -f "$runtime_root/uv.lock" ]; then
@@ -150,7 +154,7 @@ else
   printf 'MISSING: runtime tree verifier prerequisites\n'
 fi
 
-python_path=/root/marin/envs/marin-v100-jax052/bin/python
+python_path=${MARIN_ROOT}/envs/marin-v100-jax052/bin/python
 if [ -x "$python_path" ]; then
   "$python_path" - <<'PY' 2>&1 || true
 import importlib.metadata

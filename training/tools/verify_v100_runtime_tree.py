@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+
+
 import argparse
 import datetime as dt
 import hashlib
@@ -63,7 +68,7 @@ def build_record(root: Path) -> dict[str, Any]:
     return {
         "schema_version": 1,
         "state": "READY" if not failures else "ERROR",
-        "root_contract": "/root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
+        "root_contract": "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
         "pinned_commit": pinned_commit,
         "file_count": len(files),
         "total_bytes": sum(entry["size"] for entry in files),

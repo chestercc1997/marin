@@ -7,6 +7,7 @@ import io
 import json
 import re
 from pathlib import Path
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
 
 import matplotlib
 matplotlib.use('Agg')
@@ -22,7 +23,7 @@ def main():
     text = DOC.read_text()
     fragments = {}
     equations = []
-    inputs = {str(DOC): hashlib.sha256(DOC.read_bytes()).hexdigest()}
+    inputs = {artifact_id(DOC): hashlib.sha256(DOC.read_bytes()).hexdigest()}
 
     def math_fragment(tex, display):
         tex = ' '.join(tex.split())
@@ -57,7 +58,7 @@ def main():
             raise ValueError('Reading edition must not fetch remote images: '+relative)
         path = DOC.parent / relative
         data = path.read_bytes()
-        inputs[str(path)] = hashlib.sha256(data).hexdigest()
+        inputs[artifact_id(path)] = hashlib.sha256(data).hexdigest()
         mime = {'.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg'}[path.suffix]
         return f'src="data:{mime};base64,{base64.b64encode(data).decode()}"'
     body = re.sub(r'src="([^"]+)"',embed_image,body)
@@ -84,7 +85,7 @@ code{font:14px/1.5 ui-monospace,monospace;background:#f0f3f7;padding:2px 5px;bor
     assert not re.search(r'src="https?://',output)
     destination = DOC.with_suffix('.html')
     destination.write_text(output)
-    manifest = {'source':str(DOC),'output':str(destination),
+    manifest = {'source':artifact_id(DOC),'output':artifact_id(destination),
                 'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                 'output_sha256':hashlib.sha256(destination.read_bytes()).hexdigest(),
                 'inputs':inputs,'equations':equations,

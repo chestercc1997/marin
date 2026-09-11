@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import datetime as dt
 import json
@@ -53,7 +58,7 @@ def tokenized_component_is_materialized(root: Path, name: str, component: Any) -
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--root", default=".")
+    parser.add_argument("--root", default=str(repo_path()))
     parser.add_argument(
         "--gate", default="./data/manifests/TRAINING_DATA_GATE_20260810.json"
     )

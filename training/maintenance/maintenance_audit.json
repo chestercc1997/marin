@@ -1,22 +1,27 @@
 {
-  "checked_at_utc": "2026-09-11T10:54:42.241959+00:00",
+  "checked_at_utc": "2026-09-11T11:21:58.508536+00:00",
   "state": "PASS",
-  "local_source_files": 103,
+  "local_source_files": 108,
   "category_counts": {
     "01_model_and_optimizer": 3,
-    "02_workspace_maintenance": 2,
-    "03_tests": 7,
-    "04_analysis_current": 7,
+    "02_workspace_maintenance": 3,
+    "03_tests": 8,
+    "04_analysis_current": 8,
     "05_analysis_historical": 6,
     "06_data_preparation": 17,
     "07_evaluation_and_reporting": 12,
     "08_training_entrypoints_preserve_paths": 12,
     "09_provenance_and_acceptance": 12,
-    "10_infrastructure_and_legacy_adapters": 25
+    "10_infrastructure_and_legacy_adapters": 27
   },
   "syntax_failures": [],
   "exact_duplicate_groups": {},
   "protected_snapshots": {
+    "lm-eval-0ba88df": {
+      "policy": "upstream/runtime snapshot: classified, not edited or imported",
+      "python_files": 275,
+      "shell_files": 4
+    },
     "marin-97cfef3590679c41908f5b9432d853b0228aac8c": {
       "policy": "upstream/runtime snapshot: classified, not edited or imported",
       "python_files": 501,

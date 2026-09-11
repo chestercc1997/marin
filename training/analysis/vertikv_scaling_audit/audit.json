@@ -2063,7 +2063,7 @@
         "hf_datasets_cache_dir": null,
         "module_outputs_save_steps": null
       },
-      "config_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
+      "config_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
       "last_eval": {
         "step": "1750",
         "compute/logged_pflop_days": "0.044421543356481484",
@@ -2619,7 +2619,7 @@
         "hf_datasets_cache_dir": null,
         "module_outputs_save_steps": null
       },
-      "config_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
+      "config_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
       "last_eval": {
         "step": "3500",
         "compute/logged_pflop_days": "0.18099556552083332",
@@ -3093,7 +3093,7 @@
         "try_load_latest_save": false,
         "remote_save_folder": null
       },
-      "config_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step1500_flash_attention.yaml",
+      "config_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step1500_flash_attention.yaml",
       "last_eval": {
         "step": "5860",
         "compute/logged_pflop_days": "0.48161296656249997",
@@ -3567,7 +3567,7 @@
         "try_load_latest_save": false,
         "remote_save_folder": null
       },
-      "config_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
+      "config_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
       "last_eval": {
         "step": "8166",
         "compute/logged_pflop_days": "0.8279693586111111",
@@ -3733,7 +3733,7 @@
     "marin_baseline_provenance": "Transcribed historical figures, not unrounded raw baseline evaluations.",
     "marin_paper_family10": {
       "300": {
-        "path": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/300m_step11520/summary.json",
+        "path": "evaluation/results/vertikv_ours/eval_paper/300m_step11520/summary.json",
         "checkpoint_step": 11520,
         "macro_percent": 41.06569345909739,
         "families": [
@@ -3800,7 +3800,7 @@
         ]
       },
       "520": {
-        "path": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/summary.json",
+        "path": "evaluation/results/vertikv_ours/eval_paper/520m_step10240/summary.json",
         "checkpoint_step": 10240,
         "macro_percent": 43.49596889077467,
         "families": [

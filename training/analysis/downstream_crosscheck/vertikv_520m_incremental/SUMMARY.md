@@ -24,6 +24,6 @@ The old `completion_audit.json`, `training_compute_audit.json`, `run_metadata.js
 
 Figures 08–10 diagnose baseline slopes rather than absolute loss height. Dynamic Conv figure coordinates are extracted from the authors' published SVG, not original evaluation logs. The reproduced Marin baseline retains its historical-transcription provenance; its near-perfect agreement with the old 0.050 fit is not independent evidence of a universal scaling exponent.
 
-Rebuild: `python3 /root/marin/workspace.py scaling --install`; verify: `python3 /root/marin/workspace.py verify`.
+Rebuild: `python3 workspace.py scaling --install`; verify: `python3 workspace.py verify`.
 
 Follow-up evidence: all three historical Marin baseline training-completion markers were found, but those logs did not run the required Paloma evaluation. Training losses are not substituted into Figure 03. OLMo baselines reached their configured budgets; late-validation trajectories provide only weak support for a small-model optimization deficit. Figure 11 intermediate slopes use interpolated archived checkpoints under the original full-run schedules, not newly trained short-budget endpoints.

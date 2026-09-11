@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path, checkpoint_path
+
 import csv
 import datetime as dt
 import hashlib
@@ -13,8 +18,8 @@ import re
 from pathlib import Path
 
 
-MARIN = Path("/root/marin")
-METHOD = Path("/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours")
+MARIN = repo_path('')
+METHOD = checkpoint_path('official_1x_v100_bf16/vertikv_ours')
 ANALYSIS = MARIN / "training/analysis/downstream_crosscheck/vertikv_300m_incremental"
 TRAIN_LOG = METHOD / "logs/300m_all-32gpu_full.log"
 PAPER = METHOD / "eval_paper/300m_step11520"
@@ -22,7 +27,7 @@ CORE = METHOD / "eval_marin_core/300m_step11520"
 PALOMA = ANALYSIS / "results/vertikv_300m_paloma_c4_en.json"
 COMPUTE = ANALYSIS / "results/training_compute_audit.json"
 BASELINE_WEIGHTS = Path(
-    "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_300m_1/model.safetensors"
+    str(checkpoint_path('baselines/OptimizerStudy/adamw_300m_1/model.safetensors'))
 )
 BASELINE_WEIGHTS_SHA256 = "66ddabb5396bd2db4874b078bd4494253b5da633d9d628f77f77a6fa73344101"
 BASELINE_REVISION = "56acfe1d5d42c406b3822b6616188e57685b6e1d"

@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import cluster_value, repo_path, checkpoint_path
+
 import argparse
 import subprocess
 from pathlib import Path
@@ -11,8 +16,8 @@ import ray
 
 
 SESSION = "vertikv_ours_130m_300m"
-PIPELINE = "/root/marin/training/tools/run_vertikv_training_pipeline.sh"
-LOG = Path("/mnt/marin-checkpoints/official_1x_v100_fp16/vertikv_ours/logs/training_pipeline.log")
+PIPELINE = str(repo_path('training/tools/run_vertikv_training_pipeline.sh'))
+LOG = checkpoint_path('official_1x_v100_fp16/vertikv_ours/logs/training_pipeline.log')
 
 
 @ray.remote(num_cpus=0.1, resources={"zju_k39": 0.001})
@@ -21,7 +26,7 @@ def control(action: str):
         ["bash", "-lc", "ip -4 -o addr show dev eth0 | awk '{print $4}' | cut -d/ -f1"],
         check=True, capture_output=True, text=True,
     ).stdout.strip()
-    if ip != "192.0.2.10":
+    if ip != cluster_value('zju-k39'):
         raise RuntimeError(f"expected K39, got {ip}")
     alive = subprocess.run(["tmux", "has-session", "-t", SESSION], capture_output=True).returncode == 0
     if action == "start" and not alive:

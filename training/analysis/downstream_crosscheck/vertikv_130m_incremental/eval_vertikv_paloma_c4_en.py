@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[4]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
+
 import argparse
 import contextlib
 import dataclasses
@@ -15,12 +20,11 @@ import sys
 from pathlib import Path
 
 
-MARIN_ROOT = Path("/root/marin")
+MARIN_ROOT = repo_path('')
 HERE = Path(__file__).resolve().parent
 RUNTIME = MARIN_ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
 CHECKPOINT = Path(
-    "/mnt/marin-checkpoints/official_1x_v100_bf16/"
-    "vertikv_ours/130m/full/step-5120"
+    str(checkpoint_path('official_1x_v100_bf16/vertikv_ours/130m/full/step-5120'))
 )
 TOKENIZER = MARIN_ROOT / "data/tokenizer/llama3_1_8b"
 TOKENIZED = MARIN_ROOT / "data/tokenized/paloma_65cd6fc/c4_en"

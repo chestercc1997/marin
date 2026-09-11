@@ -1,16 +1,28 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
+MARIN_K42_IP=${MARIN_K42_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k42)}
+export MARIN_K42_IP
+MARIN_K51_IP=${MARIN_K51_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k51)}
+export MARIN_K51_IP
+MARIN_K53_IP=${MARIN_K53_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k53)}
+export MARIN_K53_IP
 set -Eeuo pipefail
 
 # Run the six bounded K39<->worker private-link checks strictly sequentially.
 # This script contains no credentials. It expects pre-authenticated SSH control
 # sockets for K39/K42/K51 and is intended to be launched on K53.
 
-MARIN_ROOT=/root/marin
-MANIFEST="$MARIN_ROOT/training/configs/V100_32GPU_CLUSTER.json"
+MARIN_ROOT=${MARIN_ROOT}
+MANIFEST="$MARIN_CLUSTER_CONFIG"
 BENCHMARK="$MARIN_ROOT/training/tools/benchmark_v100_private_link.py"
 CONTROL_PATH=/tmp/marin-ssh-control-example/%C
-K39_IP=192.0.2.10
-K53_IP=192.0.2.13
+K39_IP=${MARIN_K39_IP}
+K53_IP=${MARIN_K53_IP}
 IPERF_VERSION=3.9-1+deb11u1ubuntu0.1
 SERVER_PID=
 
@@ -87,19 +99,19 @@ run_check() {
 }
 
 for node in \
-  'zju-k39 192.0.2.10' \
-  'zju-k42 192.0.2.11' \
-  'zju-k51 192.0.2.12' \
-  'zju-k53 192.0.2.13'; do
+  'zju-k39 ${MARIN_K39_IP}' \
+  'zju-k42 ${MARIN_K42_IP}' \
+  'zju-k51 ${MARIN_K51_IP}' \
+  'zju-k53 ${MARIN_K53_IP}'; do
   read -r alias ip <<<"$node"
   check_node "$alias" "$ip"
 done
 
-run_check 1 zju-k42 192.0.2.11 forward
-run_check 2 zju-k42 192.0.2.11 reverse
-run_check 3 zju-k51 192.0.2.12 forward
-run_check 4 zju-k51 192.0.2.12 reverse
-run_check 5 zju-k53 192.0.2.13 forward
-run_check 6 zju-k53 192.0.2.13 reverse
+run_check 1 zju-k42 ${MARIN_K42_IP} forward
+run_check 2 zju-k42 ${MARIN_K42_IP} reverse
+run_check 3 zju-k51 ${MARIN_K51_IP} forward
+run_check 4 zju-k51 ${MARIN_K51_IP} reverse
+run_check 5 zju-k53 ${MARIN_K53_IP} forward
+run_check 6 zju-k53 ${MARIN_K53_IP} reverse
 
 printf '\nAll six bounded private-link checks completed.\n'

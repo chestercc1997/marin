@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import json
 import os
@@ -22,7 +27,7 @@ from levanter.tracker import Tracker, TrackerConfig
 from levanter.trainer import TrainerConfig
 
 
-MARIN_ROOT = Path(os.environ.get("MARIN_ROOT", "."))
+MARIN_ROOT = repo_path()
 TOKENIZER = str(MARIN_ROOT / "data/tokenizer/llama3_1_8b")
 PALOMA_C4_EN = str(MARIN_ROOT / "data/tokenized/paloma/c4_en")
 

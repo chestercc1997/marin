@@ -19,10 +19,10 @@
 - [技术分析及新图](../analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md)
 
 ```bash
-python3 /root/marin/workspace.py check
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/tests/test_calibrated_finalize.py
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/tests/test_scaling_reference.py
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/tools/test_vertikv_v100_contracts.py
+python3 workspace.py check
+python3 training/tests/test_calibrated_finalize.py
+python3 training/tests/test_scaling_reference.py
+python3 training/tools/test_vertikv_v100_contracts.py
 ```
 
 ## 尚未做的操作

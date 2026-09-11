@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-09-11T06:04:11.816853+00:00",
+  "generated_at_utc": "2026-09-11T11:20:50.053432+00:00",
   "comparison_baseline": "reproduction",
-  "script": "/root/marin/training/analysis/vertikv_scaling_audit/rebuild_scaling.py",
-  "script_sha256": "a3720cbfd0c7213f94abc9ffa0931df6c80712656bc54b5be6095dfe20cd389a",
-  "input_manifest_sha256": "9d49311756853497f081e340290be33821cc7c04b1e6bbfa1dc1c6b983931bf0",
-  "audit_sha256": "46b7b6491100bfa87419b27b9b7e32079bbc5c8a5d4cea4790c4c9b98d4443a2",
+  "script": "training/analysis/vertikv_scaling_audit/rebuild_scaling.py",
+  "script_sha256": "479bb9a7a5b0dfd0ec97afd8e5468c9c23e9c2abbb81d1428826d8520d0d5c3b",
+  "input_manifest_sha256": "c315981a2dd0896691f9571a24b7d49c9efee3e00e5d778713f1b984e6a2c64f",
+  "audit_sha256": "b7a442da92868ee9e7a57c9f91f81bc14bfa7dff7df221a77e9d522ee6c214da",
   "files": {
     "03_loss_scaling_plus_candidate.png": {
       "sha256": "450f2338e36a25f3da83ae25570cc1113f8d0f0fa4ee25f8b486f94e81eabaab",
       "bytes": 282202
     },
     "03_loss_scaling_plus_candidate.pdf": {
-      "sha256": "00a6e941c30fdeb1897147ffbb59fac5edc43935c188337998f8b885ac3ea6de",
+      "sha256": "dd16ecc23bc84c9441a2985f802e018049b5e5147e61f3aa1ed21311956efe0c",
       "bytes": 28684
     },
     "03_legacy_axis_fitted.png": {
@@ -19,7 +19,7 @@
       "bytes": 282245
     },
     "03_legacy_axis_fitted.pdf": {
-      "sha256": "46f3768d0a311b44a0cb93704051b462e948cdf7d32ef6551f4a39a1f283137d",
+      "sha256": "5f88e74f4e8a6d3f3aac58583a9b423ebe5f170c442860ebf87181770966ba53",
       "bytes": 27853
     },
     "05_olmo_paper_scaling_refit.png": {
@@ -27,7 +27,7 @@
       "bytes": 248676
     },
     "05_olmo_paper_scaling_refit.pdf": {
-      "sha256": "9305f5668e7185b71f3cce254ac7590eb81c7ee8843c5bd688d5ca230195a37b",
+      "sha256": "69170f6e819672a7dcaa701c2cec89c5280c907f35d02f18e6b2c3499fd189b6",
       "bytes": 27391
     },
     "06_marin_olmo_diagnostics.png": {
@@ -35,7 +35,7 @@
       "bytes": 151182
     },
     "06_marin_olmo_diagnostics.pdf": {
-      "sha256": "127c17d4b83277b435acfb96c9efdc4beb8d74781b8b4ee77fe1fe44d8f8d24f",
+      "sha256": "06aab81b8a2526fc3c204670c703cceb64d0de41a21147b7744cb1ede8f929ef",
       "bytes": 24055
     },
     "07_sampling_budget_diagnostics.png": {
@@ -43,7 +43,7 @@
       "bytes": 156954
     },
     "07_sampling_budget_diagnostics.pdf": {
-      "sha256": "dce2c2086c8502ba871162788a5d43c473ba7a87cc72eb736e207043f47f2622",
+      "sha256": "0f7df84176a2346bfc0295603030b2a66f453ceaad64822a6a9b6b6e0ae04cc2",
       "bytes": 21176
     },
     "08_baseline_exponent_reference.png": {
@@ -51,7 +51,7 @@
       "bytes": 200276
     },
     "08_baseline_exponent_reference.pdf": {
-      "sha256": "f3edbdc185dadedb22e0c36097274dc5e9e255cc4a9a00ce3277128e7ed10412",
+      "sha256": "11e06561c2b213748d96fda5b5a4dd67a60c76f65009d3eb229d88553246ce6b",
       "bytes": 27595
     },
     "09_olmo_domain_slope_diagnostics.png": {
@@ -59,7 +59,7 @@
       "bytes": 175386
     },
     "09_olmo_domain_slope_diagnostics.pdf": {
-      "sha256": "ae0f84ffab8ac946f2f17faa25116026456808f2619a058ca895618b431efaea",
+      "sha256": "a668f0c097c756721fb287c2b86e5ba437098b43fcabb7eadc49135a62c57602",
       "bytes": 23321
     },
     "10_dynamic_conv_fig3_reconstruction.png": {
@@ -67,7 +67,7 @@
       "bytes": 173919
     },
     "10_dynamic_conv_fig3_reconstruction.pdf": {
-      "sha256": "64df7c0d771ab21fd136d43f013df055b608ceff466f7f315a0ad346d0a92cce",
+      "sha256": "3c40330195cd0f791220a0472d13cc50e07cfc03883669a6384d0e886d1385cc",
       "bytes": 26842
     },
     "11_olmo_training_trajectory.png": {
@@ -75,7 +75,7 @@
       "bytes": 195403
     },
     "11_olmo_training_trajectory.pdf": {
-      "sha256": "f213075d224c3d4dff313c2bf2146cc9a731dd6f815e28dd72298ebc7bff9e32",
+      "sha256": "09e55a858be2f0420d3199c3484ca1d829df67e51ec24ada6cbd7ab5773af42a",
       "bytes": 25840
     }
   }

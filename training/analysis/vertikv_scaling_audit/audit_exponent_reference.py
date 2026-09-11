@@ -6,6 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
 
 import matplotlib
 matplotlib.use('Agg')
@@ -65,7 +66,7 @@ def extract_figure(path):
     assert len(ticks) == 2
     loss = float(np.polyval(ymap, (ticks[0][1]+ticks[0][2])/2))
     ends = sorted(float(10**np.polyval(xmap, t[0])) for t in ticks)
-    return {'source': str(path), 'scope': 'Coordinates extracted from published SVG, not original run logs. Tick calibration checked against PDF.',
+    return {'source': artifact_id(path), 'scope': 'Coordinates extracted from published SVG, not original run logs. Tick calibration checked against PDF.',
             'series': groups, 'arrow': {'loss': loss, 'method_compute': ends[0],
                                       'baseline_compute': ends[1], 'ratio': ends[1]/ends[0]},
             'coordinate_calibration': {'x_ticks': xticks, 'y_ticks': yticks}}
@@ -167,7 +168,7 @@ def main():
     sources = [OUT/'audit.json', Path(__file__), base.AN/'vertikv_300m_incremental/data/baseline_loss_scaling.json',
                *[SOURCES/f'dynamic_conv_fig3_{p}.svg' for p in dyn],
                SOURCES/'dynamic_short_conv_2606.03825v1.pdf', SOURCES/'dynamic_short_conv_2606.03825v1.html']
-    (OUT/'exponent_reference_sources.json').write_text(json.dumps({str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},indent=2)+'\n')
+    (OUT/'exponent_reference_sources.json').write_text(json.dumps({artifact_id(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},indent=2)+'\n')
     make_plots(result, my, omacro, oc4)
     print(json.dumps({'dynamic': {k:{'point_fits':{v:s['point_log_ols'] for v,s in d['series'].items()},'drawn_fits':{v:s['drawn_curve_fit'] for v,s in d['series'].items()},'arrow':d['arrow']} for k,d in dyn.items()},
                       'local_alpha':{k:{a:s['fit']['alpha'] for a,s in v.items()} for k,v in local.items()},

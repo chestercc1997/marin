@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import dataclasses
 import json
@@ -12,7 +17,7 @@ import sys
 from pathlib import Path
 
 
-ROOT = Path(os.environ.get("MARIN_ROOT", ".")).resolve()
+ROOT = repo_path()
 RUNTIME_SOURCE = ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
 RAW = ROOT / "data/raw/paloma_65cd6fc"
 RAW_MANIFEST = ROOT / "data/manifests/paloma_65cd6fc.json"

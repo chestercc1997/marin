@@ -7,6 +7,7 @@ import json
 import math
 import re
 from pathlib import Path
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
 
 import numpy as np
 import rebuild_scaling as r
@@ -16,7 +17,7 @@ def main():
     audit = json.loads((r.OUT / 'audit.json').read_text())
     assert audit['comparison_baseline'] == 'reproduction'
     assert audit['downstream_context'] == r.downstream_context()
-    source = r.ROOT / 'envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/utils/flop_utils.py'
+    source = levanter_source('utils/flop_utils.py')
     # Execute only the pure arithmetic function, without importing JAX or using GPUs.
     node = next(n for n in ast.parse(source.read_text()).body
                 if isinstance(n, ast.FunctionDef) and n.name == 'lm_flops_per_token')
@@ -58,7 +59,7 @@ def main():
     for manifest_name in ('source_manifest.json', 'sampling_source_manifest.json',
                           'exponent_reference_sources.json', 'training_trajectory_sources.json'):
         for name, sha in json.loads((r.OUT / manifest_name).read_text()).items():
-            assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == sha, name
+            assert hashlib.sha256(artifact_path(name).read_bytes()).hexdigest() == sha, name
             count += 1
     sampling = json.loads((r.OUT / 'sampling_audit.json').read_text())
     assert sampling['olmo_all_paths_match'] and sampling['olmo_data_seeds'] == [6198]
@@ -70,7 +71,7 @@ def main():
     import audit_exponent_reference as exponent
     exp = json.loads((r.OUT / 'exponent_reference_audit.json').read_text())
     for placement,item in exp['dynamic_conv'].items():
-        extracted = exponent.extract_figure(Path(item['source']))
+        extracted = exponent.extract_figure(artifact_path(item['source']))
         assert extracted['series'] == item['series']
         assert extracted['arrow'] == item['arrow']
         for s in item['series'].values():
@@ -95,7 +96,7 @@ def main():
     count += 2
     trajectory = json.loads((r.OUT/'training_trajectory_audit.json').read_text())
     for model in trajectory['olmo_models']:
-        with Path(model['history_path']).open() as stream:
+        with artifact_path(model['history_path']).open() as stream:
             rows = list(csv.DictReader(stream))
         by_step = {int(row['step']): row for row in rows}
         assert model['completed_fraction'] == 1
@@ -121,7 +122,7 @@ def main():
                 np.testing.assert_allclose(alpha, fitted['alpha'], rtol=1e-12)
                 count += 1
     for item in trajectory['marin_training_provenance']:
-        marker = json.loads(Path(item['completion_marker']).read_text())
+        marker = json.loads(artifact_path(item['completion_marker']).read_text())
         assert marker == item['completion']
         assert not marker['model_evaluation_run']
         assert not item['paloma_endpoint_recovered_from_these_logs']
@@ -149,7 +150,7 @@ def main():
     # original bytes retained in the initial calibration backup.
     completion = r.TARGET.parent / 'results/completion_audit.json'
     for name, sha in json.loads(completion.read_text())['artifacts_sha256'].items():
-        path = Path(name)
+        path = artifact_path(name)
         if path.parent == r.TARGET and path.stem == '03_loss_scaling_plus_candidate':
             path = r.TARGET / 'before_scaling_calibration_20260911' / path.name
         assert hashlib.sha256(path.read_bytes()).hexdigest() == sha, path
@@ -161,10 +162,10 @@ def main():
             count += 1
     rendering = json.loads((r.OUT/'report_rendering_manifest.json').read_text())
     for name, sha in rendering['inputs'].items():
-        assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == sha, name
+        assert hashlib.sha256(artifact_path(name).read_bytes()).hexdigest() == sha, name
         count += 1
     assert hashlib.sha256((r.OUT/'render_report.py').read_bytes()).hexdigest() == rendering['script_sha256']
-    assert hashlib.sha256(Path(rendering['output']).read_bytes()).hexdigest() == rendering['output_sha256']
+    assert hashlib.sha256(artifact_path(rendering['output']).read_bytes()).hexdigest() == rendering['output_sha256']
     assert rendering['network_assets'] is False
     assert rendering['display_equations'] == len(re.findall(r'^\$\$$',doc.read_text(),re.M))//2
     count += 4

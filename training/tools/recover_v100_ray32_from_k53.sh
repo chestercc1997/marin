@@ -1,19 +1,31 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
+MARIN_K42_IP=${MARIN_K42_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k42)}
+export MARIN_K42_IP
+MARIN_K51_IP=${MARIN_K51_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k51)}
+export MARIN_K51_IP
+MARIN_K53_IP=${MARIN_K53_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k53)}
+export MARIN_K53_IP
 set -Eeuo pipefail
 
 # Recover the fixed four-node Ray cluster from K53.  The script intentionally
 # waits for a forwarded SSH agent instead of storing a private key on a server.
 
-ROOT=/root/marin
-RAY="$ROOT/envs/marin-v100-jax052/bin/ray"
-PYTHON="$ROOT/envs/marin-v100-jax052/bin/python"
-REMOTE_START=/mnt/marin-checkpoints/recovery/start_fixed_v100_ray_node.sh
-IDENTITY_FILE=/path/to/cluster_ssh_key
+ROOT=${MARIN_ROOT}
+RAY="$MARIN_ENV/bin/ray"
+PYTHON="$MARIN_ENV/bin/python"
+REMOTE_START=${MARIN_CHECKPOINT_ROOT}/recovery/start_fixed_v100_ray_node.sh
+IDENTITY_FILE=${MARIN_SSH_KEY:?Set MARIN_SSH_KEY to your cluster identity file}
 CONTROL_DIR=/tmp/marin-ssh-control-example
 CONTROL_PATH="$CONTROL_DIR/%C"
 LOG="$ROOT/training/logs/recover_v100_ray32_from_k53.log"
-HEAD=192.0.2.10
-REMOTE_NODES=(192.0.2.10 192.0.2.11 192.0.2.12)
+HEAD=${MARIN_K39_IP}
+REMOTE_NODES=(${MARIN_K39_IP} ${MARIN_K42_IP} ${MARIN_K51_IP})
 RUN_STAMP=$(date -u +%Y%m%d_%H%M%S)
 
 mkdir -p "$CONTROL_DIR" "$(dirname "$LOG")"
@@ -22,8 +34,8 @@ exec >>"$LOG" 2>&1
 
 printf 'recovery_started at_utc=%s host=%s\n' "$(date -u +%FT%TZ)" "$(hostname)"
 
-if ! ip -o -4 address show dev eth0 | awk '{print $4}' | cut -d/ -f1 | grep -Fxq 192.0.2.13; then
-  printf 'ERROR: this recovery script must run on K53 (192.0.2.13)\n' >&2
+if ! ip -o -4 address show dev eth0 | awk '{print $4}' | cut -d/ -f1 | grep -Fxq ${MARIN_K53_IP}; then
+  printf 'ERROR: this recovery script must run on K53 (${MARIN_K53_IP})\n' >&2
   exit 2
 fi
 
@@ -100,20 +112,20 @@ if ! nc -z -w 2 "$HEAD" 6379 >/dev/null 2>&1; then
   exit 1
 fi
 
-start_remote_node 192.0.2.11
-start_remote_node 192.0.2.12
+start_remote_node ${MARIN_K42_IP}
+start_remote_node ${MARIN_K51_IP}
 systemctl restart marin-ray-k53-watcher.service
 printf 'ray_workers_start_requested at_utc=%s\n' "$(date -u +%FT%TZ)"
 
 for _ in $(seq 1 90); do
   if "$PYTHON" - <<'PY' >/dev/null 2>&1
 import ray
-ray.init(address="192.0.2.10:6379", logging_level="ERROR")
+ray.init(address="${MARIN_K39_IP}:6379", logging_level="ERROR")
 alive = [node for node in ray.nodes() if node.get("Alive")]
 ips = {node.get("NodeManagerAddress") for node in alive}
 gpus = sum(float(node.get("Resources", {}).get("GPU", 0)) for node in alive)
 ray.shutdown()
-raise SystemExit(0 if ips == {"192.0.2.10", "192.0.2.11", "192.0.2.12", "192.0.2.13"} and gpus == 32 else 1)
+raise SystemExit(0 if ips == {"${MARIN_K39_IP}", "${MARIN_K42_IP}", "${MARIN_K51_IP}", "${MARIN_K53_IP}"} and gpus == 32 else 1)
 PY
   then
     printf 'ray32_ready at_utc=%s\n' "$(date -u +%FT%TZ)"

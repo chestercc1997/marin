@@ -1,4 +1,10 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
 set -euo pipefail
 
 MODEL=${1:?usage: run_vertikv_stage.sh MODEL SCOPE STAGE [ATTENTION_BACKEND]}
@@ -13,15 +19,15 @@ esac
 case "$STAGE" in smoke10|smoke100|full) ;; *) printf 'invalid stage: %s\n' "$STAGE" >&2; exit 2 ;; esac
 case "$BACKEND" in vanilla|jax_flash|auto) ;; *) printf 'invalid backend: %s\n' "$BACKEND" >&2; exit 2 ;; esac
 
-ROOT=/root/marin
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
+ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
 LAUNCHER=$ROOT/training/tools/run_vertikv_ours_v100_ray32.py
-LOG_ROOT=/mnt/marin-checkpoints/official_1x_v100_fp16/vertikv_ours/logs
+LOG_ROOT=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/vertikv_ours/logs
 mkdir -p "$LOG_ROOT"
 LOG=$LOG_ROOT/${MODEL}_${SCOPE}_${STAGE}.log
 
-if [[ $(ip -4 -o addr show dev eth0 | awk '{print $4}' | cut -d/ -f1) != 192.0.2.10 ]]; then
-  printf 'this stage driver must run on K39 (192.0.2.10)\n' >&2
+if [[ $(ip -4 -o addr show dev eth0 | awk '{print $4}' | cut -d/ -f1) != ${MARIN_K39_IP} ]]; then
+  printf 'this stage driver must run on K39 (${MARIN_K39_IP})\n' >&2
   exit 2
 fi
 
@@ -49,7 +55,7 @@ fi
 
 {
   printf 'started_at_utc=%s\n' "$(date -u +%FT%TZ)"
-  printf 'host=%s ip=192.0.2.10 model=%s scope=%s stage=%s backend=%s\n' \
+  printf 'host=%s ip=${MARIN_K39_IP} model=%s scope=%s stage=%s backend=%s\n' \
     "$(hostname)" "$MODEL" "$SCOPE" "$STAGE" "$BACKEND"
   printf 'command='; printf '%q ' "${ARGS[@]}"; printf '\n'
 } | tee -a "$LOG"

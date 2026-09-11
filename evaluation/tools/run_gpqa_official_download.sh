@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-root=.
+root="$MARIN_ROOT"
 exec "$root/envs/eval-data-download/bin/python" \
   "$root/evaluation/tools/download_exact_hf_snapshot.py" \
   --cache "$root/data/evaluation/hf_cache" \

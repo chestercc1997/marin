@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
 SCOPE=${1:?usage: run_baseline_stage.sh SCOPE STAGE [ATTENTION_BACKEND]}
@@ -11,10 +15,10 @@ esac
 case "$STAGE" in smoke10|smoke100|full) ;; *) printf 'invalid stage: %s\n' "$STAGE" >&2; exit 2 ;; esac
 case "$BACKEND" in vanilla|jax_flash|auto) ;; *) printf 'invalid backend: %s\n' "$BACKEND" >&2; exit 2 ;; esac
 
-ROOT=/root/marin
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
+ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
 LAUNCHER=$ROOT/training/tools/run_official_1x_v100_ray32.py
-LOG_ROOT=/mnt/marin-checkpoints/official_1x_v100_fp16/130m/logs
+LOG_ROOT=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/130m/logs
 mkdir -p "$LOG_ROOT"
 LOG=$LOG_ROOT/130m_${SCOPE}_${STAGE}.log
 

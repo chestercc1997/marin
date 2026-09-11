@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Build the existing four experiment figures with 130M, 300M and 520M data."""
+
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path, checkpoint_path
 import datetime as dt
 import hashlib
 import json
@@ -8,11 +13,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-from run_vertikv_downstream_ray import FAMILIES
-from run_vertikv_marin_core_ray import TASKS
-
-ROOT = Path('/root/marin')
-METHOD = Path('/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours')
+ROOT = repo_path('')
+METHOD = checkpoint_path('official_1x_v100_bf16/vertikv_ours')
 BASE = ROOT / 'training/analysis/downstream_crosscheck'
 OUT = BASE / 'vertikv_520m_incremental'
 
@@ -38,6 +40,9 @@ def main():
         subprocess.run([sys.executable, str(scaling / 'verify_scaling.py')], check=True)
         print('520M_CALIBRATED_FIGURES_REFRESHED_EXISTING_EVALUATIONS_PRESERVED', flush=True)
         return
+    from run_vertikv_downstream_ray import FAMILIES
+    from run_vertikv_marin_core_ray import TASKS
+
     checkpoint = METHOD / '520m/full/step-10240'
     metadata = load(checkpoint / 'metadata.json')
     assert metadata['step'] == 10240 and metadata['is_temporary'] is False

@@ -10,7 +10,7 @@
   "olmo_models": [
     {
       "size": "150M",
-      "history_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/derived/150m_baseline_history.csv",
+      "history_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/derived/150m_baseline_history.csv",
       "eval_count": 7,
       "final_step": 1750,
       "completed_fraction": 1.0,
@@ -141,7 +141,7 @@
     },
     {
       "size": "300M",
-      "history_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/derived/300m_baseline_history.csv",
+      "history_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/derived/300m_baseline_history.csv",
       "eval_count": 13,
       "final_step": 3500,
       "completed_fraction": 1.0,
@@ -308,7 +308,7 @@
     },
     {
       "size": "500M",
-      "history_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/derived/500m_baseline_history.csv",
+      "history_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/derived/500m_baseline_history.csv",
       "eval_count": 12,
       "final_step": 5860,
       "completed_fraction": 1.0,
@@ -469,7 +469,7 @@
     },
     {
       "size": "700M",
-      "history_path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/derived/700m_baseline_history.csv",
+      "history_path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/derived/700m_baseline_history.csv",
       "eval_count": 11,
       "final_step": 8166,
       "completed_fraction": 1.0,
@@ -820,8 +820,8 @@
   "marin_training_provenance": [
     {
       "size": 130,
-      "log_path": "/root/marin/training/logs/official_1x_adamw_subset_v1_130m.log",
-      "completion_marker": "/root/marin/training/runs/official_1x_adamw_subset_v1/130m/PIPELINE_STAGE_SUCCESS.json",
+      "log_path": "training/logs/official_1x_adamw_subset_v1_130m.log",
+      "completion_marker": "training/runs/official_1x_adamw_subset_v1/130m/PIPELINE_STAGE_SUCCESS.json",
       "completion": {
         "completed_at_utc": "2026-08-11T07:22:16+00:00",
         "global_batch_sequences": 128,
@@ -842,8 +842,8 @@
     },
     {
       "size": 300,
-      "log_path": "/root/marin/training/logs/official_1x_adamw_subset_v1_300m_4gpu_resume.log",
-      "completion_marker": "/root/marin/training/runs/official_1x_adamw_subset_v1/300m/PIPELINE_STAGE_SUCCESS.json",
+      "log_path": "training/logs/official_1x_adamw_subset_v1_300m_4gpu_resume.log",
+      "completion_marker": "training/runs/official_1x_adamw_subset_v1/300m/PIPELINE_STAGE_SUCCESS.json",
       "completion": {
         "completed_at_utc": "2026-08-12T04:58:18+00:00",
         "global_batch_sequences": 128,
@@ -864,8 +864,8 @@
     },
     {
       "size": 520,
-      "log_path": "/root/marin/training/logs/official_1x_adamw_subset_v1_520m_4gpu_resume.log",
-      "completion_marker": "/root/marin/training/runs/official_1x_adamw_subset_v1/520m/PIPELINE_STAGE_SUCCESS.json",
+      "log_path": "training/logs/official_1x_adamw_subset_v1_520m_4gpu_resume.log",
+      "completion_marker": "training/runs/official_1x_adamw_subset_v1/520m/PIPELINE_STAGE_SUCCESS.json",
       "completion": {
         "completed_at_utc": "2026-08-14T05:12:57+00:00",
         "global_batch_sequences": 256,
@@ -885,11 +885,11 @@
       "paloma_endpoint_recovered_from_these_logs": false
     }
   ],
-  "original_loss_figure": "/root/marin/training/analysis/downstream_crosscheck/906778B2-D516-42CD-BF2E-F99FF2D1A73C.png",
+  "original_loss_figure": "training/analysis/downstream_crosscheck/906778B2-D516-42CD-BF2E-F99FF2D1A73C.png",
   "original_figure_visual_check": "Legend says Our reconstruction. Point losses are not printed; final-checkpoint differences are printed. Does not resolve raw-eval vs fitted-curve provenance.",
   "lm_engine_counting_check": {
     "commit": "a5c65ed15e67f6ab5471744d16ccc97e2d481acf",
-    "source": "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/lm_engine_model_wrapper_a5c65ed.py",
+    "source": "training/analysis/vertikv_scaling_audit/public_sources/lm_engine_model_wrapper_a5c65ed.py",
     "url": "https://github.com/open-lm-engine/lm-engine/blob/a5c65ed15e67f6ab5471744d16ccc97e2d481acf/lm_engine/training/model_wrapper/base.py",
     "finding": "Fallback total-parameter counting sums model.parameters().numel(), with no explicit output-head exclusion in that loop; cached metadata path also exists.",
     "limit": "Current pinned public implementation, NOT an identified Dynamic Conv paper training commit/config. Does not resolve Table 8 vs untied-embedding discrepancy."

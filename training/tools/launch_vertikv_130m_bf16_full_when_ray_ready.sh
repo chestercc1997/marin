@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-ROOT=/root/marin
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
+ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
 CONTROL=$ROOT/training/tools/vertikv_k39_tmux_via_ray.py
 SESSION=vertikv130m_bf16
-CHECKPOINT_ROOT=/mnt/marin-checkpoints/official_1x_v100_bf16/130m
+CHECKPOINT_ROOT=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_bf16/130m
 
 while true; do
   printf 'control_attempt at_utc=%s\n' "$(date -u +%FT%TZ)"

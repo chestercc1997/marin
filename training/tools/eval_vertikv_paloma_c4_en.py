@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import contextlib
 import dataclasses
@@ -15,7 +20,7 @@ import sys
 from pathlib import Path
 
 
-MARIN_ROOT = Path("/root/marin")
+MARIN_ROOT = repo_path('')
 RUNTIME = MARIN_ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
 TOKENIZER = MARIN_ROOT / "data/tokenizer/llama3_1_8b"
 TOKENIZED = MARIN_ROOT / "data/tokenized/paloma_65cd6fc/c4_en"

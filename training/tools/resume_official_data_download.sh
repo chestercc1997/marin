@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 # Resume the exact pinned three-component dataset download after a gated-Hub
 # failure. Default mode is read-only. Never pass a Hugging Face token as an
 # argument; --execute reads it only from HF_TOKEN.
@@ -25,7 +29,7 @@ for argument in "$@"; do
   esac
 done
 
-root=${MARIN_ROOT:-/root/marin}
+root="$MARIN_ROOT"
 downloader="$root/training/tools/download_pinned_hf_tree.py"
 subset="$root/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json"
 

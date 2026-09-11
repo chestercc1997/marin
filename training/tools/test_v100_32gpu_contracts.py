@@ -9,6 +9,7 @@ import copy
 import io
 import json
 import os
+import shlex
 import sys
 import tempfile
 import unittest
@@ -50,7 +51,7 @@ def _arguments(scope: str = "all-32gpu", stage: str = "smoke10") -> argparse.Nam
 class TopologyAndPlanTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.manifest = json.loads(EXAMPLE.read_text())
+        cls.manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         cls.validation = validate_manifest(cls.manifest, allow_placeholders=True)
 
     def test_fixed_four_node_topology(self) -> None:
@@ -173,7 +174,7 @@ class OfflineTrainingEnvironmentTests(unittest.TestCase):
         self.assertLess(configure, plugin_import)
 
     def test_worker_forces_hugging_face_offline(self) -> None:
-        manifest = json.loads(EXAMPLE.read_text())
+        manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         rank_spec = {"rank": 0, "global_rank": 0}
         keys = (
             "HF_HUB_OFFLINE",
@@ -212,7 +213,7 @@ class OfflineTrainingEnvironmentTests(unittest.TestCase):
         self.assertIn("tokenizer=str(tokenizer)", source)
 
     def test_training_attempt_cache_is_isolated_by_launch_and_rank(self) -> None:
-        manifest = json.loads(EXAMPLE.read_text())
+        manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         path = launcher._configure_training_attempt_environment(
             {"rank": 3, "global_rank": 17},
             manifest,
@@ -231,7 +232,7 @@ class OfflineTrainingEnvironmentTests(unittest.TestCase):
             )
 
     def test_ray_runtime_environment_is_unique_before_jax_import(self) -> None:
-        manifest = json.loads(EXAMPLE.read_text())
+        manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         rank0 = launcher._worker_runtime_environment(
             {"rank": 0, "global_rank": 0}, manifest, "full-1234-5678"
         )
@@ -250,7 +251,7 @@ class OfflineTrainingEnvironmentTests(unittest.TestCase):
 class ResumeContractTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.manifest = json.loads(EXAMPLE.read_text())
+        cls.manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         cls.validation = validate_manifest(cls.manifest, allow_placeholders=True)
         cls.args = _arguments()
         cls.plan = launcher._plan(cls.manifest, cls.validation, cls.args)
@@ -387,7 +388,7 @@ class StageDependencyTests(unittest.TestCase):
     def test_collective_requires_latest_matching_preflight(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            manifest = json.loads(EXAMPLE.read_text())
+            manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
             manifest["storage"]["marin_root"] = str(root)
             validation = validate_manifest(manifest, allow_placeholders=True)
             args = _arguments(scope="k39-1gpu", stage="collective")
@@ -434,7 +435,7 @@ class StageDependencyTests(unittest.TestCase):
     def test_multigpu_collective_evidence_has_performance_floor(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            manifest = json.loads(EXAMPLE.read_text())
+            manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
             validation = validate_manifest(manifest, allow_placeholders=True)
             provenance = root / "provenance/training"
             provenance.mkdir(parents=True)
@@ -467,7 +468,7 @@ class StageDependencyTests(unittest.TestCase):
 
 class NetworkEvidenceTests(unittest.TestCase):
     def test_network_matrix_is_strictly_sequential_non_ssh_checks(self) -> None:
-        manifest = json.loads(EXAMPLE.read_text())
+        manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         validation = validate_manifest(manifest, allow_placeholders=True)
         matrix = network_commands.build_matrix(EXAMPLE, manifest, validation)
         expected_checks = 2 * (len(manifest["nodes"]) - 1)
@@ -484,7 +485,7 @@ class NetworkEvidenceTests(unittest.TestCase):
     def test_cross_node_gate_accepts_functional_forward_and_reverse_results(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            manifest = json.loads(EXAMPLE.read_text())
+            manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
             manifest["storage"]["marin_root"] = str(root)
             validation = validate_manifest(manifest, allow_placeholders=True)
             evidence_root = root / launcher.NETWORK_EVIDENCE_REL
@@ -570,7 +571,7 @@ class DataGateTests(unittest.TestCase):
 class InfrastructureRolloutTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.manifest = json.loads(EXAMPLE.read_text())
+        cls.manifest = launcher.resolve_cluster_paths(json.loads(EXAMPLE.read_text()))
         cls.validation = validate_manifest(cls.manifest, allow_placeholders=True)
         cls.rollout = infra_rollout.build_rollout(
             cls.manifest,
@@ -631,14 +632,14 @@ class InfrastructureRolloutTests(unittest.TestCase):
             self.assertEqual(
                 node["preflight_read_only"],
                 [
-                    "/root/marin/training/tools/bootstrap_v100_environment.sh "
+                    f"{shlex.quote(str(TOOL_DIR / 'bootstrap_v100_environment.sh'))} "
                     f"--node-alias {alias} --expected-driver-version 550.163.01 --plan"
                 ],
             )
             self.assertEqual(
                 node["mutation_requires_environment_phase_approval"],
                 [
-                    "/root/marin/training/tools/bootstrap_v100_environment.sh "
+                    f"{shlex.quote(str(TOOL_DIR / 'bootstrap_v100_environment.sh'))} "
                     f"--node-alias {alias} --expected-driver-version 550.163.01 --execute"
                 ],
             )

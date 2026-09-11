@@ -1,17 +1,23 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
 set -Eeuo pipefail
 
 # Run the reviewed pre-training acceptance sequence from the K39 Ray head.
 # This script intentionally stops before the 5,120-step full run.
 
-MARIN_ROOT=/root/marin
-PYTHON="$MARIN_ROOT/envs/marin-v100-jax052/bin/python"
+MARIN_ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
 LAUNCHER="$MARIN_ROOT/training/tools/run_official_1x_v100_ray32.py"
-MANIFEST="$MARIN_ROOT/training/configs/V100_32GPU_CLUSTER.json"
-RAY_ADDRESS=192.0.2.10:6379
+MANIFEST="$MARIN_CLUSTER_CONFIG"
+RAY_ADDRESS=${MARIN_K39_IP}:6379
 
-if ! ip -o -4 address show dev eth0 | awk '{print $4}' | cut -d/ -f1 | grep -Fxq 192.0.2.10; then
-  printf 'This sequence must run on zju-k39 (192.0.2.10).\n' >&2
+if ! ip -o -4 address show dev eth0 | awk '{print $4}' | cut -d/ -f1 | grep -Fxq ${MARIN_K39_IP}; then
+  printf 'This sequence must run on zju-k39 (${MARIN_K39_IP}).\n' >&2
   exit 2
 fi
 if [[ ! -x "$PYTHON" || ! -f "$LAUNCHER" || ! -f "$MANIFEST" ]]; then

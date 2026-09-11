@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-root=${MARIN_ROOT:-.}
+root=${MARIN_ROOT}
 python_bin="$root/envs/eval-data-download/bin/python"
 target="$root/data/raw/paloma_65cd6fc"
 manifest="$root/data/manifests/paloma_65cd6fc.json"

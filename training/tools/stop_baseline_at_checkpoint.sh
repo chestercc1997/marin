@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
 TARGET_STEP=${1:?usage: stop_baseline_at_checkpoint.sh TARGET_STEP}
@@ -10,12 +14,12 @@ if (( TARGET_STEP <= 0 )); then
   exit 2
 fi
 
-ROOT=/root/marin
-CHECKPOINT_ROOT=/mnt/marin-checkpoints/official_1x_v100_fp16/130m/full
-TRAIN_LOG=/mnt/marin-checkpoints/official_1x_v100_fp16/130m/logs/130m_all-32gpu_full.log
-LOG=/mnt/marin-checkpoints/official_1x_v100_fp16/130m/logs/stop_at_${TARGET_STEP}.log
+ROOT=${MARIN_ROOT}
+CHECKPOINT_ROOT=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/130m/full
+TRAIN_LOG=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/130m/logs/130m_all-32gpu_full.log
+LOG=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/130m/logs/stop_at_${TARGET_STEP}.log
 CONTROL=$ROOT/training/tools/vertikv_k39_tmux_via_ray.py
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
+PYTHON="$MARIN_ENV/bin/python"
 
 START_COUNT=$(grep -c '^started_at_utc=' "$TRAIN_LOG" || true)
 printf 'watch_started_at_utc=%s target_step=%s training_start_count=%s\n' \

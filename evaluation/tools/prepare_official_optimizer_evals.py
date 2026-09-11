@@ -8,6 +8,11 @@ blocked until a separate model-evaluation authorization file exists.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import datetime as dt
 import hashlib
@@ -16,7 +21,7 @@ import os
 from pathlib import Path
 
 
-ROOT = Path(os.environ.get("MARIN_ROOT", ".")).resolve()
+ROOT = repo_path()
 CONTRACT = ROOT / "evaluation/protocols/BENCHMARK_PROTOCOL_CONTRACT.json"
 PLAN_ROOT = ROOT / "evaluation/plans/official_optimizer_paper"
 STATUS = ROOT / "provenance/evaluation/OFFICIAL_OPTIMIZER_EVAL_PREPARATION.json"

@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -Eeuo pipefail
 
-ROOT=${MARIN_ROOT:-.}
+ROOT=${MARIN_ROOT}
 PYTHON="$ROOT/envs/marin-97cfef-cuda12/bin/python"
 RUNNER="$ROOT/training/tools/run_official_1x_gpu8_train.py"
 STATUS="$ROOT/provenance/training/MARIN_300_520_8GPU_RESUME.status.tsv"

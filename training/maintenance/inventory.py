@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """Classify first-party code and run non-executing syntax checks; delete nothing."""
+
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
 import ast
 import csv
 import hashlib
@@ -18,7 +23,7 @@ def category(path):
     name = path.name
     if parts[0] == 'vertikv_marin':
         return '01_model_and_optimizer'
-    if 'maintenance' in parts or path == ROOT / 'workspace.py':
+    if 'maintenance' in parts or path.name in ('workspace.py', 'marin_paths.py'):
         return '02_workspace_maintenance'
     if 'tests' in parts or name.startswith('test_'):
         return '03_tests'
@@ -36,7 +41,7 @@ def category(path):
 
 
 def main():
-    candidates = [ROOT / 'workspace.py']
+    candidates = [ROOT / 'workspace.py', ROOT / 'marin_paths.py']
     for directory in ('vertikv_marin', 'training/tools', 'training/tests', 'training/analysis', 'training/maintenance'):
         candidates.extend((ROOT / directory).rglob('*'))
     paths = sorted({p for p in candidates if p.is_file() and p.suffix in ('.py', '.sh')
@@ -82,12 +87,12 @@ def main():
     with (OUT / 'code_inventory.csv').open('w') as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
     (OUT / 'maintenance_audit.json').write_text(json.dumps(report,indent=2)+'\n')
-    lines=['# 本地代码分类索引', '', '由 `python3 /root/marin/workspace.py check` 自动生成。分类不代表授权直接运行；训练入口仍需遵守既有合同与 gate。', '']
+    lines=['# 本地代码分类索引', '', '由 `python3 workspace.py check` 自动生成。分类不代表授权直接运行；训练入口仍需遵守既有合同与 gate。', '']
     for group in sorted(set(row['category'] for row in rows)):
         lines += [f'## {group}', '']
         for row in rows:
             if row['category']==group:
-                lines.append(f"- [{row['path']}]({ROOT / row['path']}) — syntax {row['syntax']}")
+                lines.append(f"- [{row['path']}]({Path('../..') / row['path']}) — syntax {row['syntax']}")
         lines.append('')
     lines += ['## 保护的官方快照', '', '以下目录保留原位置与内容；依赖环境和数据不作为可清理的业务代码。', '']
     for name, info in protected.items():

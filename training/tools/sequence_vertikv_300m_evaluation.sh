@@ -1,9 +1,13 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-ROOT=/root/marin
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
-METHOD_ROOT=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours
+ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
+METHOD_ROOT=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_bf16/vertikv_ours
 CHECKPOINT=$METHOD_ROOT/300m/full/step-11520
 TRAIN_GUARDIAN_LOG=$ROOT/training/logs/vertikv300m_bf16_guardian.log
 PAPER_OUTPUT=$METHOD_ROOT/eval_paper/300m_step11520

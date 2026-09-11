@@ -1,18 +1,18 @@
 {
-  "source": "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md",
-  "output": "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.html",
-  "script_sha256": "bfe246bc381fe91cd224055a580256ddbba504b326cfca63d192406397f7ea5f",
-  "output_sha256": "f59b16ae07b7c0008b617c341e5099b11bdf1a9abe489e699ea5b2c4dd78d529",
+  "source": "training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md",
+  "output": "training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.html",
+  "script_sha256": "392a42c70a4b960c5b09b1be5c5cef77aabe85f5f83f91fdc3a854becbce3a84",
+  "output_sha256": "fa7f6893849332defdaf923e89b0b0272210831340e4e7cf52042d6728e68082",
   "inputs": {
-    "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md": "d85a749e6a60adeb4d652ed53fdaff1f2d17b78f31be275f0ac84b3acc255ae6",
-    "/root/marin/training/analysis/vertikv_scaling_audit/10_dynamic_conv_fig3_reconstruction.png": "eb489c9bd61f3c6487e263ff320c9192c70f9a1ba2753ff47825363d27fa314c",
-    "/root/marin/training/analysis/vertikv_scaling_audit/09_olmo_domain_slope_diagnostics.png": "ca0fa32963823ee19fd0730fc981babd2ecbc6b3af3c64b372fec8273700bb98",
-    "/root/marin/training/analysis/vertikv_scaling_audit/08_baseline_exponent_reference.png": "43881ab476f9e3112e2e7b96395e045723f0575658af27fc9ed4adbb324eec57",
-    "/root/marin/training/analysis/vertikv_scaling_audit/11_olmo_training_trajectory.png": "27cac4f480d4f369046a1ea6b7512aa536b51651dec5ee01dc8be2f637c9ae47",
-    "/root/marin/training/analysis/vertikv_scaling_audit/03_loss_scaling_plus_candidate.png": "450f2338e36a25f3da83ae25570cc1113f8d0f0fa4ee25f8b486f94e81eabaab",
-    "/root/marin/training/analysis/vertikv_scaling_audit/05_olmo_paper_scaling_refit.png": "1b864367e2582074bdf047daa4fb0dd93ebd6ba6af6ee0332a8e24ecaa5aa3c8",
-    "/root/marin/training/analysis/vertikv_scaling_audit/07_sampling_budget_diagnostics.png": "dd190c3b29bbc4b7eb9ca0984b141117cfc81ae6107739fda87eeb1dd1687c85",
-    "/root/marin/training/analysis/vertikv_scaling_audit/06_marin_olmo_diagnostics.png": "cdbfd86cc6d8b47c14bc42b498a0397d7bd8f4111e0135b842eea3eb59c23fd3"
+    "training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md": "e47e68b1ee7639ccf281a90885c10971c4b4f81d2ce57f54bbd6ebe957e5eea0",
+    "training/analysis/vertikv_scaling_audit/10_dynamic_conv_fig3_reconstruction.png": "eb489c9bd61f3c6487e263ff320c9192c70f9a1ba2753ff47825363d27fa314c",
+    "training/analysis/vertikv_scaling_audit/09_olmo_domain_slope_diagnostics.png": "ca0fa32963823ee19fd0730fc981babd2ecbc6b3af3c64b372fec8273700bb98",
+    "training/analysis/vertikv_scaling_audit/08_baseline_exponent_reference.png": "43881ab476f9e3112e2e7b96395e045723f0575658af27fc9ed4adbb324eec57",
+    "training/analysis/vertikv_scaling_audit/11_olmo_training_trajectory.png": "27cac4f480d4f369046a1ea6b7512aa536b51651dec5ee01dc8be2f637c9ae47",
+    "training/analysis/vertikv_scaling_audit/03_loss_scaling_plus_candidate.png": "450f2338e36a25f3da83ae25570cc1113f8d0f0fa4ee25f8b486f94e81eabaab",
+    "training/analysis/vertikv_scaling_audit/05_olmo_paper_scaling_refit.png": "1b864367e2582074bdf047daa4fb0dd93ebd6ba6af6ee0332a8e24ecaa5aa3c8",
+    "training/analysis/vertikv_scaling_audit/07_sampling_budget_diagnostics.png": "dd190c3b29bbc4b7eb9ca0984b141117cfc81ae6107739fda87eeb1dd1687c85",
+    "training/analysis/vertikv_scaling_audit/06_marin_olmo_diagnostics.png": "cdbfd86cc6d8b47c14bc42b498a0397d7bd8f4111e0135b842eea3eb59c23fd3"
   },
   "equations": [
     {

@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import resolve_cluster_paths, repo_path
+
 import argparse
 import json
 import shlex
@@ -17,7 +22,7 @@ sys.path.insert(0, str(TOOL_DIR))
 from validate_v100_32gpu_cluster import validate_manifest  # noqa: E402
 
 
-BENCHMARK = Path("/root/marin/training/tools/benchmark_v100_private_link.py")
+BENCHMARK = repo_path('training/tools/benchmark_v100_private_link.py')
 
 
 def _command(parts: list[str]) -> str:
@@ -91,7 +96,7 @@ def main() -> int:
     parser.add_argument("manifest", type=Path)
     args = parser.parse_args()
     manifest_path = args.manifest.resolve()
-    manifest = json.loads(manifest_path.read_text())
+    manifest = resolve_cluster_paths(json.loads(manifest_path.read_text()))
     validation = validate_manifest(manifest)
     if validation["state"] != "READY":
         raise RuntimeError("manifest is not launch-ready: " + "; ".join(validation["failures"]))

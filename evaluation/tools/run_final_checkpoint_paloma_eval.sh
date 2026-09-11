@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -uo pipefail
 
-root=${MARIN_ROOT:-.}
+root=${MARIN_ROOT}
 python="$root/envs/marin-97cfef-cuda12/bin/python"
 runner="$root/evaluation/tools/eval_final_checkpoint_paloma.py"
 result_dir="$root/evaluation/results/final_checkpoint_paloma_c4_en_v1"

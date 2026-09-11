@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Build task-ready Arrow caches from already verified pinned HF snapshots."""
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import json
 import shutil
 from pathlib import Path
@@ -8,7 +13,7 @@ from pathlib import Path
 from datasets import load_dataset
 
 
-ROOT = Path(".")
+ROOT = repo_path()
 CACHE = ROOT / "data/evaluation/hf_cache"
 BUILD = ROOT / "tmp/pinned_eval_arrow_build_20260810"
 

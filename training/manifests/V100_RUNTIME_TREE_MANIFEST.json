@@ -6915,7 +6915,7 @@
     ".pyo"
   ],
   "pinned_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
-  "root_contract": "/root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
+  "root_contract": "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
   "schema_version": 1,
   "state": "READY",
   "total_bytes": 29770320,

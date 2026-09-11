@@ -8,6 +8,11 @@ resulting SHA-256 digest before the script reports success.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import hashlib
 import os
 from pathlib import Path
@@ -15,7 +20,7 @@ from pathlib import Path
 import ray
 
 
-ROOT = Path("/root/marin")
+ROOT = repo_path('')
 FILES = (
     "vertikv_marin/__init__.py",
     "vertikv_marin/model.py",

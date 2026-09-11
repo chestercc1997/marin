@@ -10,6 +10,11 @@ artifact to a separate VertiKV contract.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import checkpoint_path
+
 import argparse
 import collections
 import dataclasses
@@ -44,7 +49,7 @@ METHOD_SOURCE_RELS = (
 )
 MODELS = ("130m", "300m", "520m")
 ARCHITECTURE = "vertikv_ours"
-LOSS_LOG_ROOT = Path("/mnt/marin-checkpoints/official_1x_v100_fp16/vertikv_ours/logs")
+LOSS_LOG_ROOT = checkpoint_path('official_1x_v100_fp16/vertikv_ours/logs')
 SMOKE_LOSS_HARD_LIMIT = 20.0
 SMOKE_LOSS_FINAL_LIMIT = 12.0
 # The full run checkpoints on completed optimizer-update numbers instead of a
@@ -67,19 +72,19 @@ BASELINE_CHECKPOINTS = {
         "repo": "OptimizerStudy/adamw_130m_1",
         "revision": "3a0d8597d61243941aefa517ca691ed0e7ca0a4d",
         "weights_sha256": "7d34c4c00ee12480ededf9c92f7fd37078ca6ea5dfc6dcde683e2c8af382a0f2",
-        "path": "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_130m_1",
+        "path": str(checkpoint_path('baselines/OptimizerStudy/adamw_130m_1')),
     },
     "300m": {
         "repo": "OptimizerStudy/adamw_300m_1",
         "revision": "56acfe1d5d42c406b3822b6616188e57685b6e1d",
         "weights_sha256": "66ddabb5396bd2db4874b078bd4494253b5da633d9d628f77f77a6fa73344101",
-        "path": "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_300m_1",
+        "path": str(checkpoint_path('baselines/OptimizerStudy/adamw_300m_1')),
     },
     "520m": {
         "repo": "OptimizerStudy/adamw_520m_1",
         "revision": "65e935eb6521740a7b718f4df2200b754cbe5943",
         "weights_sha256": "b21fcafb8f3925d9fc4f511f44aa22344ee2224bf3d55d7630cd4dd4a2668b0b",
-        "path": "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_520m_1",
+        "path": str(checkpoint_path('baselines/OptimizerStudy/adamw_520m_1')),
     },
 }
 

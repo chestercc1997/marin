@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import cluster_value, repo_path, checkpoint_path
+
 import argparse
 import hashlib
 import os
@@ -13,11 +18,11 @@ from pathlib import Path
 import ray
 
 
-ROOT = Path("/root/marin")
+ROOT = repo_path('')
 RUNNER = ROOT / "training/tools/run_vertikv_stage.sh"
 RECOVERY = ROOT / "training/tools/recover_incomplete_checkpoint.py"
-LOG_ROOT = Path("/mnt/marin-checkpoints/official_1x_v100_fp16/vertikv_ours/logs")
-BASELINE_LOG_ROOT = Path("/mnt/marin-checkpoints/official_1x_v100_fp16/130m/logs")
+LOG_ROOT = checkpoint_path('official_1x_v100_fp16/vertikv_ours/logs')
+BASELINE_LOG_ROOT = checkpoint_path('official_1x_v100_fp16/130m/logs')
 DEPLOY_FILES = (
     Path(__file__).resolve(),
     ROOT / "training/tools/run_official_1x_v100_ray32.py",
@@ -67,7 +72,7 @@ def on_k39(
         capture_output=True,
         text=True,
     ).stdout.strip()
-    if ip != "192.0.2.10":
+    if ip != cluster_value('zju-k39'):
         raise RuntimeError(f"custom resource zju_k39 resolved to unexpected IP {ip!r}")
     if model == "baseline":
         baseline_log_root = (
@@ -217,9 +222,9 @@ def on_k39(
         [
             "bash",
             "-lc",
-            "find /root/marin/compilation-cache/v100-jax-0.5.2 -type f "
+            f"find {shlex.quote(str(ROOT / 'compilation-cache/v100-jax-0.5.2'))} -type f "
             "-printf '%p %s %TY-%Tm-%TdT%TH:%TM:%TS\\n' 2>/dev/null | tail -20; "
-            "du -sh /root/marin/compilation-cache/v100-jax-0.5.2 2>/dev/null || true",
+            f"du -sh {shlex.quote(str(ROOT / 'compilation-cache/v100-jax-0.5.2'))} 2>/dev/null || true",
         ],
         capture_output=True,
         text=True,
@@ -315,7 +320,7 @@ def main() -> int:
     k39 = next(
         node
         for node in ray.nodes()
-        if node.get("Alive") and node.get("NodeManagerAddress") == "192.0.2.10"
+        if node.get("Alive") and node.get("NodeManagerAddress") == cluster_value('zju-k39')
     )
     if args.action in {"start", "deploy"}:
         payload = {str(path): path.read_bytes() for path in DEPLOY_FILES}

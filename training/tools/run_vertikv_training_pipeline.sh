@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
-ROOT=/root/marin
+ROOT=${MARIN_ROOT}
 STAGE=$ROOT/training/tools/run_vertikv_stage.sh
 EVAL=$ROOT/training/tools/run_vertikv_downstream.sh
-SHARED=/mnt/marin-checkpoints/official_1x_v100_fp16/vertikv_ours
+SHARED=${MARIN_CHECKPOINT_ROOT}/official_1x_v100_fp16/vertikv_ours
 LOG=$SHARED/logs/training_pipeline.log
 mkdir -p "$SHARED/logs"
 exec > >(tee -a "$LOG") 2>&1

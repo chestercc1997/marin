@@ -1,4 +1,16 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
+MARIN_K39_IP=${MARIN_K39_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k39)}
+export MARIN_K39_IP
+MARIN_K42_IP=${MARIN_K42_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k42)}
+export MARIN_K42_IP
+MARIN_K51_IP=${MARIN_K51_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k51)}
+export MARIN_K51_IP
+MARIN_K53_IP=${MARIN_K53_IP:-$(python3 "$MARIN_ROOT/training/tools/cluster_value.py" zju-k53)}
+export MARIN_K53_IP
 set -Eeuo pipefail
 
 # Idempotently configure the private NFSv4.2 checkpoint path for the four-node
@@ -7,16 +19,16 @@ set -Eeuo pipefail
 
 PACKAGE_VERSION=1:2.6.1-1ubuntu1.2
 SERVER_ALIAS=zju-k39
-SERVER_IP=192.0.2.10
+SERVER_IP=${MARIN_K39_IP}
 EXPORT_ROOT=/srv/marin-checkpoints-export
-MOUNT_ROOT=/mnt/marin-checkpoints
+MOUNT_ROOT=${MARIN_CHECKPOINT_ROOT}
 ANON_ID=29999
 EXPORTS_FILE=/etc/exports.d/marin-checkpoints.exports
 NFSD_FILE=/etc/nfs.conf.d/marin-v100-private.conf
 RPCBIND_SOCKET_OVERRIDE=/etc/systemd/system/rpcbind.socket.d/marin-loopback-only.conf
 RPCBIND_SERVICE_OVERRIDE=/etc/systemd/system/rpcbind.service.d/marin-loopback-only.conf
 FSTAB_LINE="${SERVER_IP}:${EXPORT_ROOT} ${MOUNT_ROOT} nfs4 vers=4.2,hard,timeo=600,retrans=2,rsize=1048576,wsize=1048576,noatime,_netdev 0 0"
-EXPORT_LINE="${EXPORT_ROOT} 192.0.2.10(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) 192.0.2.11(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) 192.0.2.12(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) 192.0.2.13(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID})"
+EXPORT_LINE="${EXPORT_ROOT} ${MARIN_K39_IP}(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) ${MARIN_K42_IP}(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) ${MARIN_K51_IP}(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID}) ${MARIN_K53_IP}(rw,sync,no_subtree_check,all_squash,anonuid=${ANON_ID},anongid=${ANON_ID})"
 
 ROLE=
 NODE_ALIAS=
@@ -43,10 +55,10 @@ while (($#)); do
 done
 
 case "$NODE_ALIAS" in
-  zju-k39) NODE_IP=192.0.2.10 ;;
-  zju-k42) NODE_IP=192.0.2.11 ;;
-  zju-k51) NODE_IP=192.0.2.12 ;;
-  zju-k53) NODE_IP=192.0.2.13 ;;
+  zju-k39) NODE_IP=${MARIN_K39_IP} ;;
+  zju-k42) NODE_IP=${MARIN_K42_IP} ;;
+  zju-k51) NODE_IP=${MARIN_K51_IP} ;;
+  zju-k53) NODE_IP=${MARIN_K53_IP} ;;
   *) usage; exit 2 ;;
 esac
 if [[ "$ROLE" != server && "$ROLE" != client ]]; then

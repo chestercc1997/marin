@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import json
 import os
@@ -12,7 +17,7 @@ from pathlib import Path
 import ray
 
 
-ROOT = Path("/root/marin")
+ROOT = repo_path('')
 FAMILY_RUNNER = ROOT / "training/tools/run_vertikv_downstream_family.py"
 FAMILIES = (
     "piqa",
@@ -37,16 +42,6 @@ def evaluate_family(model: str, family: str, checkpoint: str, output: str, limit
     environment["HF_DATASETS_TRUST_REMOTE_CODE"] = "1"
     environment["HF_HUB_DOWNLOAD_TIMEOUT"] = "120"
     environment["HF_HUB_ETAG_TIMEOUT"] = "60"
-    environment.update({
-        "HTTP_PROXY": "http://127.0.0.1:6000",
-        "HTTPS_PROXY": "http://127.0.0.1:6000",
-        "ALL_PROXY": "socks5://127.0.0.1:6000",
-        "http_proxy": "http://127.0.0.1:6000",
-        "https_proxy": "http://127.0.0.1:6000",
-        "all_proxy": "socks5://127.0.0.1:6000",
-        "NO_PROXY": "localhost,127.0.0.1,::1",
-        "no_proxy": "localhost,127.0.0.1,::1",
-    })
     destination = Path(output) / family
     destination.mkdir(parents=True, exist_ok=True)
     log_path = destination / "run.log"

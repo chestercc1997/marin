@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """Audit scaling axes and fit matched final losses; never launch training."""
+
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+from artifact_paths import artifact_id, artifact_path, levanter_source, repo_path, supplementary_path
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[3]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
 import argparse
 import csv
 import hashlib
@@ -14,8 +20,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import yaml
 
-ROOT = Path('/root/marin')
-SUP = Path('/root/vertikv-supplementary')
+ROOT = repo_path()
+SUP = supplementary_path()
 OUT = Path(__file__).resolve().parent
 AN = ROOT / 'training/analysis/downstream_crosscheck'
 TARGET = AN / 'vertikv_520m_incremental/figures'
@@ -33,7 +39,7 @@ FIGURE_STEMS = ('03_loss_scaling_plus_candidate','03_legacy_axis_fitted',
 
 def record(path):
     data = path.read_bytes()
-    MANIFEST[str(path)] = hashlib.sha256(data).hexdigest()
+    MANIFEST[artifact_id(path)] = hashlib.sha256(data).hexdigest()
     return data
 
 
@@ -83,12 +89,12 @@ def downstream_context():
         'macro_delta_baseline_pp')} for row in transfer['scales']]
     paper = {}
     for size, step in ((300, 11520), (520, 10240)):
-        path = Path('/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper') / f'{size}m_step{step}/summary.json'
+        path = repo_path('evaluation/results/vertikv_ours/eval_paper') / f'{size}m_step{step}/summary.json'
         result = load(path)
         assert result['state'] == 'COMPLETE' and result['family_count'] == 10
         np.testing.assert_allclose(result['family_macro_accuracy'],
                                    np.mean([row['score'] for row in result['families']]))
-        paper[str(size)] = {'path': str(path), 'checkpoint_step': step,
+        paper[str(size)] = {'path': artifact_id(path), 'checkpoint_step': step,
                            'macro_percent': 100 * result['family_macro_accuracy'],
                            'families': result['families']}
     mechanism_dir = SUP / 'experiments/04_mechanistic_analysis'
@@ -178,9 +184,10 @@ def main():
     args=parser.parse_args()
     old=load(AN/'vertikv_300m_incremental/data/baseline_loss_scaling.json')
     evidence_paths = [
-        ROOT/'envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/utils/flop_utils.py',
-        ROOT/'envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/main/train_lm.py',
-        ROOT/'envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/models/llama.py',
+        ROOT/'marin_paths.py', OUT/'artifact_paths.py',
+        levanter_source('utils/flop_utils.py'),
+        levanter_source('main/train_lm.py'),
+        levanter_source('models/llama.py'),
         ROOT/'vertikv_marin/model.py', ROOT/'vertikv_marin/optimizer.py',
         ROOT/'data/manifests/OFFICIAL_1P2B_1X_SUBSET.json',
         ROOT/'training/V100_BASELINE_LOSS_DRIFT_DIAGNOSIS_20260825.md',
@@ -195,7 +202,7 @@ def main():
     model=load(ROOT/'training/recipes/VERTIKV_OURS_MARIN_CONTRACT.json')['marin_scales']
     marin=[]
     for i,(size,step,d,h) in enumerate(((130,5120,512,8),(300,11520,768,12),(520,10240,1024,16))):
-        contract=load(Path('/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours')/f'{size}m/full/RUN_CONTRACT.json')
+        contract=load(repo_path(f'training/runs/vertikv_ours/{size}m/RUN_CONTRACT.json'))
         official=load(CODE/f'experiments/optimizer_sweep/Analysis/Results/adamw/{size}m/1/result.json')
         recipe=load(ROOT/f'training/recipes/official_1x_gpu4/{size}m_gpu4.json')
         paloma=load(AN/f'vertikv_{size}m_incremental/results/vertikv_{size}m_paloma_c4_en.json')
@@ -246,7 +253,7 @@ def main():
         hist=table(OLMO/f'runs/{size}/derived/{size.lower()}_baseline_history.csv')
         last=next(r for r in reversed(hist) if r.get('eval/validation_macro_ce'))
         core=16*layers*d*d
-        entry={'size':size,'baseline':b,'vertikv':v,'config':cfg,'config_path':str(cfgpath),
+        entry={'size':size,'baseline':b,'vertikv':v,'config':cfg,'config_path':artifact_id(cfgpath),
             'last_eval':last,'core_params':core,'full_C':full_flops(layers,d,h,50304,float(b['training_tokens'])),
             'full_V_C':full_flops(layers,d,h,50304,float(v['training_tokens']),int(v['gate_extra_parameters'])),
             'uniform_core_C':6*core*float(b['training_tokens'])/DEN,
@@ -342,7 +349,7 @@ def main():
             artifacts[p.name]={'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size}
     artifact_manifest={'generated_at_utc':datetime.now(timezone.utc).isoformat(),
         'comparison_baseline':MARIN_BASELINE,
-        'script':str(Path(__file__).resolve()),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        'script':artifact_id(Path(__file__).resolve()),'script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         'input_manifest_sha256':hashlib.sha256((OUT/'source_manifest.json').read_bytes()).hexdigest(),
         'audit_sha256':hashlib.sha256((OUT/'audit.json').read_bytes()).hexdigest(),
         'files':artifacts}

@@ -4,9 +4,10 @@ import argparse
 import subprocess
 import sys
 from pathlib import Path
+import os
 
 ROOT = Path(__file__).resolve().parent
-PYTHON = ROOT / 'envs/marin-v100-jax052/bin/python'
+PYTHON = Path(os.environ.get('MARIN_PYTHON', sys.executable))
 
 
 def main():
@@ -20,8 +21,6 @@ def main():
     if args.command == 'check':
         command = [sys.executable, str(ROOT / 'training/maintenance/inventory.py')]
     else:
-        if not PYTHON.is_file():
-            parser.error(f'Pinned analysis environment is missing: {PYTHON}')
         audit = ROOT / 'training/analysis/vertikv_scaling_audit'
         command = [str(PYTHON), str(audit / ('verify_scaling.py' if args.command == 'verify' else 'rebuild_scaling.py'))]
         if args.command == 'scaling' and args.install:

@@ -8,6 +8,11 @@ package, edits a system file, starts a service, mounts storage, or reboots.
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import resolve_cluster_paths, repo_path, checkpoint_path
+
 import argparse
 import json
 import re
@@ -29,8 +34,8 @@ NFS_PACKAGE_PLACEHOLDER = "REQUIRED_COMMON_VERSION_AFTER_APT_REFRESH"
 DRIVER_VERSION_RE = re.compile(r"^550\.[0-9.]+-[0-9A-Za-z.+:~]+$")
 NFS_VERSION_RE = re.compile(r"^[0-9]+:[0-9A-Za-z.+:~_-]+$")
 CHECKPOINT_EXPORT = Path("/srv/marin-checkpoints-export")
-CHECKPOINT_MOUNT = Path("/mnt/marin-checkpoints")
-ENVIRONMENT = Path("/root/marin/envs/marin-v100-jax052")
+CHECKPOINT_MOUNT = checkpoint_path('')
+ENVIRONMENT = repo_path('envs/marin-v100-jax052')
 NOUVEAU_POLICY = Path("/etc/modprobe.d/marin-v100-disable-nouveau.conf")
 NOUVEAU_POLICY_CONTENT = "blacklist nouveau\noptions nouveau modeset=0\n"
 
@@ -96,7 +101,7 @@ def _driver_commands(node: dict[str, Any], driver_version: str) -> dict[str, Any
 
 
 def _environment_commands(alias: str, driver_runtime_version: str) -> dict[str, list[str]]:
-    bootstrap = "/root/marin/training/tools/bootstrap_v100_environment.sh"
+    bootstrap = shlex.quote(str(repo_path('training/tools/bootstrap_v100_environment.sh')))
     invocation = (
         f"{bootstrap} --node-alias {alias} "
         f"--expected-driver-version {driver_runtime_version}"
@@ -105,7 +110,7 @@ def _environment_commands(alias: str, driver_runtime_version: str) -> dict[str, 
         "preflight_read_only": [f"{invocation} --plan"],
         "mutation_requires_environment_phase_approval": [f"{invocation} --execute"],
         "postflight_read_only": [
-            f"/root/marin/tools/uv-0.12.3/uv pip check --python {ENVIRONMENT}/bin/python",
+            f"{shlex.quote(str(repo_path('tools/uv-0.12.3/uv')))} pip check --python {shlex.quote(str(ENVIRONMENT / 'bin/python'))}",
             (
                 f"CUDA_VISIBLE_DEVICES=0 JAX_PLATFORMS=cuda {ENVIRONMENT}/bin/python -c "
                 "'import jax; print(jax.__version__, jax.devices())'"
@@ -210,7 +215,7 @@ def _nfs_contract(
             "network-owner approval if a rule change is actually required."
         ),
         "shared_path_acceptance": (
-            "/root/marin/training/tools/run_official_1x_v100_ray32.py --stage checkpoint_io "
+            f"{shlex.quote(str(repo_path('training/tools/run_official_1x_v100_ray32.py')))} --stage checkpoint_io "
             "must pass at 2-node, 16-GPU, and 32-GPU scopes before training."
         ),
     }
@@ -296,7 +301,7 @@ def main() -> int:
     try:
         _validate_version(args.driver_version, DRIVER_VERSION_RE, "driver version", args.allow_placeholders)
         _validate_version(args.nfs_version, NFS_VERSION_RE, "NFS package version", args.allow_placeholders)
-        manifest = json.loads(args.manifest.read_text())
+        manifest = resolve_cluster_paths(json.loads(args.manifest.read_text()))
     except (OSError, json.JSONDecodeError, ValueError) as error:
         parser.error(str(error))
     validation = validate_manifest(manifest, allow_placeholders=args.allow_placeholders)

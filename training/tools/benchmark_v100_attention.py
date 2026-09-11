@@ -8,6 +8,11 @@ shape (sequence 4096, 8 heads, head dimension 64).
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[2]))
+from marin_paths import repo_path
+
 import argparse
 import hashlib
 import json
@@ -19,7 +24,7 @@ import time
 from pathlib import Path
 
 
-ROOT = Path(os.environ.get("MARIN_ROOT", "/root/marin"))
+ROOT = Path(os.environ.get("MARIN_ROOT", str(repo_path(''))))
 SOURCE = ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
 DEFAULT_OUTPUT = ROOT / "provenance/v100/V100_ATTENTION_BENCHMARK.json"
 NODE_ALIASES = ("zju-k39", "zju-k42", "zju-k51", "zju-k53")

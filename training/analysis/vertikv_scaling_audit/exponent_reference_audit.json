@@ -3,7 +3,7 @@
   "reference_alpha": 0.054,
   "dynamic_conv": {
     "qkv": {
-      "source": "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_qkv.svg",
+      "source": "training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_qkv.svg",
       "scope": "Coordinates extracted from published SVG, not original run logs. Tick calibration checked against PDF.",
       "series": {
         "baseline": {
@@ -122,7 +122,7 @@
       }
     },
     "all_linear": {
-      "source": "/root/marin/training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_all_linear.svg",
+      "source": "training/analysis/vertikv_scaling_audit/public_sources/dynamic_conv_fig3_all_linear.svg",
       "scope": "Coordinates extracted from published SVG, not original run logs. Tick calibration checked against PDF.",
       "series": {
         "baseline": {

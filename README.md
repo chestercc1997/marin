@@ -23,6 +23,7 @@
 - [520M 完成汇总与图表](training/analysis/downstream_crosscheck/vertikv_520m_incremental/SUMMARY.md)
 - [VertiKV 模型与优化器](vertikv_marin/)、[训练评测入口](training/tools/README.md)、[代码分类索引](training/maintenance/CODE_INDEX.md)
 - [本次同步范围与验证记录](docs/UPDATE_20260911_ZH.md)、[工作区说明](WORKSPACE.md)
+- [从任意目录复现图表与配置训练环境](docs/REPRODUCE_VERTIKV_ZH.md)
 - [原 baseline 复现说明（2026-08-15 版本）](docs/REPRODUCE_130M_520M_CURRENT_ZH.md)
 
 ## 验证发布文件
@@ -32,4 +33,13 @@ python3 provenance/releases/20260911/verify_publication.py
 sha256sum --check --quiet CURRENT_FILE_MANIFEST.sha256
 ```
 
-发布校验仅需要 Python 标准库。完整分析重建和训练仍依赖原固定环境、数据与部署路径，详见[同步说明](docs/UPDATE_20260911_ZH.md)。仓库不包含模型权重、checkpoint 张量、数据集、token 缓存、虚拟环境或凭据。
+发布校验仅需要 Python 标准库。CPU 图表和报告可使用仓库内输入直接重建：
+
+```bash
+python3 -m venv .venv-analysis
+.venv-analysis/bin/python -m pip install -r requirements-analysis.lock.txt
+.venv-analysis/bin/python workspace.py scaling --install
+.venv-analysis/bin/python workspace.py verify
+```
+
+脚本按自身位置解析仓库路径，训练数据和 checkpoint 默认放在仓库内，可通过环境变量改到共享存储。训练仍需按[复现说明](docs/REPRODUCE_VERTIKV_ZH.md)准备 GPU、固定依赖和数据。仓库不包含模型权重、checkpoint 张量、数据集、token 缓存、虚拟环境或凭据。

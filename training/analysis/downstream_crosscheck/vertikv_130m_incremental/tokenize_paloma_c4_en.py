@@ -3,6 +3,11 @@
 
 from __future__ import annotations
 
+import sys as _path_sys
+from pathlib import Path as _RepoPath
+_path_sys.path.insert(0, str(_RepoPath(__file__).resolve().parents[4]))
+from marin_paths import repo_path, checkpoint_path, supplementary_path
+
 import hashlib
 import json
 import os
@@ -10,7 +15,7 @@ import sys
 from pathlib import Path
 
 
-MARIN_ROOT = Path("/root/marin")
+MARIN_ROOT = repo_path('')
 HERE = Path(__file__).resolve().parent
 RUNTIME = MARIN_ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
 RAW = MARIN_ROOT / "data/raw/paloma_c4_en_65cd6fc/c4_en/val"

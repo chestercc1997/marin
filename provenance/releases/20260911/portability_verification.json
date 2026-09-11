@@ -1,0 +1,82 @@
+{
+  "state": "PASS",
+  "relocated_directory_contains_spaces": true,
+  "working_directory_outside_checkout": true,
+  "environment": "Fresh CPU-only venv from requirements-analysis.lock.txt; no Ray or JAX",
+  "fit_coefficients_and_compute_advantages_unchanged": true,
+  "commands": [
+    {
+      "command": [
+        "workspace.py",
+        "scaling",
+        "--install"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "workspace.py",
+        "verify"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tools/run_official_1x_v100_ray32.py",
+        "--scope",
+        "all-32gpu",
+        "--stage",
+        "preflight"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tools/run_vertikv_ours_v100_ray32.py",
+        "--model",
+        "520m",
+        "--scope",
+        "all-32gpu",
+        "--stage",
+        "smoke10"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tests/test_portable_workspace.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tools/test_v100_32gpu_contracts.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tools/test_vertikv_v100_contracts.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tests/test_calibrated_finalize.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tests/test_scaling_reference.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "command": [
+        "training/tests/test_training_trajectory.py"
+      ],
+      "returncode": 0
+    }
+  ]
+}

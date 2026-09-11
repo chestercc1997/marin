@@ -21,7 +21,7 @@
   },
   "olmo_configs": [
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -41,7 +41,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -61,7 +61,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -81,7 +81,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -101,7 +101,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -121,7 +121,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -141,7 +141,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -161,7 +161,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -181,7 +181,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -201,7 +201,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -221,7 +221,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -241,7 +241,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -261,7 +261,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/baseline.resume_step500_noac.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/baseline.resume_step500_noac.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -281,7 +281,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -301,7 +301,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -321,7 +321,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -341,7 +341,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -361,7 +361,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -381,7 +381,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -401,7 +401,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -421,7 +421,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -441,7 +441,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -461,7 +461,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -481,7 +481,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -501,7 +501,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -521,7 +521,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/gate_d.resume_step1000_noac.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/gate_d.resume_step1000_noac.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -541,7 +541,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step1500_flash_attention.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step1500_flash_attention.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -561,7 +561,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step500_20260712.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step500_20260712.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -581,7 +581,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -601,7 +601,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -621,7 +621,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -641,7 +641,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -661,7 +661,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -681,7 +681,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -701,7 +701,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -721,7 +721,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -741,7 +741,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -761,7 +761,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -781,7 +781,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -801,7 +801,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -821,7 +821,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -841,7 +841,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -861,7 +861,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -881,7 +881,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -901,7 +901,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -921,7 +921,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -941,7 +941,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -961,7 +961,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_a.resume_step1600.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_a.resume_step1600.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -981,7 +981,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_b.resume_step2400_20260715.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_b.resume_step2400_20260715.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1001,7 +1001,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_c.resume_step5600.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_c.resume_step5600.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1021,7 +1021,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1041,7 +1041,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1061,7 +1061,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1081,7 +1081,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1101,7 +1101,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1121,7 +1121,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1141,7 +1141,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,
@@ -1161,7 +1161,7 @@
       "raw_files_present": 0
     },
     {
-      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/gate_c.resume_step5600.yaml",
+      "path": "provenance/scaling_inputs/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/gate_c.resume_step5600.yaml",
       "seed": 6198,
       "data_seed": 6198,
       "ordered_paths_match_manifest": true,

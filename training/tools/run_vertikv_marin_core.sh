@@ -1,12 +1,16 @@
 #!/usr/bin/env bash
+
+# Resolve defaults from this script, independent of the caller working directory.
+MARIN_ROOT=${MARIN_ROOT:-$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)}
+source "$MARIN_ROOT/training/tools/workspace_paths.sh"
 set -euo pipefail
 
 MODEL=${1:?usage: run_vertikv_marin_core.sh MODEL CHECKPOINT OUTPUT [LIMIT]}
 CHECKPOINT=${2:?usage: run_vertikv_marin_core.sh MODEL CHECKPOINT OUTPUT [LIMIT]}
 OUTPUT=${3:?usage: run_vertikv_marin_core.sh MODEL CHECKPOINT OUTPUT [LIMIT]}
 LIMIT=${4:-}
-ROOT=/root/marin
-PYTHON=$ROOT/envs/marin-v100-jax052/bin/python
+ROOT=${MARIN_ROOT}
+PYTHON="$MARIN_ENV/bin/python"
 DRIVER=$ROOT/training/tools/run_vertikv_marin_core_ray.py
 mkdir -p "$OUTPUT"
 LOG=$OUTPUT/driver.log

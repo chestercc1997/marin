@@ -628,12 +628,12 @@ $$
 阅读版由 [文档排版脚本](vertikv_scaling_audit/render_report.py) 从本Markdown生成。脚本只负责排版，不修改拟合数据、图或训练结果：
 
 ```bash
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/analysis/vertikv_scaling_audit/render_report.py
+python3 training/analysis/vertikv_scaling_audit/render_report.py
 ```
 
 ```bash
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/analysis/vertikv_scaling_audit/rebuild_scaling.py --install
-/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/analysis/vertikv_scaling_audit/verify_scaling.py
+python3 training/analysis/vertikv_scaling_audit/rebuild_scaling.py --install
+python3 training/analysis/vertikv_scaling_audit/verify_scaling.py
 ```
 
 - 不加 `--install` 时仅重算本报告的图、CSV、JSON；加上后先备份，再更新指定的 `vertikv_520m_incremental/figures/` 中第三张 PNG/PDF，并复制 legacy、OLMo 重绘和诊断图。原先第 01、02、04 张下游指标图不涉及本次 scaling 公式，保持不变；下游原始分数没有被修改。
@@ -646,6 +646,6 @@ $$
 - 新增 [指数专项脚本](vertikv_scaling_audit/audit_exponent_reference.py)，生成第08–10张图；[专项审计](vertikv_scaling_audit/exponent_reference_audit.json)、[Dynamic Conv矢量点CSV](vertikv_scaling_audit/dynamic_conv_fig3_vector_points.csv) 与 [来源校验](vertikv_scaling_audit/exponent_reference_sources.json) 区分图形提取、历史转录和原始归档值。提取数字的小数位不等于原始实验测量精度。
 - [训练轨迹与baseline溯源脚本](vertikv_scaling_audit/audit_training_trajectory.py)生成第11张图、插值CSV和[本轮证据审计](vertikv_scaling_audit/training_trajectory_audit.json)；[输入校验](vertikv_scaling_audit/training_trajectory_sources.json)覆盖四份OLMo history、三组Marin训练日志/完成标记、历史PNG及固定版本lm-engine计数源码。只新增分析产物，不读取大模型权重或启动评测。
 
-维护后的统一入口为 `python3 /root/marin/workspace.py scaling --install`；[工作区导航](../../README.md) 与 [代码分类索引](../maintenance/CODE_INDEX.md)列出保留的模型、训练/评测工具、历史代码和官方快照。维护不修改本报告的原始实验数据。
+维护后的统一入口为 `python3 workspace.py scaling --install`；[工作区导航](../../README.md) 与 [代码分类索引](../maintenance/CODE_INDEX.md)列出保留的模型、训练/评测工具、历史代码和官方快照。维护不修改本报告的原始实验数据。
 
 关键本地来源：Marin 固定 commit `97cfef3590679c41908f5b9432d853b0228aac8c`；环境中 `levanter/utils/flop_utils.py`、`levanter/main/train_lm.py`；各尺寸 `RUN_CONTRACT.json`；OLMo `scaling_points_6nd.csv`、baseline YAML/CSV、Gate-F snapshot，以及最新下载的 Overleaf Appendix A/C。完整路径见输入清单；当前代码快照不等于已证明所有历史运行的源码逐字一致。

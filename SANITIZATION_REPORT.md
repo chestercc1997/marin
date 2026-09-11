@@ -11,8 +11,10 @@ hashes are recorded separately in
 `provenance/releases/20260911/publication_manifest.json`.
 No credentials, model tensors, datasets or environments are included. See
 `docs/UPDATE_20260911_ZH.md` for the scope and reproduction requirements.
-The earlier blanket claim of path portability does not apply to the newly
-archived distributed experiment scripts.
+First-party scripts now resolve paths from the checkout location. Deployment
+configuration paths are relative and expanded when loaded; CPU report inputs
+are included in the repository. Original paths inside historical records are
+provenance identifiers, resolved through the publication manifest when needed.
 
 ## Initial package — 2026-08-15
 

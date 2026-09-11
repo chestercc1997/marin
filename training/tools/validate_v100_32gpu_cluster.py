@@ -10,6 +10,9 @@ import json
 import re
 import sys
 from pathlib import Path
+import sys as _path_sys
+_path_sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from marin_paths import resolve_cluster_paths
 from typing import Any
 
 
@@ -58,6 +61,8 @@ def validate_manifest(manifest: Any, *, allow_placeholders: bool = False) -> dic
     failures: list[str] = []
     if not isinstance(manifest, dict):
         return {"state": "ERROR", "failures": ["manifest root must be an object"]}
+
+    manifest = resolve_cluster_paths(manifest)
 
     if manifest.get("schema_version") != 1:
         failures.append("schema_version must equal 1")

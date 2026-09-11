@@ -1,0 +1,7 @@
+# CPU-only report reproduction; independent of the GPU training environment.
+numpy==2.2.6
+scipy==1.16.0
+matplotlib==3.10.3
+pandas==2.3.1
+PyYAML==6.0.2
+markdown-it-py==3.0.0
