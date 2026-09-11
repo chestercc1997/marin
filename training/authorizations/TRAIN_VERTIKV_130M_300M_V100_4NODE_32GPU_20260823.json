@@ -1,0 +1,32 @@
+{
+  "authorized_at_utc": "2026-08-23T07:33:00Z",
+  "authorized_by": "user",
+  "request": "port VertiKV paper Ours (called method E by the user) to the Marin baseline, complete 130M and 300M full training, and run downstream evaluations in recoverable tmux sessions",
+  "scope": {
+    "architectures": [
+      "vertikv_ours"
+    ],
+    "models": [
+      "130m",
+      "300m"
+    ],
+    "gpu_count": 32,
+    "node_gpu_allocation": {
+      "zju-k39": 8,
+      "zju-k42": 8,
+      "zju-k51": 8,
+      "zju-k53": 8
+    },
+    "execution": "strict staged Ray/JAX/NCCL training on the fixed four-node topology; long-running stages and evaluations must be supervised by tmux",
+    "required_outputs": [
+      "paper-to-code method contract",
+      "130M and 300M complete checkpoints",
+      "checkpoint resume evidence",
+      "downstream task metrics",
+      "reproducible scripts and Markdown runbook"
+    ]
+  },
+  "full_run_requires_explicit_launcher_confirmation": true,
+  "model_evaluation_authorized": true,
+  "training_authorized": true
+}

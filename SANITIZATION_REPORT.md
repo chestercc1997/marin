@@ -1,5 +1,21 @@
 # Sanitization report
 
+## 2026-09-11 update
+
+The August 15 policy below describes the initial package. The September 11
+experiment snapshot additionally retains original runtime paths and recorded
+source hashes as provenance. Its live cluster IPs, external SSH hostname and
+cluster key/control paths are replaced with examples. A literal W&B credential
+in a referenced external source snapshot is removed. Original and published
+hashes are recorded separately in
+`provenance/releases/20260911/publication_manifest.json`.
+No credentials, model tensors, datasets or environments are included. See
+`docs/UPDATE_20260911_ZH.md` for the scope and reproduction requirements.
+The earlier blanket claim of path portability does not apply to the newly
+archived distributed experiment scripts.
+
+## Initial package — 2026-08-15
+
 Sanitization was applied to locally produced operational assets under `docs/`,
 `evaluation/`, `provenance/`, `training/`, selected `data/` metadata, and the
 workspace README.

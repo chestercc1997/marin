@@ -1,0 +1,97 @@
+{
+  "acceptable_backends": [
+    "jax_flash_1024",
+    "jax_flash_256",
+    "jax_flash_512",
+    "vanilla"
+  ],
+  "alias": "zju-k39",
+  "backends": [
+    "vanilla",
+    "jax_flash_256",
+    "jax_flash_512",
+    "jax_flash_1024"
+  ],
+  "dtype": "float16",
+  "flash_supported": true,
+  "gpu": {
+    "compute_capability": "7.0",
+    "driver": "580.173.02",
+    "memory_mib": "32768",
+    "name": "Tesla V100-SXM2-32GB",
+    "uuid": "GPU-4a906ea4-25da-9bdf-dfae-da171fad3cd6"
+  },
+  "host": "n1",
+  "iterations": 3,
+  "jax": "0.5.2",
+  "jax_devices": [
+    "cuda:0"
+  ],
+  "operation": "causal attention forward+backward",
+  "output": "/root/marin/provenance/v100/V100_ATTENTION_BENCHMARK.json",
+  "python": "3.12.13",
+  "results": {
+    "jax_flash_1024": {
+      "finite_loss_and_gradients": true,
+      "iterations_seconds": [
+        0.00813736004056409,
+        0.0080072550335899,
+        0.00797397701535374
+      ],
+      "loss": 0.004642828367650509,
+      "loss_abs_difference_from_vanilla": 1.862645149230957e-08,
+      "median_seconds": 0.0080072550335899,
+      "minimum_seconds": 0.00797397701535374
+    },
+    "jax_flash_256": {
+      "finite_loss_and_gradients": true,
+      "iterations_seconds": [
+        0.020506644039414823,
+        0.02063775301212445,
+        0.020188363967463374
+      ],
+      "loss": 0.004642820451408625,
+      "loss_abs_difference_from_vanilla": 2.6542693376541138e-08,
+      "median_seconds": 0.020506644039414823,
+      "minimum_seconds": 0.020188363967463374
+    },
+    "jax_flash_512": {
+      "finite_loss_and_gradients": true,
+      "iterations_seconds": [
+        0.010945882997475564,
+        0.01074327400419861,
+        0.010646662034559995
+      ],
+      "loss": 0.004642821848392487,
+      "loss_abs_difference_from_vanilla": 2.514570951461792e-08,
+      "median_seconds": 0.01074327400419861,
+      "minimum_seconds": 0.010646662034559995
+    },
+    "vanilla": {
+      "finite_loss_and_gradients": true,
+      "iterations_seconds": [
+        0.007735793013125658,
+        0.007799182028975338,
+        0.007815628021489829
+      ],
+      "loss": 0.004642846994102001,
+      "loss_abs_difference_from_vanilla": 0.0,
+      "median_seconds": 0.007799182028975338,
+      "minimum_seconds": 0.007735793013125658
+    }
+  },
+  "runtime_tree_manifest_sha256": "91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859",
+  "schema_version": 1,
+  "selected_backend": "vanilla",
+  "shape": {
+    "batch": 1,
+    "head_dimension": 64,
+    "heads": 8,
+    "sequence": 4096
+  },
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "state": "READY",
+  "timing_synchronization": "loss_and_all_qkv_gradients_block_until_ready",
+  "training_mode": true,
+  "warmup": 1
+}

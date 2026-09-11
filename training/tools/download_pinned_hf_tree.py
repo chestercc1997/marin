@@ -29,6 +29,17 @@ HUB = "https://huggingface.co"
 USER_AGENT = "marin-pinned-hf-tree-downloader/1.1"
 
 
+def is_unretryable_authorization_error(error: Exception) -> bool:
+    return isinstance(error, urllib.error.HTTPError) and error.code in (401, 403)
+
+
+def authorization_error(repo_id: str, error: Exception) -> RuntimeError:
+    return RuntimeError(
+        f"official Hugging Face access to {repo_id!r} requires authorization ({error}); "
+        "accept any repository terms with the intended Hugging Face account and pass its token only via HF_TOKEN"
+    )
+
+
 def request(url: str, token: str | None = None, range_start: int | None = None):
     headers = {"User-Agent": USER_AGENT}
     if token:
@@ -46,9 +57,11 @@ def read_json(url: str, token: str | None) -> tuple[Any, Any]:
                 return json.load(response), response.headers
         except Exception as error:
             last_error = error
-            if attempt == 10:
+            if is_unretryable_authorization_error(error) or attempt == 10:
                 break
             time.sleep(min(30, 2 * attempt))
+    if last_error is not None and is_unretryable_authorization_error(last_error):
+        raise authorization_error(url, last_error) from last_error
     raise RuntimeError(f"failed official Hub metadata request after 10 attempts: {url}: {last_error}")
 
 
@@ -256,9 +269,11 @@ def download_file(
             return result
         except Exception as error:  # retry the same pinned URL only
             last_error = error
-            if attempt == 10:
+            if is_unretryable_authorization_error(error) or attempt == 10:
                 break
             time.sleep(min(30, 2 * attempt))
+    if last_error is not None and is_unretryable_authorization_error(last_error):
+        raise authorization_error(repo_id, last_error) from last_error
     raise RuntimeError(f"failed pinned download for {relative}: {last_error}")
 
 
@@ -274,7 +289,10 @@ def main() -> int:
     parser.add_argument(
         "--download-base",
         default=HUB,
-        help="Byte-transfer endpoint. Metadata always comes from the official Hub; all available LFS SHA256 values are verified.",
+        help=(
+            "Byte-transfer endpoint. Metadata always comes from the official Hub; "
+            "all available LFS SHA256 values are verified."
+        ),
     )
     parser.add_argument("--repo-id", required=True)
     parser.add_argument("--revision", required=True)

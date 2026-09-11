@@ -1,0 +1,180 @@
+2026-09-01:14:28:52,832 INFO     [eval_harness.py:398] Loading tasks...
+2026-09-01:14:28:58,777 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01:14:29:04,805 WARNING  [task.py:992] [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-01:14:29:04,805 WARNING  [task.py:326] [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-09-01:14:29:04,805 WARNING  [task.py:992] [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-01:14:29:04,805 WARNING  [task.py:326] [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-09-01:14:29:04,817 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:6.0s/it remaining:00:00 elapsed:00:06 postfix:-
+2026-09-01:14:29:04,817 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-09-01:14:29:04,818 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-09-01 14:29:09,256:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-09-01:14:29:09,256 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-09-01 14:29:09,257:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01:14:29:09,257 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01T14:29:10 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T14:29:10 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:29:10 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-09-01 14:29:10,897:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-09-01T14:29:10 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-01T14:29:13 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-01T14:29:13 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-01T14:29:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T14:29:24 - 0 - lm-eval - task.py:992 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-01T14:29:24 - 0 - lm-eval - task.py:326 - WARNING :: [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-09-01T14:29:24 - 0 - lm-eval - task.py:992 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-01T14:29:24 - 0 - lm-eval - task.py:326 - WARNING :: [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-09-01T14:29:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:3.7s/it remaining:00:00 elapsed:00:03 postfix:-
+2026-09-01T14:29:24 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-09-01T14:29:24 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 500222272 parameters in the model.
+2026-09-01T14:29:24 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-01T14:29:24 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-01T14:29:24 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for agieval_lsat_ar on rank 0...
+  0%|          | 0/230 [00:00<?, ?it/s] 17%|█▋        | 40/230 [00:00<00:00, 396.92it/s] 35%|███▍      | 80/230 [00:00<00:00, 391.25it/s] 52%|█████▏    | 120/230 [00:00<00:00, 393.11it/s] 70%|██████▉   | 160/230 [00:00<00:00, 388.09it/s] 87%|████████▋ | 199/230 [00:00<00:00, 388.30it/s]100%|██████████| 230/230 [00:00<00:00, 390.63it/s]
+2026-09-01T14:29:25 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-01T14:29:25 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-01T14:29:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/1224704 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T14:29:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 20.5ktok/1.22Mtok rate:3,481.7tok/s remaining:05:45 elapsed:00:10 postfix:padding=2419/24576 = 0.10, this_padding=365/4096= 0.09
+2026-09-01T14:29:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 98.3ktok/1.22Mtok rate:7,293.9tok/s remaining:02:34 elapsed:00:21 postfix:padding=9935/102400 = 0.10, this_padding=450/4096= 0.11
+2026-09-01T14:29:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 172ktok/1.22Mtok rate:7,328.1tok/s remaining:02:23 elapsed:00:31 postfix:padding=18041/176128 = 0.10, this_padding=639/4096= 0.16
+2026-09-01T14:30:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 250ktok/1.22Mtok rate:7,504.9tok/s remaining:02:09 elapsed:00:41 postfix:padding=27985/253952 = 0.11, this_padding=898/4096= 0.22
+2026-09-01T14:30:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 328ktok/1.22Mtok rate:7,547.3tok/s remaining:01:58 elapsed:00:52 postfix:padding=36027/331776 = 0.11, this_padding=771/4096= 0.19
+2026-09-01T14:30:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 406ktok/1.22Mtok rate:7,555.7tok/s remaining:01:48 elapsed:01:02 postfix:padding=43204/409600 = 0.11, this_padding=402/4096= 0.10
+2026-09-01T14:30:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 483ktok/1.22Mtok rate:7,552.8tok/s remaining:01:38 elapsed:01:12 postfix:padding=50141/487424 = 0.10, this_padding=351/4096= 0.09
+2026-09-01T14:30:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 561ktok/1.22Mtok rate:7,522.6tok/s remaining:01:28 elapsed:01:23 postfix:padding=56868/565248 = 0.10, this_padding=192/4096= 0.05
+2026-09-01T14:31:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 635ktok/1.22Mtok rate:7,148.2tok/s remaining:01:22 elapsed:01:33 postfix:padding=66392/638976 = 0.10, this_padding=945/4096= 0.23
+2026-09-01T14:31:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 709ktok/1.22Mtok rate:7,051.2tok/s remaining:01:13 elapsed:01:43 postfix:padding=75950/712704 = 0.11, this_padding=120/4096= 0.03
+2026-09-01T14:31:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 782ktok/1.22Mtok rate:7,441.7tok/s remaining:00:59 elapsed:01:53 postfix:padding=83761/786432 = 0.11, this_padding=95/4096= 0.02
+2026-09-01T14:31:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 860ktok/1.22Mtok rate:7,539.2tok/s remaining:00:48 elapsed:02:04 postfix:padding=94094/864256 = 0.11, this_padding=651/4096= 0.16
+2026-09-01T14:31:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 938ktok/1.22Mtok rate:7,530.8tok/s remaining:00:38 elapsed:02:14 postfix:padding=101063/942080 = 0.11, this_padding=372/4096= 0.09
+2026-09-01T14:31:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.02Mtok/1.22Mtok rate:7,564.0tok/s remaining:00:27 elapsed:02:24 postfix:padding=109820/1019904 = 0.11, this_padding=1058/4096= 0.26
+2026-09-01T14:32:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.09Mtok/1.22Mtok rate:7,552.4tok/s remaining:00:17 elapsed:02:35 postfix:padding=118767/1097728 = 0.11, this_padding=883/4096= 0.22
+2026-09-01T14:32:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.17Mtok/1.22Mtok rate:7,549.7tok/s remaining:00:07 elapsed:02:45 postfix:padding=127706/1175552 = 0.11, this_padding=278/4096= 0.07
+2026-09-01T14:32:18 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 1150 loglikelihoods.
+2026-09-01T14:32:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.22Mtok/1.22Mtok rate:7,557.6tok/s remaining:00:00 elapsed:02:51 postfix:padding=135277/1224704 = 0.11, this_padding=3037/4096= 0.74
+2026-09-01T14:32:18 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-01T14:32:18 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-01T14:32:18 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-01T14:32:18 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'agieval_lsat_ar': ConfigurableTask(task_name=agieval_lsat_ar,output_type=multiple_choice,num_fewshot=3,num_samples=230)}
+{
+  "results": {
+    "agieval_lsat_ar": {
+      "alias": "agieval_lsat_ar",
+      "acc,none": 0.20869565217391303,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.2217391304347826,
+      "acc_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "agieval_lsat_ar": []
+  },
+  "configs": {
+    "agieval_lsat_ar": {
+      "task": "agieval_lsat_ar",
+      "dataset_path": "hails/agieval-lsat-ar",
+      "test_split": "test",
+      "doc_to_text": "{{query}}",
+      "doc_to_target": "{{gold}}",
+      "doc_to_choice": "{{choices}}",
+      "process_results": "def process_results_mcqa(doc, results):\n    results = [result[0] for result in results]\n\n    gold = doc[\"gold\"]\n\n    acc = 1.0 if int(np.argmax(results)) in gold else 0.0\n    completion_len = np.array([float(len(i)) for i in doc[\"choices\"]])\n    acc_norm = 1.0 if int(np.argmax(results / completion_len)) in gold else 0.0\n\n    return {\n        \"acc\": acc,\n        \"acc_norm\": acc_norm,\n    }\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 3,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "agieval_lsat_ar": 1.0
+  },
+  "n-shot": {
+    "agieval_lsat_ar": 3
+  },
+  "higher_is_better": {
+    "agieval_lsat_ar": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "agieval_lsat_ar": {
+      "original": 230,
+      "effective": 230
+    }
+  },
+  "averages": {
+    "macro_avg_acc_norm,none": 0.2217391304347826,
+    "micro_avg_acc_norm,none": 0.2217391304347826,
+    "macro_avg_acc,none": 0.20869565217391303,
+    "micro_avg_acc,none": 0.20869565217391303
+  }
+}
+COMPLETE family=marin_agieval_lsat_ar_3shot results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_agieval_lsat_ar_3shot/results.json

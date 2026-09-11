@@ -10,8 +10,45 @@ from pathlib import Path
 from typing import Any
 
 
+TOKENIZED_OUTPUTS = {
+    "dclm_baseline": "dclm_baseline-0206f1",
+    "starcoderdata": "starcoderdata-12f018",
+    "proofpile_2": "proofpile_2-4a35c7",
+}
+
+
 def read_json(path: Path) -> Any:
     return json.loads(path.read_text()) if path.is_file() else None
+
+
+def tokenized_component_is_materialized(root: Path, name: str, component: Any) -> bool:
+    if not isinstance(component, dict):
+        return False
+    expected_output = (
+        root / "data/tokenized/official_1p2b_1x_subset_v1" / TOKENIZED_OUTPUTS[name]
+    ).resolve()
+    recorded_output = component.get("output")
+    if not isinstance(recorded_output, str):
+        return False
+    recorded_path = Path(recorded_output)
+    if not recorded_path.is_absolute():
+        recorded_path = root / recorded_path
+    try:
+        output_matches = recorded_path.resolve() == expected_output
+    except OSError:
+        return False
+    ledger = expected_output / "train/shard_ledger.json"
+    return (
+        output_matches
+        and expected_output.is_dir()
+        and ledger.is_file()
+        and component.get("ledger_present") is True
+        and component.get("token_count_ready") is True
+        and isinstance(component.get("cache_file_count"), int)
+        and component["cache_file_count"] > 0
+        and isinstance(component.get("cache_regular_file_bytes"), int)
+        and component["cache_regular_file_bytes"] > 0
+    )
 
 
 def main() -> int:
@@ -41,12 +78,15 @@ def main() -> int:
     dclm_ready = component_states["dclm_baseline"] == "READY"
     starcoder_ready = component_states["starcoderdata"] == "READY"
     tokenizer_ready = tokenizer.get("state") == "READY_BEHAVIOR_EQUIVALENT"
+    tokenized_components = tokenized.get("components", {})
     tokenized_ready = (
         tokenized.get("state") == "READY"
         and not tokenized.get("failures")
+        and isinstance(tokenized_components, dict)
+        and set(tokenized_components) == set(TOKENIZED_OUTPUTS)
         and all(
-            component.get("token_count_ready") is True
-            for component in tokenized.get("components", {}).values()
+            tokenized_component_is_materialized(root, name, tokenized_components.get(name))
+            for name in TOKENIZED_OUTPUTS
         )
     )
 

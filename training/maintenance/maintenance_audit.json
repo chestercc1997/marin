@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-09-11T10:54:42.241959+00:00",
+  "state": "PASS",
+  "local_source_files": 103,
+  "category_counts": {
+    "01_model_and_optimizer": 3,
+    "02_workspace_maintenance": 2,
+    "03_tests": 7,
+    "04_analysis_current": 7,
+    "05_analysis_historical": 6,
+    "06_data_preparation": 17,
+    "07_evaluation_and_reporting": 12,
+    "08_training_entrypoints_preserve_paths": 12,
+    "09_provenance_and_acceptance": 12,
+    "10_infrastructure_and_legacy_adapters": 25
+  },
+  "syntax_failures": [],
+  "exact_duplicate_groups": {},
+  "protected_snapshots": {
+    "marin-97cfef3590679c41908f5b9432d853b0228aac8c": {
+      "policy": "upstream/runtime snapshot: classified, not edited or imported",
+      "python_files": 501,
+      "shell_files": 5
+    },
+    "marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime": {
+      "policy": "upstream/runtime snapshot: classified, not edited or imported",
+      "python_files": 501,
+      "shell_files": 5
+    }
+  },
+  "not_scanned": [
+    "envs/ third-party environment",
+    "tools/uv* toolchains",
+    "training/logs/",
+    "data/ payloads",
+    "compilation-cache/",
+    "checkpoint storage"
+  ],
+  "deletions": [],
+  "moves": []
+}

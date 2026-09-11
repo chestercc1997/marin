@@ -1,0 +1,182 @@
+2026-09-01:14:31:43,889 INFO     [eval_harness.py:398] Loading tasks...
+2026-09-01:14:31:49,576 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01:14:32:01,435 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:11.9s/it remaining:00:00 elapsed:00:11 postfix:-
+2026-09-01:14:32:01,436 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:11.9s/it remaining:00:00 elapsed:00:11 postfix:-
+2026-09-01:14:32:01,436 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-09-01:14:32:01,437 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-09-01 14:32:02,143:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-09-01:14:32:02,143 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-09-01 14:32:02,144:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01:14:32:02,144 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01T14:32:04 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T14:32:04 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T14:32:04 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-09-01 14:32:04,921:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-09-01T14:32:04 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-01T14:32:07 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-01T14:32:07 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-01T14:32:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T14:32:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:8.0s/it remaining:00:00 elapsed:00:08 postfix:-
+2026-09-01T14:32:20 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-09-01T14:32:20 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 500222272 parameters in the model.
+2026-09-01T14:32:20 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-01T14:32:21 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-01T14:32:21 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for openbookqa on rank 0...
+  0%|          | 0/500 [00:00<?, ?it/s] 47%|████▋     | 236/500 [00:00<00:00, 2355.61it/s] 96%|█████████▌| 480/500 [00:00<00:00, 2403.19it/s]100%|██████████| 500/500 [00:00<00:00, 2396.44it/s]
+2026-09-01T14:32:21 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-01T14:32:21 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-01T14:32:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/131072 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T14:32:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 20.5ktok/131ktok rate:3,520.0tok/s remaining:00:31 elapsed:00:10 postfix:padding=18245/24576 = 0.74, this_padding=3115/4096= 0.76
+2026-09-01T14:32:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 98.3ktok/131ktok rate:7,544.0tok/s remaining:00:04 elapsed:00:20 postfix:padding=76937/102400 = 0.75, this_padding=3171/4096= 0.77
+2026-09-01T14:32:46 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 2000 loglikelihoods.
+2026-09-01T14:32:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 131ktok/131ktok rate:7,592.5tok/s remaining:00:00 elapsed:00:24 postfix:padding=98902/131072 = 0.75, this_padding=3848/4096= 0.94
+2026-09-01T14:32:46 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-01T14:32:46 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-01T14:32:46 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-01T14:32:46 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'openbookqa': ConfigurableTask(task_name=openbookqa,output_type=multiple_choice,num_fewshot=0,num_samples=500)}
+{
+  "results": {
+    "openbookqa": {
+      "alias": "openbookqa",
+      "acc,none": 0.202,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.308,
+      "acc_norm_stderr,none": "N/A",
+      "bpb,none": 1.8515913518173026,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -19.15334972476959,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -6.000395646624889,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.27217539471782504,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.4361068683625193,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "openbookqa": []
+  },
+  "configs": {
+    "openbookqa": {
+      "task": "openbookqa",
+      "dataset_path": "openbookqa",
+      "dataset_name": "main",
+      "training_split": "train",
+      "validation_split": "validation",
+      "test_split": "test",
+      "doc_to_text": "question_stem",
+      "doc_to_target": "{{choices.label.index(answerKey.lstrip())}}",
+      "doc_to_choice": "{{choices.text}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "question_stem",
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "openbookqa": 1.0
+  },
+  "n-shot": {
+    "openbookqa": 0
+  },
+  "higher_is_better": {
+    "openbookqa": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "openbookqa": {
+      "original": 500,
+      "effective": 500
+    }
+  },
+  "averages": {
+    "macro_avg_acc_norm,none": 0.308,
+    "micro_avg_acc_norm,none": 0.308,
+    "macro_avg_bpb,none": 1.8515913518173026,
+    "micro_avg_bpb,none": 1.8515913518173026,
+    "macro_avg_acc,none": 0.202,
+    "micro_avg_acc,none": 0.202,
+    "macro_avg_choice_logprob_norm,none": -1.4361068683625193,
+    "micro_avg_choice_logprob_norm,none": -1.4361068683625193,
+    "macro_avg_choice_prob_norm,none": 0.27217539471782504,
+    "micro_avg_choice_prob_norm,none": 0.27217539471782504,
+    "macro_avg_choice_logprob,none": -6.000395646624889,
+    "micro_avg_choice_logprob,none": -6.000395646624889,
+    "macro_avg_logprob,none": -19.15334972476959,
+    "micro_avg_logprob,none": -19.15334972476959
+  }
+}
+COMPLETE family=marin_openbookqa_0shot results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_openbookqa_0shot/results.json

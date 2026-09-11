@@ -1,0 +1,13 @@
+nohup: ignoring input
+{
+  "alias": "zju-k53",
+  "completed_at_utc": "2026-08-23T04:01:49+00:00",
+  "failures": [],
+  "file_count": 2024,
+  "hostname": "n1",
+  "manifest": "/root/marin/data/manifests/V100_TOKENIZED_CACHE_MANIFEST.json",
+  "manifest_sha256": "f1a9803a25d6eb245a867184cbcf504ab4be4280d43e46856ccea4b6921aa691",
+  "root": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1",
+  "state": "READY",
+  "total_bytes": 152429746282
+}

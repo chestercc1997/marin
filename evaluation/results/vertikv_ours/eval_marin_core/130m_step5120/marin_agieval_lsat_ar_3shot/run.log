@@ -1,0 +1,347 @@
+2026-08-28:09:33:31,684 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:33:37,557 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/agieval/utils.py:50: SyntaxWarning: invalid escape sequence '\$'
+  first_pattern = "\$(.*)\$"
+/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/agieval/utils.py:66: SyntaxWarning: invalid escape sequence '\d'
+  pattern = "(?:\\$)?\d+(?:\.\d+)?(?![\w\d])"
+/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/agieval/utils.py:189: SyntaxWarning: invalid escape sequence '\%'
+  string = string.replace("\%", "")
+2026-08-28:09:34:37,590 ERROR    [eval_harness.py:417] Failed to load task {'num_fewshot': 3}
+Traceback (most recent call last):
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 411, in to_task_dict
+    tasks_for_this_task_spec = self._get_task_and_rename(manager, our_name, task)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 433, in _get_task_and_rename
+    task_dict = tasks.get_task_dict([task], manager)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 626, in get_task_dict
+    **task_manager.load_config(config=task_element),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 419, in load_config
+    return self._load_individual_task_or_group(config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 385, in _load_individual_task_or_group
+    return _load_task(task_config, task=name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 280, in _load_task
+    task_object = ConfigurableTask(config=config)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 820, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 927, in download
+    self.dataset = datasets.load_dataset(
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 2062, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1782, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1664, in dataset_module_factory
+    raise e1 from None
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1551, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach '{path}' on the Hub ({e.__class__.__name__})") from e
+ConnectionError: Couldn't reach 'hails/agieval-lsat-ar' on the Hub (LocalEntryNotFoundError)
+2026-08-28:09:34:37,592 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:01:00 postfix:-
+dataset prefetch attempt 1/6 failed; retrying
+2026-08-28:09:34:42,593 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:34:48,540 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:35:48,644 ERROR    [eval_harness.py:417] Failed to load task {'num_fewshot': 3}
+Traceback (most recent call last):
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 411, in to_task_dict
+    tasks_for_this_task_spec = self._get_task_and_rename(manager, our_name, task)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 433, in _get_task_and_rename
+    task_dict = tasks.get_task_dict([task], manager)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 626, in get_task_dict
+    **task_manager.load_config(config=task_element),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 419, in load_config
+    return self._load_individual_task_or_group(config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 385, in _load_individual_task_or_group
+    return _load_task(task_config, task=name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 280, in _load_task
+    task_object = ConfigurableTask(config=config)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 820, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 927, in download
+    self.dataset = datasets.load_dataset(
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 2062, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1782, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1664, in dataset_module_factory
+    raise e1 from None
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1551, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach '{path}' on the Hub ({e.__class__.__name__})") from e
+ConnectionError: Couldn't reach 'hails/agieval-lsat-ar' on the Hub (LocalEntryNotFoundError)
+2026-08-28:09:35:48,646 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:01:00 postfix:-
+dataset prefetch attempt 2/6 failed; retrying
+2026-08-28:09:35:53,646 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:35:59,647 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:36:59,749 ERROR    [eval_harness.py:417] Failed to load task {'num_fewshot': 3}
+Traceback (most recent call last):
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 411, in to_task_dict
+    tasks_for_this_task_spec = self._get_task_and_rename(manager, our_name, task)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 433, in _get_task_and_rename
+    task_dict = tasks.get_task_dict([task], manager)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 626, in get_task_dict
+    **task_manager.load_config(config=task_element),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 419, in load_config
+    return self._load_individual_task_or_group(config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 385, in _load_individual_task_or_group
+    return _load_task(task_config, task=name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 280, in _load_task
+    task_object = ConfigurableTask(config=config)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 820, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 927, in download
+    self.dataset = datasets.load_dataset(
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 2062, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1782, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1664, in dataset_module_factory
+    raise e1 from None
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1551, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach '{path}' on the Hub ({e.__class__.__name__})") from e
+ConnectionError: Couldn't reach 'hails/agieval-lsat-ar' on the Hub (LocalEntryNotFoundError)
+2026-08-28:09:36:59,751 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:01:00 postfix:-
+dataset prefetch attempt 3/6 failed; retrying
+2026-08-28:09:37:04,751 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:37:10,469 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:37:57,570 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:38:03,418 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:39:03,524 ERROR    [eval_harness.py:417] Failed to load task {'num_fewshot': 3}
+Traceback (most recent call last):
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 411, in to_task_dict
+    tasks_for_this_task_spec = self._get_task_and_rename(manager, our_name, task)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/levanter/eval_harness.py", line 433, in _get_task_and_rename
+    task_dict = tasks.get_task_dict([task], manager)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 626, in get_task_dict
+    **task_manager.load_config(config=task_element),
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 419, in load_config
+    return self._load_individual_task_or_group(config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 385, in _load_individual_task_or_group
+    return _load_task(task_config, task=name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/tasks/__init__.py", line 280, in _load_task
+    task_object = ConfigurableTask(config=config)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 820, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/lm_eval/api/task.py", line 927, in download
+    self.dataset = datasets.load_dataset(
+                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 2062, in load_dataset
+    builder_instance = load_dataset_builder(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1782, in load_dataset_builder
+    dataset_module = dataset_module_factory(
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1664, in dataset_module_factory
+    raise e1 from None
+  File "/root/marin/envs/marin-v100-jax052/lib/python3.12/site-packages/datasets/load.py", line 1551, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach '{path}' on the Hub ({e.__class__.__name__})") from e
+ConnectionError: Couldn't reach 'hails/agieval-lsat-ar' on the Hub (LocalEntryNotFoundError)
+2026-08-28:09:39:03,526 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:01:00 postfix:-
+dataset prefetch attempt 1/6 failed; retrying
+2026-08-28:09:39:08,526 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:39:14,240 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:40:28,443 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:40:34,094 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+
+Generating test split:   0%|          | 0/230 [00:00<?, ? examples/s][AGenerating test split: 100%|██████████| 230/230 [00:00<00:00, 9764.36 examples/s]
+2026-08-28:09:40:43,167 WARNING  [task.py:992] [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:40:43,168 WARNING  [task.py:326] [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-28:09:40:43,168 WARNING  [task.py:992] [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:40:43,168 WARNING  [task.py:326] [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-28:09:40:43,180 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:9.1s/it remaining:00:00 elapsed:00:09 postfix:-
+2026-08-28:09:40:43,180 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-08-28:09:40:43,181 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-08-28 09:40:47,107:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-08-28:09:40:47,107 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-08-28 09:40:47,108:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28:09:40:47,108 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28T09:40:48 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:40:48 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-08-28 09:40:48,582:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-08-28T09:40:48 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-08-28T09:40:50 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-08-28T09:40:50 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-08-28T09:40:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:992 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:326 - WARNING :: [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:992 - WARNING :: [Task: agieval_lsat_ar] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:326 - WARNING :: [Task: agieval_lsat_ar] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-08-28T09:41:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:3.6s/it remaining:00:00 elapsed:00:03 postfix:-
+2026-08-28T09:41:00 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-08-28T09:41:00 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 266110528 parameters in the model.
+2026-08-28T09:41:00 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-08-28T09:41:01 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for agieval_lsat_ar on rank 0...
+  0%|          | 0/230 [00:00<?, ?it/s] 17%|█▋        | 38/230 [00:00<00:00, 378.33it/s] 33%|███▎      | 76/230 [00:00<00:00, 363.81it/s] 50%|████▉     | 114/230 [00:00<00:00, 367.58it/s] 67%|██████▋   | 153/230 [00:00<00:00, 374.58it/s] 83%|████████▎ | 192/230 [00:00<00:00, 377.57it/s]100%|██████████| 230/230 [00:00<00:00, 376.55it/s]
+2026-08-28T09:41:01 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-08-28T09:41:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/1224704 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28T09:41:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 53.2ktok/1.22Mtok rate:11,179.3tok/s remaining:01:44 elapsed:00:10 postfix:padding=6140/57344 = 0.11, this_padding=312/4096= 0.08
+2026-08-28T09:41:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 172ktok/1.22Mtok rate:10,976.4tok/s remaining:01:35 elapsed:00:20 postfix:padding=18041/176128 = 0.10, this_padding=639/4096= 0.16
+2026-08-28T09:41:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 287ktok/1.22Mtok rate:10,552.5tok/s remaining:01:28 elapsed:00:30 postfix:padding=31875/290816 = 0.11, this_padding=423/4096= 0.10
+2026-08-28T09:41:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 401ktok/1.22Mtok rate:11,562.3tok/s remaining:01:11 elapsed:00:40 postfix:padding=42802/405504 = 0.11, this_padding=353/4096= 0.09
+2026-08-28T09:41:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 524ktok/1.22Mtok rate:11,915.0tok/s remaining:00:58 elapsed:00:51 postfix:padding=54063/528384 = 0.10, this_padding=313/4096= 0.08
+2026-08-28T09:42:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 643ktok/1.22Mtok rate:11,748.7tok/s remaining:00:49 elapsed:01:01 postfix:padding=67394/647168 = 0.10, this_padding=117/4096= 0.03
+2026-08-28T09:42:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 762ktok/1.22Mtok rate:11,949.9tok/s remaining:00:38 elapsed:01:11 postfix:padding=82445/765952 = 0.11, this_padding=469/4096= 0.11
+2026-08-28T09:42:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 885ktok/1.22Mtok rate:11,837.8tok/s remaining:00:28 elapsed:01:21 postfix:padding=96018/888832 = 0.11, this_padding=205/4096= 0.05
+2026-08-28T09:42:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 999ktok/1.22Mtok rate:10,879.8tok/s remaining:00:20 elapsed:01:31 postfix:padding=107109/1003520 = 0.11, this_padding=226/4096= 0.06
+2026-08-28T09:42:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.11Mtok/1.22Mtok rate:11,076.1tok/s remaining:00:10 elapsed:01:41 postfix:padding=121219/1114112 = 0.11, this_padding=79/4096= 0.02
+2026-08-28T09:42:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.22Mtok/1.22Mtok rate:10,699.4tok/s remaining:00:00 elapsed:01:51 postfix:padding=135277/1224704 = 0.11, this_padding=3037/4096= 0.74
+2026-08-28T09:42:55 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 1150 loglikelihoods.
+2026-08-28T09:42:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.22Mtok/1.22Mtok rate:10,844.5tok/s remaining:00:00 elapsed:01:51 postfix:padding=135277/1224704 = 0.11, this_padding=3037/4096= 0.74
+2026-08-28T09:42:55 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-08-28T09:42:55 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-08-28T09:42:55 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-08-28T09:42:55 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'agieval_lsat_ar': ConfigurableTask(task_name=agieval_lsat_ar,output_type=multiple_choice,num_fewshot=3,num_samples=230)}
+{
+  "results": {
+    "agieval_lsat_ar": {
+      "alias": "agieval_lsat_ar",
+      "acc,none": 0.2565217391304348,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.23043478260869565,
+      "acc_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "agieval_lsat_ar": []
+  },
+  "configs": {
+    "agieval_lsat_ar": {
+      "task": "agieval_lsat_ar",
+      "dataset_path": "hails/agieval-lsat-ar",
+      "test_split": "test",
+      "doc_to_text": "{{query}}",
+      "doc_to_target": "{{gold}}",
+      "doc_to_choice": "{{choices}}",
+      "process_results": "def process_results_mcqa(doc, results):\n    results = [result[0] for result in results]\n\n    gold = doc[\"gold\"]\n\n    acc = 1.0 if int(np.argmax(results)) in gold else 0.0\n    completion_len = np.array([float(len(i)) for i in doc[\"choices\"]])\n    acc_norm = 1.0 if int(np.argmax(results / completion_len)) in gold else 0.0\n\n    return {\n        \"acc\": acc,\n        \"acc_norm\": acc_norm,\n    }\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 3,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "agieval_lsat_ar": 1.0
+  },
+  "n-shot": {
+    "agieval_lsat_ar": 3
+  },
+  "higher_is_better": {
+    "agieval_lsat_ar": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "agieval_lsat_ar": {
+      "original": 230,
+      "effective": 230
+    }
+  },
+  "averages": {
+    "macro_avg_acc_norm,none": 0.23043478260869565,
+    "micro_avg_acc_norm,none": 0.23043478260869565,
+    "macro_avg_acc,none": 0.2565217391304348,
+    "micro_avg_acc,none": 0.2565217391304348
+  }
+}
+COMPLETE family=marin_agieval_lsat_ar_3shot results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/130m_step5120/marin_agieval_lsat_ar_3shot/results.json

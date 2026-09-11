@@ -1,0 +1,101 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.23043478260869565,
+    "macro_avg_acc_norm,none": 0.21739130434782608,
+    "micro_avg_acc,none": 0.23043478260869565,
+    "micro_avg_acc_norm,none": 0.21739130434782608
+  },
+  "configs": {
+    "agieval_lsat_ar": {
+      "dataset_path": "hails/agieval-lsat-ar",
+      "description": "",
+      "doc_to_choice": "{{choices}}",
+      "doc_to_target": "{{gold}}",
+      "doc_to_text": "{{query}}",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 3,
+      "output_type": "multiple_choice",
+      "process_results": "def process_results_mcqa(doc, results):\n    results = [result[0] for result in results]\n\n    gold = doc[\"gold\"]\n\n    acc = 1.0 if int(np.argmax(results)) in gold else 0.0\n    completion_len = np.array([float(len(i)) for i in doc[\"choices\"]])\n    acc_norm = 1.0 if int(np.argmax(results / completion_len)) in gold else 0.0\n\n    return {\n        \"acc\": acc,\n        \"acc_norm\": acc_norm,\n    }\n",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "target_delimiter": " ",
+      "task": "agieval_lsat_ar",
+      "test_split": "test"
+    }
+  },
+  "group_subtasks": {
+    "agieval_lsat_ar": []
+  },
+  "higher_is_better": {
+    "agieval_lsat_ar": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "agieval_lsat_ar": {
+      "effective": 230,
+      "original": 230
+    }
+  },
+  "n-shot": {
+    "agieval_lsat_ar": 3
+  },
+  "results": {
+    "agieval_lsat_ar": {
+      "acc,none": 0.23043478260869565,
+      "acc_norm,none": 0.21739130434782608,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "agieval_lsat_ar"
+    }
+  },
+  "versions": {
+    "agieval_lsat_ar": 1.0
+  }
+}

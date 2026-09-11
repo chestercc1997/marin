@@ -1,0 +1,17 @@
+{
+  "attention_backend": "vanilla",
+  "checkpoint": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120",
+  "checkpoint_metadata_sha256": "7df5fea6e811567a1e29a758e75e77da54e6c35fae2832034fb95daa458bc781",
+  "checkpoint_step": 5120,
+  "data_provenance": "/root/marin/training/analysis/downstream_crosscheck/vertikv_130m_incremental/results/paloma_c4_en_data.json",
+  "data_provenance_sha256": "c50c6bd2a7d0e1e74e5d59c896c81f9f9cf62c9c42a70b88d1fc2b1dee9887e3",
+  "eval_batch_size": 2,
+  "max_eval_batches": null,
+  "metric": "eval/paloma/c4_en/loss",
+  "model_class": "VertiKVLlamaConfig",
+  "paloma_c4_en_loss": 3.4754903316497803,
+  "precision": "p=f32,c=bfloat16",
+  "state": "COMPLETE",
+  "tokenized_cache": "/root/marin/data/tokenized/paloma_65cd6fc/c4_en",
+  "tokenized_cache_ledger_sha256": "cf16d00a4849edc0707f9829faf22e33cb19c7cafbbdcb85ab6ed05e7997ca63"
+}

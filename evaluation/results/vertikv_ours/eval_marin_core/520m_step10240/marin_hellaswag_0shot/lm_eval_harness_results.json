@@ -1,0 +1,129 @@
+{
+  "results": {
+    "hellaswag_0shot": {
+      "alias": "hellaswag_0shot",
+      "acc,none": 0.3835889265086636,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.4785899223262298,
+      "acc_norm_stderr,none": "N/A",
+      "bpb,none": 0.8488555647020019,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -78.03058783919231,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -17.16546222553581,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2758404277143304,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.2997714578036976,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "hellaswag_0shot": []
+  },
+  "configs": {
+    "hellaswag_0shot": {
+      "task": "hellaswag_0shot",
+      "task_alias": "hellaswag_0shot",
+      "tag": [
+        "multiple_choice"
+      ],
+      "dataset_path": "hellaswag",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "training_split": "train",
+      "validation_split": "validation",
+      "process_docs": "def process_docs(dataset: datasets.Dataset) -> datasets.Dataset:\n    def _process_doc(doc):\n        ctx = doc[\"ctx_a\"] + \" \" + doc[\"ctx_b\"].capitalize()\n        out_doc = {\n            \"query\": preprocess(doc[\"activity_label\"] + \": \" + ctx),\n            \"choices\": [preprocess(ending) for ending in doc[\"endings\"]],\n            \"gold\": int(doc[\"label\"]),\n        }\n        return out_doc\n\n    return dataset.map(_process_doc)\n",
+      "doc_to_text": "{{query}}",
+      "doc_to_target": "{{label}}",
+      "doc_to_choice": "choices",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "hellaswag_0shot": 1.0
+  },
+  "n-shot": {
+    "hellaswag_0shot": 0
+  },
+  "higher_is_better": {
+    "hellaswag_0shot": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "hellaswag_0shot": {
+      "original": 10042,
+      "effective": 10042
+    }
+  },
+  "averages": {
+    "macro_avg_acc,none": 0.3835889265086636,
+    "micro_avg_acc,none": 0.3835889265086636,
+    "macro_avg_choice_prob_norm,none": 0.2758404277143304,
+    "micro_avg_choice_prob_norm,none": 0.2758404277143304,
+    "macro_avg_acc_norm,none": 0.4785899223262298,
+    "micro_avg_acc_norm,none": 0.4785899223262298,
+    "macro_avg_choice_logprob,none": -17.16546222553581,
+    "micro_avg_choice_logprob,none": -17.16546222553581,
+    "macro_avg_choice_logprob_norm,none": -1.2997714578036976,
+    "micro_avg_choice_logprob_norm,none": -1.2997714578036976,
+    "macro_avg_bpb,none": 0.8488555647020019,
+    "micro_avg_bpb,none": 0.8488555647020019,
+    "macro_avg_logprob,none": -78.03058783919231,
+    "micro_avg_logprob,none": -78.03058783919231
+  }
+}

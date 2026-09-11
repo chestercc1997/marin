@@ -1,0 +1,127 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.2721843003412969,
+    "macro_avg_acc_norm,none": 0.29180887372013653,
+    "macro_avg_bpb,none": 1.0592393544316736,
+    "macro_avg_choice_logprob,none": -4.366807365642564,
+    "macro_avg_choice_logprob_norm,none": -1.3879228607080172,
+    "macro_avg_choice_prob_norm,none": 0.26065074465180504,
+    "macro_avg_logprob,none": -18.198504122857756,
+    "micro_avg_acc,none": 0.2721843003412969,
+    "micro_avg_acc_norm,none": 0.29180887372013653,
+    "micro_avg_bpb,none": 1.0592393544316736,
+    "micro_avg_choice_logprob,none": -4.366807365642564,
+    "micro_avg_choice_logprob_norm,none": -1.3879228607080172,
+    "micro_avg_choice_prob_norm,none": 0.26065074465180504,
+    "micro_avg_logprob,none": -18.198504122857756
+  },
+  "configs": {
+    "arc_challenge": {
+      "dataset_name": "ARC-Challenge",
+      "dataset_path": "allenai/ai2_arc",
+      "description": "",
+      "doc_to_choice": "{{choices.text}}",
+      "doc_to_decontamination_query": "Question: {{question}}\nAnswer:",
+      "doc_to_target": "{{choices.label.index(answerKey)}}",
+      "doc_to_text": "Question: {{question}}\nAnswer:",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 10,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "tag": [
+        "ai2_arc"
+      ],
+      "target_delimiter": " ",
+      "task": "arc_challenge",
+      "test_split": "test",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "arc_challenge": []
+  },
+  "higher_is_better": {
+    "arc_challenge": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "arc_challenge": {
+      "effective": 1172,
+      "original": 1172
+    }
+  },
+  "n-shot": {
+    "arc_challenge": 10
+  },
+  "results": {
+    "arc_challenge": {
+      "acc,none": 0.2721843003412969,
+      "acc_norm,none": 0.29180887372013653,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "arc_challenge",
+      "bpb,none": 1.0592393544316736,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -4.366807365642564,
+      "choice_logprob_norm,none": -1.3879228607080172,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26065074465180504,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -18.198504122857756,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "arc_challenge": 1.0
+  }
+}

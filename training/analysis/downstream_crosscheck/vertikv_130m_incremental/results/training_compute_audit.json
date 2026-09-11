@@ -1,0 +1,34 @@
+{
+  "status": "CORRECTED",
+  "baseline_130m": {
+    "contract": "/root/marin/training/recipes/OFFICIAL_1X_CONTRACTS.json",
+    "steps": 5120,
+    "global_batch_sequences": 128,
+    "sequence_length": 4096,
+    "training_tokens": 2684354560,
+    "core_parameters": 134217728,
+    "source_plot_compute_pflop_days": 0.04758
+  },
+  "vertikv_130m": {
+    "contract": "/root/marin/training/recipes/VERTIKV_OURS_MARIN_CONTRACT.json",
+    "steps": 5120,
+    "global_batch_sequences": 128,
+    "sequence_length": 4096,
+    "training_tokens": 2684354560,
+    "added_parameters": 525376,
+    "parameter_increase_fraction": 0.003914356231689453
+  },
+  "rejected_coordinate": {
+    "compute_pflop_days": 0.06386,
+    "relative_to_baseline_fraction": 0.34216057166876856,
+    "error": "The baseline was incorrectly treated as a 2B-token run even though its contract uses the same 2,684,354,560-token budget as VertiKV."
+  },
+  "corrected_coordinate": {
+    "method": "source plot baseline coordinate scaled only by the core-plus-added parameter ratio at identical token count",
+    "formula": "0.04758 * (134217728 + 525376) / 134217728",
+    "compute_pflop_days": 0.047766245069503784,
+    "absolute_increase_pflop_days": 0.00018624506950378416,
+    "relative_increase_fraction": 0.003914356231689453
+  },
+  "scope_note": "This is a reproducible parameter-token proxy tied to the supplied plot coordinate. It is not a profiler measurement of elementwise gate/state operations or wall-clock hardware utilization."
+}

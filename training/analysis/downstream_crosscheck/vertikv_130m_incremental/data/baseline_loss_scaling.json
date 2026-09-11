@@ -1,0 +1,10 @@
+{
+  "reconstruction_fit": {"coefficient": 3.023, "exponent": -0.050},
+  "official_fit": {"coefficient": 3.024, "exponent": -0.051},
+  "reconstruction_points": [
+    {"scale_millions": 130, "compute_pflop_days": 0.04758, "paloma_c4_en_loss": 3.5202, "minus_official_loss": -0.0088},
+    {"scale_millions": 300, "compute_pflop_days": 0.22650, "paloma_c4_en_loss": 3.2560, "minus_official_loss": -0.0080},
+    {"scale_millions": 520, "compute_pflop_days": 0.56879, "paloma_c4_en_loss": 3.1095, "minus_official_loss": -0.0005}
+  ],
+  "official_holdout": {"scale_label": "1.2B", "compute_pflop_days": 2.55, "paloma_c4_en_loss": 2.904}
+}

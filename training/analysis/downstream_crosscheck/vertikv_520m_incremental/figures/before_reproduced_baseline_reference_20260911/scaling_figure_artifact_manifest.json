@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-09-11T02:10:12.509136+00:00",
+  "script": "/root/marin/training/analysis/vertikv_scaling_audit/rebuild_scaling.py",
+  "script_sha256": "f4273a9cbec430e8a4b07ba627cc63dfdb48a2997b73ab1ef65a04ab157a1954",
+  "input_manifest_sha256": "df7b658f7fe2e015a44a9232687a250f91e1fb6761494467b7793e8bb2a6ec16",
+  "audit_sha256": "c8a220f402e052555244839fc919b99e2ab1dd57fb5d7c597a73150fcd5f354b",
+  "files": {
+    "03_loss_scaling_plus_candidate.png": {
+      "sha256": "bdfc6e4f80d482ef74bf13f44b6cf7479a62efd4494aef20c356896904fecae4",
+      "bytes": 282642
+    },
+    "03_loss_scaling_plus_candidate.pdf": {
+      "sha256": "6afaeb3c4a8e91cc03b53a25063318c4e01f690c8f55b80df4ce308d1ce919c0",
+      "bytes": 29505
+    },
+    "03_legacy_axis_fitted.png": {
+      "sha256": "2b9b8acca08ee08dd61f423db6fa57b6810d5def624a6f7e19f8b0af37dfd425",
+      "bytes": 276808
+    },
+    "03_legacy_axis_fitted.pdf": {
+      "sha256": "b5eef1e3ef74b8e3f9933b1eb94d86fe68f9088666fe53105168f735d16833a8",
+      "bytes": 28462
+    },
+    "05_olmo_paper_scaling_refit.png": {
+      "sha256": "694e96b63952b901b5ae3291668c38845982b86cd2166d10d0defd08522834e6",
+      "bytes": 249045
+    },
+    "05_olmo_paper_scaling_refit.pdf": {
+      "sha256": "4f1b76cee2081d3e1ca927558be91de3c4b3eb152388c92a6f245b5b4ee88cc3",
+      "bytes": 27727
+    },
+    "06_marin_olmo_diagnostics.png": {
+      "sha256": "dd764fb90915b86a7b2d12bfeaf55ecdf25abc199a322b6a8450fe0df3add555",
+      "bytes": 148821
+    },
+    "06_marin_olmo_diagnostics.pdf": {
+      "sha256": "b1229fa64cc6164348021b14bb870409ceb28e551e364897f1bbd4ed9d59f938",
+      "bytes": 24116
+    },
+    "07_sampling_budget_diagnostics.png": {
+      "sha256": "dd190c3b29bbc4b7eb9ca0984b141117cfc81ae6107739fda87eeb1dd1687c85",
+      "bytes": 156954
+    },
+    "07_sampling_budget_diagnostics.pdf": {
+      "sha256": "18b6baad9672919997c268bf1ecc3f34436f4093a07a19270dbf858b9c9cd21e",
+      "bytes": 21176
+    }
+  }
+}

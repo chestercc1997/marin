@@ -1,0 +1,124 @@
+{
+  "results": {
+    "openbookqa": {
+      "alias": "openbookqa",
+      "acc,none": 0.192,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.29,
+      "acc_norm_stderr,none": "N/A",
+      "bpb,none": 1.915253552176046,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -20.09891547203064,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -6.589354842034858,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26450153575260715,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.4692621380648843,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "openbookqa": []
+  },
+  "configs": {
+    "openbookqa": {
+      "task": "openbookqa",
+      "dataset_path": "openbookqa",
+      "dataset_name": "main",
+      "training_split": "train",
+      "validation_split": "validation",
+      "test_split": "test",
+      "doc_to_text": "question_stem",
+      "doc_to_target": "{{choices.label.index(answerKey.lstrip())}}",
+      "doc_to_choice": "{{choices.text}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "question_stem",
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "openbookqa": 1.0
+  },
+  "n-shot": {
+    "openbookqa": 0
+  },
+  "higher_is_better": {
+    "openbookqa": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "openbookqa": {
+      "original": 500,
+      "effective": 500
+    }
+  },
+  "averages": {
+    "macro_avg_acc,none": 0.192,
+    "micro_avg_acc,none": 0.192,
+    "macro_avg_bpb,none": 1.915253552176046,
+    "micro_avg_bpb,none": 1.915253552176046,
+    "macro_avg_choice_prob_norm,none": 0.26450153575260715,
+    "micro_avg_choice_prob_norm,none": 0.26450153575260715,
+    "macro_avg_logprob,none": -20.09891547203064,
+    "micro_avg_logprob,none": -20.09891547203064,
+    "macro_avg_choice_logprob,none": -6.589354842034858,
+    "micro_avg_choice_logprob,none": -6.589354842034858,
+    "macro_avg_choice_logprob_norm,none": -1.4692621380648843,
+    "micro_avg_choice_logprob_norm,none": -1.4692621380648843,
+    "macro_avg_acc_norm,none": 0.29,
+    "micro_avg_acc_norm,none": 0.29
+  }
+}

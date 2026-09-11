@@ -1,0 +1,470 @@
+{
+  "results": {
+    "arithmetic_1dc": {
+      "alias": "arithmetic_1dc",
+      "acc,none": 0.03,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2da": {
+      "alias": "arithmetic_2da",
+      "acc,none": 0.007,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2dm": {
+      "alias": "arithmetic_2dm",
+      "acc,none": 0.0225,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2ds": {
+      "alias": "arithmetic_2ds",
+      "acc,none": 0.0125,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_3da": {
+      "alias": "arithmetic_3da",
+      "acc,none": 0.001,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_3ds": {
+      "alias": "arithmetic_3ds",
+      "acc,none": 0.0005,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_4da": {
+      "alias": "arithmetic_4da",
+      "acc,none": 0.0005,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_4ds": {
+      "alias": "arithmetic_4ds",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_5da": {
+      "alias": "arithmetic_5da",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_5ds": {
+      "alias": "arithmetic_5ds",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "arithmetic_2ds": [],
+    "arithmetic_3ds": [],
+    "arithmetic_4da": [],
+    "arithmetic_5ds": [],
+    "arithmetic_4ds": [],
+    "arithmetic_2da": [],
+    "arithmetic_5da": [],
+    "arithmetic_3da": [],
+    "arithmetic_1dc": [],
+    "arithmetic_2dm": []
+  },
+  "configs": {
+    "arithmetic_1dc": {
+      "task": "arithmetic_1dc",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_1dc",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2da": {
+      "task": "arithmetic_2da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2dm": {
+      "task": "arithmetic_2dm",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2dm",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2ds": {
+      "task": "arithmetic_2ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_3da": {
+      "task": "arithmetic_3da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_3da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_3ds": {
+      "task": "arithmetic_3ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_3ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_4da": {
+      "task": "arithmetic_4da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_4da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_4ds": {
+      "task": "arithmetic_4ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_4ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_5da": {
+      "task": "arithmetic_5da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_5da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_5ds": {
+      "task": "arithmetic_5ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_5ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "arithmetic_1dc": 1.0,
+    "arithmetic_2da": 1.0,
+    "arithmetic_2dm": 1.0,
+    "arithmetic_2ds": 1.0,
+    "arithmetic_3da": 1.0,
+    "arithmetic_3ds": 1.0,
+    "arithmetic_4da": 1.0,
+    "arithmetic_4ds": 1.0,
+    "arithmetic_5da": 1.0,
+    "arithmetic_5ds": 1.0
+  },
+  "n-shot": {
+    "arithmetic_1dc": null,
+    "arithmetic_2da": null,
+    "arithmetic_2dm": null,
+    "arithmetic_2ds": null,
+    "arithmetic_3da": null,
+    "arithmetic_3ds": null,
+    "arithmetic_4da": null,
+    "arithmetic_4ds": null,
+    "arithmetic_5da": null,
+    "arithmetic_5ds": null
+  },
+  "higher_is_better": {
+    "arithmetic_1dc": {
+      "acc": true
+    },
+    "arithmetic_2da": {
+      "acc": true
+    },
+    "arithmetic_2dm": {
+      "acc": true
+    },
+    "arithmetic_2ds": {
+      "acc": true
+    },
+    "arithmetic_3da": {
+      "acc": true
+    },
+    "arithmetic_3ds": {
+      "acc": true
+    },
+    "arithmetic_4da": {
+      "acc": true
+    },
+    "arithmetic_4ds": {
+      "acc": true
+    },
+    "arithmetic_5da": {
+      "acc": true
+    },
+    "arithmetic_5ds": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "arithmetic_2dm": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_1dc": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_3da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_5da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_2da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_4ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_5ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_4da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_3ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_2ds": {
+      "original": 2000,
+      "effective": 2000
+    }
+  },
+  "averages": {
+    "macro_avg_acc,none": 0.0073999999999999995,
+    "micro_avg_acc,none": 0.0074
+  }
+}

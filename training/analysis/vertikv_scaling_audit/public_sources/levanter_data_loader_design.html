@@ -1,0 +1,1551 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../Levanter-1.0-Release/">
+      
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.23">
+    
+    
+      
+        <title>Data Loader Design - Levanter</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.84d31ad4.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../css/mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../../css/custom.css">
+    
+      <link rel="stylesheet" href="../../css/friendly.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  <script async type="text/javascript" src="/_/static/javascript/readthedocs-addons.js"></script><meta name="readthedocs-project-slug" content="levanter" /><meta name="readthedocs-version-slug" content="latest" /><meta name="readthedocs-resolver-filename" content="/design/Data-Loader-Design/" /><meta name="readthedocs-http-status" content="200" /></head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#data-loader-design" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Levanter" class="md-header__button md-logo" aria-label="Levanter" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Levanter
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Data Loader Design
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/stanford-crfm/levanter/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Levanter" class="md-nav__button md-logo" aria-label="Levanter" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Levanter
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/stanford-crfm/levanter/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Installation and Setup
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Installation and Setup
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Installation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Getting-Started-TPU-VM/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Getting Started on TPU VMs
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Getting-Started-GPU/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Getting Started on GPU
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    User Guide
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            User Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Getting-Started-Training/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Getting Started
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Training-On-Your-Data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Training on Your Own Data
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Performance-Guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Performance Guide
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/Training-Data-Guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    How to Use Dataset Formats in Levanter
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/Direct-Cache-Construction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Direct Cache Construction
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/Training-On-Audio-Data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Training on Audio Data
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Tutorials
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Tutorials
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Fine-Tuning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Custom Fine-Tuning: Alpaca
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../LoRA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    LoRA: GSM8K on Llama-2 7b
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../tutorials/Fine-Tuning-Semantic-Parsing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Fine-Tuning for Semantic Parsing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Hardware-Agnostic-Training/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Switching Hardware Mid-Training Run
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Reference
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Reference
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/Configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    In-Depth Configuration
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/Data-Formats/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Dataset Format Reference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/Trackers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Trackers and Metrics
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Developer Guide
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            Developer Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dev/Port-Models/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Porting Models to Levanter
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../dev/GPU-Docker-Dev/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Developing Inside a GPU Docker Container
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    FAQ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Other
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Other
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Levanter-1.0-Release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Release Announcement
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Data Loader Design
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Data Loader Design
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Context
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#goals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Goals
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cache-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Design
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cache Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#terminology" class="md-nav__link">
+    <span class="md-ellipsis">
+      Terminology
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Structure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-construction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Construction
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datasets-and-the-data-loader" class="md-nav__link">
+    <span class="md-ellipsis">
+      Datasets and the Data Loader
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Datasets and the Data Loader">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#levanterdatapermutationdataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.PermutationDataset
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#levanterdataerashufflingdataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.EraShufflingDataset
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#levanterdatamixturedataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.MixtureDataset
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Performance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reading-from-the-cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reading from the Cache
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#writing-to-the-cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      Writing to the Cache
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Context
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#goals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Goals
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cache-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Design
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cache Design">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#terminology" class="md-nav__link">
+    <span class="md-ellipsis">
+      Terminology
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Structure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cache-construction" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cache Construction
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datasets-and-the-data-loader" class="md-nav__link">
+    <span class="md-ellipsis">
+      Datasets and the Data Loader
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Datasets and the Data Loader">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#levanterdatapermutationdataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.PermutationDataset
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#levanterdataerashufflingdataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.EraShufflingDataset
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#levanterdatamixturedataset" class="md-nav__link">
+    <span class="md-ellipsis">
+      levanter.data.MixtureDataset
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Performance">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#reading-from-the-cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reading from the Cache
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#writing-to-the-cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      Writing to the Cache
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="data-loader-design">Data Loader Design<a class="headerlink" href="#data-loader-design" title="Permanent link">¤</a></h1>
+<h2 id="context">Context<a class="headerlink" href="#context" title="Permanent link">¤</a></h2>
+<p>Levanter, like any LM training framework, needs to read (usually text) data to feed it to the model. This
+process involves reading lots of raw text, tokenizing it, and splitting it up into model-sized chunks.
+Unlike many other ML workloads, the mapping from raw data to model-sized chunks is not 1:1, but in general
+many-to-many. This is because we typically take a moving window of tokens from a list of documents.</p>
+<p>Levanter is designed to be completely deterministic, meaning that if you run the same code on the same data on
+the same hardware, you should get the same results. This is important for debugging and for reproducibility.
+In order to guarantee determinism, our data loading pipeline must be deterministic as well.
+Moreover, to the extent possible, we want deterministic batch order even if the number of machines changes.</p>
+<p>Data is usually stored in compressed shards, each morally equivalent to an iterator over a list of documents.
+In particular, we don't usually have random access. This implies that we need to produce a cache of processed
+documents that does allow for random access. Random access is important for resuming training quickly,
+as well as for shuffling.</p>
+<p>Early on in Levanter's development, we made the decision to support "quick start" training, where we can start
+training while we are still building the cache. This is helpful when iterating on the data pipeline
+and removes a step from the training process. This implies that we need to support simultaneous reading and writing
+of the cache.</p>
+<p>Levanter also wants to support dynamic mixtures of data, where we reweight different datasets on the fly. To do so,
+we need separate caches for each dataset.</p>
+<p>In practice, even for the relatively "small" examples one has in LM training (compared to vision, for example),
+we also want to do sharded loading.</p>
+<h2 id="goals">Goals<a class="headerlink" href="#goals" title="Permanent link">¤</a></h2>
+<p>To summarize:</p>
+<ul>
+<li><strong>Deterministic batches</strong>: For any cluster size during training, we want the same batches to be
+  generated in the same order.</li>
+<li><strong>Instant Resume</strong>: We want training to be able to resume training quickly, without losing too much progress.</li>
+<li><strong>Quick Start</strong>: Unless it is logically impossible (e.g. for shuffling), we want to be able to start training
+  while we are still building the cache.</li>
+<li><strong>Random Access</strong>: We want to be able to jump around the dataset, for shuffling and for resuming.</li>
+</ul>
+<h2 id="cache-design">Cache Design<a class="headerlink" href="#cache-design" title="Permanent link">¤</a></h2>
+<h3 id="terminology">Terminology<a class="headerlink" href="#terminology" title="Permanent link">¤</a></h3>
+<ul>
+<li><strong>Document</strong>: A document is a single datum that is fed into the model. Documents are typically tokenized and
+  preprocessed. For LM training, a document is just a string, but for other tasks, it might be more complex. For example,
+  there might be a "prompt" and a "response".</li>
+<li><strong>Shard</strong>: A shard is a list of <em>raw</em> documents that not been tokenized/preprocessed.</li>
+<li><strong>Cache</strong>: A cache is a list of <em>processed</em> documents that have been tokenized/preprocessed. These are stored as
+a group of <a href="https://google.github.io/tensorstore/">TensorStore</a> arrays structured to behave like a column store. These
+arrays are stored as Zarray arrays, typically compressed.</li>
+<li><strong>Reader</strong>: A reader is a process that reads from the cache. Typically, there is one reader per machine.</li>
+<li><strong>Writer</strong>: A writer is a process that writes to the cache. Typically, there is one writer per <em>cache</em>.</li>
+<li><strong>Global ordering</strong>: Each document in a cache is assigned a global index. This index is deterministic, but
+a bit hard to compute a priori.</li>
+<li><strong>Processor</strong> or <strong>Tokenizer</strong>: A function that takes a batch of raw documents and returns a batch of processed documents.</li>
+<li><strong>Example</strong>: A single datum that is fed into the model. Examples are typically composed of fragments of documents.
+  For example, we might take a moving window of tokens from the concatenation of a list of preprocessed documents.</li>
+<li><strong>Ledger</strong>: A ledger is a list of metadata about the cache. This includes the number of documents in each shard
+as well as some information to make it less likely that you accidentally reuse a cache.</li>
+</ul>
+<h3 id="cache-structure">Cache Structure<a class="headerlink" href="#cache-structure" title="Permanent link">¤</a></h3>
+<p>A cache is a <a href="https://jax.readthedocs.io/en/latest/pytrees.html">PyTree</a> of [levanter.store.JaggedArrayStore][]s, each
+representing a different field of the processed documents. Each JaggedArray is a group of either two or three arrays:</p>
+<ul>
+<li><strong>Data</strong>: The actual data, stored as a Zarray array. All the "tokens" for a given field for all documents are stored in a single flat array.</li>
+<li><strong>Offsets</strong>: The offsets into the data array for each document. This is a 1-D array of length N+1, where N is the number of documents.</li>
+<li><strong>Shape</strong> (optional): The shape of the data for each document. This is only present for fields that are not 1-D.</li>
+</ul>
+<p>For tokenized documents, a cache looks like this:</p>
+<div class="highlight"><pre><span></span><code>cache
+├── train
+│   ├── input_ids
+│   │   ├── data
+│   │   │   ├── c
+│   │   │   │   └── 0
+│   │   │   └── zarr.json
+│   │   └── offsets
+│   │       ├── c
+│   │       │   └── 0
+│   │       └── zarr.json
+│   ├── shard_ledger.json
+</code></pre></div>
+<p>(Typically there's a lot more files in the <code>c</code> directories, but I've omitted them for brevity.)</p>
+<p>The stuff under <code>input_ids/data</code> is the actual data, and the stuff under <code>input_ids/offsets</code> is the offsets.</p>
+<p>In code, this is modeled in [levanter.store.TreeStore][].</p>
+<h3 id="cache-construction">Cache Construction<a class="headerlink" href="#cache-construction" title="Permanent link">¤</a></h3>
+<p>We use Ray to handle the construction of the cache. There are 4 types of processes/actors that we create using Ray:</p>
+<ul>
+<li><code>_TreeStoreCacheBuilder</code>: This actor is responsible for building the cache. It forks off actors for reading
+  shards and processing documents. It acts as a callback for these processes.</li>
+<li><code>_OrderedCacheWriter</code>: This actor is responsible for writing to the cache. It is responsible for writing the
+  processed documents to the cache in the correct order.</li>
+<li><code>WorkQueueDispatcherActor</code>: This actor is responsible for reading batches of documents from a group of shards. It dispatches
+  documents to a group of processors, which are responsible for processing the documents.</li>
+<li><code>_BatchProcessorQueue</code>: This actor is responsible for managing the queue of batches of documents to be processed. It
+  actually calls the processors to process the documents and then forwards the results to the writer.</li>
+</ul>
+<p>The basic flow is that the builder forks off a bunch of <code>WorkQueueDispatcherActor</code>s, which read from the shards and
+dispatch the documents to the processors. The processors process the documents and send the results to the writer,
+which writes them to the cache.</p>
+<p>The writer is responsible for writing the documents to the cache in the correct order. In particular, fix a batch
+size B. The writer writes the documents in batches of size B, round-robin from the shards. Once a shard is exhausted,
+it is removed from the list of shards.</p>
+<p>The writer maintains a "ledger" of the cache, which has the number of documents processed in each shard, as well as
+whether or not the shard is done. This ledger is used for resuming cache construction.</p>
+<h2 id="datasets-and-the-data-loader">Datasets and the Data Loader<a class="headerlink" href="#datasets-and-the-data-loader" title="Permanent link">¤</a></h2>
+<p>Along with the cache, we introduce interfaces and classes for working with the cache. The main classes are:</p>
+<ul>
+<li>[levanter.data.AsyncDataset][]: This is the base class for all datasets. The main method it exposes is
+  <code>get_batch(indices: Sequence[int])</code> which (asynchronously) returns a batch of documents for the given indices.</li>
+<li>[levanter.data.DataLoader][]: This is a class that wraps a dataset and provides an iterator over the dataset. It prefetches
+  the parts of batches that each machine needs. It has an iterator and supports "seeking" to a particular batch.</li>
+<li>[levanter.store.TreeCache][]: This is an AsyncDataest that wraps a cache and exposes a <code>get_batch</code> method that returns
+  a batch of documents for the given indices.</li>
+<li>[levanter.data.text.TokenSeqDataset][]: This is an async dataset that does the chunking of documents into examples. It
+  takes a cache and a <code>max_seq_len</code> and returns examples of length <code>max_seq_len</code>.</li>
+<li><a class="autorefs autorefs-internal" href="#levanterdatapermutationdataset">levanter.data.PermutationDataset</a>: This is a dataset that permutes the indices of another dataset. It is used for shuffling.</li>
+<li><a class="autorefs autorefs-internal" href="#levanterdataerashufflingdataset">levanter.data.EraShufflingDataset</a>: This is a dataset that emulates the behavior of a shuffle buffer, while
+  still support random access. It is used for shuffling while still building the cache.</li>
+<li><a class="autorefs autorefs-internal" href="#levanterdatamixturedataset">levanter.data.MixtureDataset</a>: This is a dataset that mixes together multiple datasets with different weights.</li>
+</ul>
+<h3 id="levanterdatapermutationdataset"><a class="autorefs autorefs-internal" href="#levanterdatapermutationdataset">levanter.data.PermutationDataset</a><a class="headerlink" href="#levanterdatapermutationdataset" title="Permanent link">¤</a></h3>
+<p>The PermutationDataset is a dataset that permutes the indices of another dataset. It is backed by a pseudo-random
+permutation (PRP). PRPs give you random access to a permutation with O(1) time and memory.</p>
+<h3 id="levanterdataerashufflingdataset"><a class="autorefs autorefs-internal" href="#levanterdataerashufflingdataset">levanter.data.EraShufflingDataset</a><a class="headerlink" href="#levanterdataerashufflingdataset" title="Permanent link">¤</a></h3>
+<p>The EraShufflingDataset is a dataset that emulates the behavior of a shuffle buffer, while still supporting random access.
+It works by defining an "era" length, which is the number of samples that are shuffled together. After an era is exhausted,
+the dataset shuffles the next era.</p>
+<h3 id="levanterdatamixturedataset"><a class="autorefs autorefs-internal" href="#levanterdatamixturedataset">levanter.data.MixtureDataset</a><a class="headerlink" href="#levanterdatamixturedataset" title="Permanent link">¤</a></h3>
+<p>We implement "stable mixtures" where the number of samples from each domain for each batch is fixed. This acts
+as a kind of variance reduction, while also enabling random access and sampling without replacement.</p>
+<p>Note: I believe it's impossible to sample without replacement and have random access with sampled batches.
+This is because for each item <code>i</code>, you sample a domain <code>d_i</code>, but you can't know which indices in the domain have
+been sampled. With replacement is easy so long as you know how big each domain is ahead of time, which means
+you can't do streaming.</p>
+<h2 id="performance">Performance<a class="headerlink" href="#performance" title="Permanent link">¤</a></h2>
+<h3 id="reading-from-the-cache">Reading from the Cache<a class="headerlink" href="#reading-from-the-cache" title="Permanent link">¤</a></h3>
+<p>TensorStore can sustain high throughput but has pretty terrible latency (when hitting GCS).
+The latency can be on the order of a second. We mitigate this by prefetching the data in the DataLoader.</p>
+<p>With prefetching we can sustain about a million tokens per second per host, wihch is sufficient.
+In particular, when training a GPT-2 small model on a v3-32, loading is able to keep up with training.
+However, 3/4 of evaluation time is spent blocked on loading data, so we could potentially speed up evaluation.
+(However it's still twice as fast as with the old cache and data loader.)</p>
+<h3 id="writing-to-the-cache">Writing to the Cache<a class="headerlink" href="#writing-to-the-cache" title="Permanent link">¤</a></h3>
+<p>Writes are also slow, but we also batch up the writes, typically writing 8K documents at a time.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy"], "search": "../../assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

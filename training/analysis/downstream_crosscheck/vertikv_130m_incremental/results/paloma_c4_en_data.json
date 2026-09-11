@@ -1,0 +1,19 @@
+{
+  "dataset": "allenai/paloma",
+  "raw_bytes": 2010134,
+  "raw_files": {
+    "val-00000000.jsonl.gz": "5eb4272f8f69dbeefd940d67a345f3f6f2223960d18850ce5c53bb2732997be2",
+    "val-00000001.jsonl.gz": "0e6ffad695c8ec8b3d5aa2db9cd6e930d1c869bb5f6bb3a59cf0f349b37f46a1",
+    "val-00000002.jsonl.gz": "ca36a42debc2725abf40749aaa6235aa6adea0b3e077b0c3b621513a52c66b68",
+    "val-00000003.jsonl.gz": "38ced7267f317cf99d7476256570da58f18969aa725d94e7ba8db88bbee21c2e",
+    "val-00000004.jsonl.gz": "20ca8c2853a8627acf2a19f8260b110c368cb44f9b0b8061f77b772f77a66b66",
+    "val-00000005.jsonl.gz": "cc6697b8cd6b22db1436911d027fd63fbd9fd3bb17daf7a9c58b7cbc6dbcaa0e"
+  },
+  "resolved_commit": "65cd6fc59dba021b21db414fa5e8d7765ffbe5e6",
+  "state": "READY",
+  "subset": "c4_en/val",
+  "tokenized_bytes": 2092667,
+  "tokenized_files": 6,
+  "tokenized_output": "/root/marin/data/tokenized/paloma_65cd6fc/c4_en",
+  "tokenizer": "/root/marin/data/tokenizer/llama3_1_8b"
+}

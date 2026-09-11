@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "audited_at_utc": "2026-08-19T20:04:25Z",
+  "objective_state": "INCOMPLETE_BLOCKED_ON_EXTERNAL_EVIDENCE_AND_AUTHORIZATION",
+  "completion_claim_allowed": false,
+  "requirements": {
+    "local_design_and_launcher_contracts": {
+      "state": "READY_LOCAL_ONLY",
+      "evidence": {
+        "contract_tests": "28/28 passed",
+        "launcher_sha256": "cc05f630a417d7720513e504920b677dde4949c77a88300f782a64e330f6d12d",
+        "test_suite_sha256": "22f8378e033d020213be40cf55c56a38daef0d43fc7741662c16c7309a91f11c"
+      },
+      "does_not_prove": "remote GPU, network, environment, storage, smoke-test, or training readiness"
+    },
+    "fixed_32_gpu_topology": {
+      "state": "PROVISIONAL",
+      "allocation": {
+        "zju-k39": 8,
+        "zju-k42": 8,
+        "zju-k51": 7,
+        "zju-k53": 5,
+        "zju-k180": 4
+      },
+      "example_manifest_state": "EXAMPLE_READY",
+      "example_manifest_canonical_sha256": "980f8af46779fec602e1b6470743811370e35c70042d6a7b665c6c38c5609c78",
+      "blocker": "zju-k180 hostname/private IP/GPU/system/network audit is missing"
+    },
+    "strict_cluster_manifest": {
+      "state": "MISSING",
+      "expected_path": "/root/marin/training/configs/V100_32GPU_CLUSTER.json",
+      "blockers": [
+        "zju-k180 identity/private IP unresolved",
+        "exact common NVIDIA package/runtime version unresolved after five-node apt refresh"
+      ]
+    },
+    "runtime_source_integrity": {
+      "state": "READY_ON_CURRENT_NODE_ONLY",
+      "manifest_sha256": "91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859",
+      "tree_sha256": "1b31c4351f06864cc43686d54afbf1986131a542fc6063be33ccef22c5126626",
+      "file_count": 1380,
+      "total_bytes": 29770320,
+      "missing_remote_evidence": "one complete runtime-tree verification per participating node"
+    },
+    "uniform_nvidia_and_python_environment": {
+      "state": "MISSING_ON_ALL_FIVE_NODES",
+      "missing_status_records": [
+        "provenance/env_status/v100/zju-k39.json",
+        "provenance/env_status/v100/zju-k42.json",
+        "provenance/env_status/v100/zju-k51.json",
+        "provenance/env_status/v100/zju-k53.json",
+        "provenance/env_status/v100/zju-k180.json"
+      ],
+      "mutation_authorized": false
+    },
+    "official_raw_data": {
+      "state": "NOT_READY",
+      "dclm_baseline": "READY_256_OF_256",
+      "proofpile_2": "READY_8_OF_8",
+      "starcoderdata": "NOT_READY_0_OF_12",
+      "blocker": "owner must accept gated terms and supply HF_TOKEN interactively"
+    },
+    "native_tokenized_cache": {
+      "state": "ERROR_NOT_MATERIALIZED",
+      "training_data_gate": "BLOCKED_OFFICIAL_1P2B_SUBSET_INPUTS",
+      "strict_training_allowed": false,
+      "blocking_components": [
+        "starcoderdata_raw",
+        "native_tokenized_mixture"
+      ]
+    },
+    "v100_attention_selection": {
+      "state": "MISSING",
+      "expected_path": "/root/marin/provenance/v100/V100_ATTENTION_BENCHMARK.json",
+      "required_evidence": "one idle K39 V100 forward/backward benchmark of vanilla and JAX Flash blocks 256/512/1024"
+    },
+    "private_network": {
+      "state": "MISSING_0_OF_8",
+      "required": "K39 to each of K42/K51/K53/K180, forward and reverse, receiver >=20 Gbit/s and median RTT <=2 ms",
+      "collective_floor": "multi-GPU conservative ring bus bandwidth >=8 Gbit/s"
+    },
+    "shared_checkpoint_storage": {
+      "state": "MISSING",
+      "expected_mount": "/mnt/marin-checkpoints",
+      "current_observation": "CHECKPOINT_MOUNT_NOT_READY",
+      "mutation_authorized": false
+    },
+    "staged_acceptance": {
+      "state": "MISSING",
+      "nontraining_provenance_records": 0,
+      "checkpoint_metadata_records": 0,
+      "required_chain": "preflight/collective/checkpoint_io then 1->8->2->16->32 GPU smoke10/smoke100"
+    },
+    "full_130m_32gpu_training": {
+      "state": "NOT_STARTED",
+      "required_world_size": 32,
+      "global_batch_sequences": 128,
+      "total_steps": 5120,
+      "final_human_confirmation_required": true
+    }
+  },
+  "active_external_blockers": [
+    "trusted bounded zju-k180 read-only audit output has not been provided",
+    "StarCoderData gated terms/token/download action has not been completed",
+    "driver/environment/NFS mutations require explicit phase approvals after audits resolve"
+  ],
+  "safety_observations": {
+    "remote_attempts_in_this_audit": 0,
+    "infrastructure_mutations_in_this_audit": 0,
+    "tmux_download_session": "MISSING",
+    "active_download_or_training_process": false
+  }
+}

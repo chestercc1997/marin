@@ -1,0 +1,33 @@
+{
+  "authorized_at_utc": "2026-09-01T10:23:10Z",
+  "authorized_by": "user",
+  "request": "extend the completed VertiKV 130M and 300M Marin-baseline experiments to the official 520M scale, train continuously in tmux, and automatically recover from node disconnects and incomplete checkpoints",
+  "scope": {
+    "architectures": [
+      "vertikv_ours"
+    ],
+    "models": [
+      "130m",
+      "300m",
+      "520m"
+    ],
+    "gpu_count": 32,
+    "node_gpu_allocation": {
+      "zju-k39": 8,
+      "zju-k42": 8,
+      "zju-k51": 8,
+      "zju-k53": 8
+    },
+    "execution": "strict staged Ray/JAX/NCCL training on the fixed four-node topology; long-running stages and evaluations must be supervised by tmux with automatic process restart, incomplete-checkpoint quarantine, and resume from the latest valid checkpoint",
+    "required_outputs": [
+      "paper-to-code method contract",
+      "130M, 300M, and 520M complete checkpoints",
+      "checkpoint resume evidence",
+      "downstream task metrics",
+      "reproducible scripts and Markdown runbook"
+    ]
+  },
+  "full_run_requires_explicit_launcher_confirmation": true,
+  "model_evaluation_authorized": true,
+  "training_authorized": true
+}

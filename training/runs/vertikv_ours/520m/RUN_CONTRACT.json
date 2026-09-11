@@ -1,0 +1,308 @@
+{
+  "architecture": "vertikv_ours",
+  "attention_backend": "vanilla",
+  "backbone_frozen": false,
+  "backbone_peak_learning_rate": 0.004,
+  "baseline_checkpoint_path": "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_520m_1",
+  "baseline_checkpoint_repo": "OptimizerStudy/adamw_520m_1",
+  "baseline_checkpoint_revision": "65e935eb6521740a7b718f4df2200b754cbe5943",
+  "baseline_checkpoint_weights_sha256": "b21fcafb8f3925d9fc4f511f44aa22344ee2224bf3d55d7630cd4dd4a2668b0b",
+  "checkpoint_commit_mode": "completed_update_number_and_wait_after_hook",
+  "checkpoint_every_steps": 500,
+  "checkpoint_keep_every_steps": 500,
+  "checkpoint_save_interval_minutes": null,
+  "direct_32gpu": true,
+  "effective_optimizer_warmup_steps": 1000,
+  "execution_steps": 10240,
+  "flash_block_size": null,
+  "gate_hashes": {
+    "attention_benchmark_sha256": "cdf7c6ceea4861b5ea91433ea30cb2e3bb7c1f634482be3b2b9f8776b3f3fc22",
+    "attention_effective_backend": "vanilla",
+    "attention_selected_backend": "vanilla",
+    "authorization_sha256": "ba0c54e9fa3567c373686fb5063642329d4e9065a5c3beffe28ff381d6fcb2c7",
+    "baseline_checkpoint": {
+      "config_sha256": "00e173055a60591d06cff6185f4e8385207078e9af36e5f9ed735e401cf222c2",
+      "path": "/mnt/marin-checkpoints/baselines/OptimizerStudy/adamw_520m_1",
+      "repo": "OptimizerStudy/adamw_520m_1",
+      "revision": "65e935eb6521740a7b718f4df2200b754cbe5943",
+      "weights_sha256": "b21fcafb8f3925d9fc4f511f44aa22344ee2224bf3d55d7630cd4dd4a2668b0b",
+      "weights_size_bytes": 3198456520
+    },
+    "contract_sha256": "50872f4cbfe97a9ac2c221eaa9d8444b030be8a90ec1ef0b7c798c8b4d2d93db",
+    "data_gate_sha256": "0da1965dbe15e71e9f0ba7ab2b09e476e96857b2da58c8d6d344e5aad87fb4ff",
+    "runtime_contract_sha256": "8c3f8906af770b2bb8c43e9f33453b2edfd5d8712cf7399fc63fa31e3b51c305",
+    "runtime_tree_file_count": 1380,
+    "runtime_tree_manifest_sha256": "91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859",
+    "runtime_tree_sha256": "1b31c4351f06864cc43686d54afbf1986131a542fc6063be33ccef22c5126626",
+    "runtime_tree_total_bytes": 29770320,
+    "tokenization_sha256": "57843a795cf819597cf6fcb40d293fe6504bc2e71467a55a55c9a32b92bbe411",
+    "tokenized_file_count": 2024,
+    "tokenized_manifest_sha256": "f1a9803a25d6eb245a867184cbcf504ab4be4280d43e46856ccea4b6921aa691",
+    "tokenized_replica_status_sha256": "9de22e4229eeb276ba564dbfd4d022437182dcb0f2ff65a7da42466571920936",
+    "tokenized_total_bytes": 152429746282,
+    "vertikv_method_contract_sha256": "ba05d9c2b95f9fd86779b27ca82fd58249656b36a4aa7241f0c2e2052713d3a0",
+    "vertikv_source_sha256": {
+      "vertikv_marin/__init__.py": "fbbb2a2bb9d76f7da47fdbcf6083b92daf502720b1ca511fb8a7a4e5e1ab396e",
+      "vertikv_marin/model.py": "a75b18b36619f993975bd9009ddfe59d230008c6442e7035b806797c078de573",
+      "vertikv_marin/optimizer.py": "f42d77c80d691dd56168785660fd8326757997d21d8f9d7010efdee2d687a80c"
+    }
+  },
+  "gate_projection_lr_multiplier": 1.0,
+  "gate_projection_peak_learning_rate": 0.004,
+  "global_batch_sequences": 256,
+  "gradient_accumulation_steps": 8,
+  "gpu_allocator": "cuda_async",
+  "initialization": "random_from_marin_baseline_model_config",
+  "manifest_sha256": "c6c426d5f6acdefc71f8dc87f8ecacb9ce8cf423a96b2c65f9e1ab6e5857fc02",
+  "method": "VertiKV paper Ours (user method E)",
+  "model": "520m",
+  "official_optimizer_warmup_steps": 1000,
+  "optimizer_reference_peak_learning_rate": 0.004,
+  "optimizer_schedule_steps": 10240,
+  "optimizer_schedule_train_steps": 10240,
+  "parallelism": {
+    "data": 32,
+    "fsdp": null,
+    "tensor": 1
+  },
+  "per_device_parallelism": 1,
+  "precision": "bf16",
+  "rank_map": [
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 0,
+      "global_rank": 0,
+      "private_ip": "192.0.2.10",
+      "rank": 0
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 1,
+      "global_rank": 1,
+      "private_ip": "192.0.2.10",
+      "rank": 1
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 2,
+      "global_rank": 2,
+      "private_ip": "192.0.2.10",
+      "rank": 2
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 3,
+      "global_rank": 3,
+      "private_ip": "192.0.2.10",
+      "rank": 3
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 4,
+      "global_rank": 4,
+      "private_ip": "192.0.2.10",
+      "rank": 4
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 5,
+      "global_rank": 5,
+      "private_ip": "192.0.2.10",
+      "rank": 5
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 6,
+      "global_rank": 6,
+      "private_ip": "192.0.2.10",
+      "rank": 6
+    },
+    {
+      "alias": "zju-k39",
+      "configured_gpu_id": 7,
+      "global_rank": 7,
+      "private_ip": "192.0.2.10",
+      "rank": 7
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 0,
+      "global_rank": 8,
+      "private_ip": "192.0.2.11",
+      "rank": 8
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 1,
+      "global_rank": 9,
+      "private_ip": "192.0.2.11",
+      "rank": 9
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 2,
+      "global_rank": 10,
+      "private_ip": "192.0.2.11",
+      "rank": 10
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 3,
+      "global_rank": 11,
+      "private_ip": "192.0.2.11",
+      "rank": 11
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 4,
+      "global_rank": 12,
+      "private_ip": "192.0.2.11",
+      "rank": 12
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 5,
+      "global_rank": 13,
+      "private_ip": "192.0.2.11",
+      "rank": 13
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 6,
+      "global_rank": 14,
+      "private_ip": "192.0.2.11",
+      "rank": 14
+    },
+    {
+      "alias": "zju-k42",
+      "configured_gpu_id": 7,
+      "global_rank": 15,
+      "private_ip": "192.0.2.11",
+      "rank": 15
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 0,
+      "global_rank": 16,
+      "private_ip": "192.0.2.12",
+      "rank": 16
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 1,
+      "global_rank": 17,
+      "private_ip": "192.0.2.12",
+      "rank": 17
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 2,
+      "global_rank": 18,
+      "private_ip": "192.0.2.12",
+      "rank": 18
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 3,
+      "global_rank": 19,
+      "private_ip": "192.0.2.12",
+      "rank": 19
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 4,
+      "global_rank": 20,
+      "private_ip": "192.0.2.12",
+      "rank": 20
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 5,
+      "global_rank": 21,
+      "private_ip": "192.0.2.12",
+      "rank": 21
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 6,
+      "global_rank": 22,
+      "private_ip": "192.0.2.12",
+      "rank": 22
+    },
+    {
+      "alias": "zju-k51",
+      "configured_gpu_id": 7,
+      "global_rank": 23,
+      "private_ip": "192.0.2.12",
+      "rank": 23
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 0,
+      "global_rank": 24,
+      "private_ip": "192.0.2.13",
+      "rank": 24
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 1,
+      "global_rank": 25,
+      "private_ip": "192.0.2.13",
+      "rank": 25
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 2,
+      "global_rank": 26,
+      "private_ip": "192.0.2.13",
+      "rank": 26
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 3,
+      "global_rank": 27,
+      "private_ip": "192.0.2.13",
+      "rank": 27
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 4,
+      "global_rank": 28,
+      "private_ip": "192.0.2.13",
+      "rank": 28
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 5,
+      "global_rank": 29,
+      "private_ip": "192.0.2.13",
+      "rank": 29
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 6,
+      "global_rank": 30,
+      "private_ip": "192.0.2.13",
+      "rank": 30
+    },
+    {
+      "alias": "zju-k53",
+      "configured_gpu_id": 7,
+      "global_rank": 31,
+      "private_ip": "192.0.2.13",
+      "rank": 31
+    }
+  ],
+  "retention_logit_lr_multiplier": 1.0,
+  "retention_logit_peak_learning_rate": 0.004,
+  "run_id": "vertikv-ours-520m-v100-all-32gpu-full",
+  "schema_version": 1,
+  "scope": "all-32gpu",
+  "smoke_loss_final_limit": 12.0,
+  "smoke_loss_hard_limit": 20.0,
+  "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "stage": "full",
+  "steps": 10240,
+  "trainable_parameter_scope": "all_model_parameters",
+  "world_size": 32
+}

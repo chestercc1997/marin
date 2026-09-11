@@ -1,0 +1,50 @@
+{
+  "state": "COMPLETE",
+  "completed_at_utc": "2026-09-10T09:54:04.367635+00:00",
+  "checkpoint": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240",
+  "paper_families": [
+    "piqa",
+    "hellaswag",
+    "winogrande",
+    "openbookqa",
+    "sciq",
+    "arc_easy",
+    "commonsense_qa",
+    "social_iqa",
+    "mmlu",
+    "arithmetic"
+  ],
+  "marin_core_tasks": [
+    "marin_agieval_lsat_ar_3shot",
+    "marin_arc_easy_10shot",
+    "marin_arc_challenge_10shot",
+    "marin_boolq_10shot",
+    "marin_commonsense_qa_10shot",
+    "marin_copa_0shot",
+    "marin_hellaswag_0shot",
+    "marin_hellaswag_10shot",
+    "marin_lambada_openai_0shot",
+    "marin_openbookqa_0shot",
+    "marin_piqa_10shot",
+    "marin_wsc273_0shot",
+    "marin_winogrande_0shot"
+  ],
+  "paloma_c4_en_loss": 3.0736887454986572,
+  "compute_pflop_days": 0.5710140735042095,
+  "artifacts_sha256": {
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/01_official_task_scores_plus_candidate.png": "53744386dd6220ec7b6e18e0764fc3f27dcfeb846062039016b2833d862b7d56",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/01_official_task_scores_plus_candidate.pdf": "a4df52c1b11f6aa1bbe170e1dcd57faf00d22a0b88723c397ee8a2b968231284",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/02_score_minus_official_plus_candidate.png": "663b96d58c48e4a464627afd5ef5c77931175e95105f3a03126d952a9352d238",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/02_score_minus_official_plus_candidate.pdf": "1a2ea9a4423beed606f518f6c6856e6f27cf35ae0c6cd207b0fc1ad0952df7f1",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/03_loss_scaling_plus_candidate.png": "6f820322344df816573160a029ac8132b725037c5ff8e175f0ede00494b0e21a",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/03_loss_scaling_plus_candidate.pdf": "06850eda2e0bbf12907eeedddb3fed1f33e553ef82ecb8d51b8f895db1fbcbb5",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/04_downstream_crosscheck_plus_candidate.png": "6672871517d65c538dd5367248d4b93b229e27fb6b7dc73c01af33cbb7a3048e",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/04_downstream_crosscheck_plus_candidate.pdf": "1e2befd1decac2568ff691eb10d468d474e2f80ed2eda60c624d3d35fc25a596",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/candidate_incremental_values.csv": "1c7dc25a3a154c265f78c72f27454fb931a07797bbdf484777c86ac98c0a000c",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/figures/run_metadata.json": "cd89454a7d1626d90709f13866151e89d273371a53cb03d91803aa3816aa5c23",
+    "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/task_scores.csv": "f795fa21f7f91fdeb5a1f853d08e8af3ef0ce738b8d7ae9aa5b7a95ce3ba4d94",
+    "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/summary.json": "dc0131430576f38b1a895ea5599c03bb65655d44b204e5423b841de3b01f0f55",
+    "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/summary.json": "d8d9763a7e86d598d6df05c03e2a44c13fe51e93abf2493bb69195e62832aba0",
+    "/root/marin/training/analysis/downstream_crosscheck/vertikv_520m_incremental/results/vertikv_520m_paloma_c4_en.json": "ef98024fa04ed8393b4ac73d2cadcef5fe5c4bfe4c351409d49bf3ccbb7bc4e7"
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "source": "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md",
+  "output": "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.html",
+  "script_sha256": "bfe246bc381fe91cd224055a580256ddbba504b326cfca63d192406397f7ea5f",
+  "output_sha256": "f59b16ae07b7c0008b617c341e5099b11bdf1a9abe489e699ea5b2c4dd78d529",
+  "inputs": {
+    "/root/marin/training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md": "d85a749e6a60adeb4d652ed53fdaff1f2d17b78f31be275f0ac84b3acc255ae6",
+    "/root/marin/training/analysis/vertikv_scaling_audit/10_dynamic_conv_fig3_reconstruction.png": "eb489c9bd61f3c6487e263ff320c9192c70f9a1ba2753ff47825363d27fa314c",
+    "/root/marin/training/analysis/vertikv_scaling_audit/09_olmo_domain_slope_diagnostics.png": "ca0fa32963823ee19fd0730fc981babd2ecbc6b3af3c64b372fec8273700bb98",
+    "/root/marin/training/analysis/vertikv_scaling_audit/08_baseline_exponent_reference.png": "43881ab476f9e3112e2e7b96395e045723f0575658af27fc9ed4adbb324eec57",
+    "/root/marin/training/analysis/vertikv_scaling_audit/11_olmo_training_trajectory.png": "27cac4f480d4f369046a1ea6b7512aa536b51651dec5ee01dc8be2f637c9ae47",
+    "/root/marin/training/analysis/vertikv_scaling_audit/03_loss_scaling_plus_candidate.png": "450f2338e36a25f3da83ae25570cc1113f8d0f0fa4ee25f8b486f94e81eabaab",
+    "/root/marin/training/analysis/vertikv_scaling_audit/05_olmo_paper_scaling_refit.png": "1b864367e2582074bdf047daa4fb0dd93ebd6ba6af6ee0332a8e24ecaa5aa3c8",
+    "/root/marin/training/analysis/vertikv_scaling_audit/07_sampling_budget_diagnostics.png": "dd190c3b29bbc4b7eb9ca0984b141117cfc81ae6107739fda87eeb1dd1687c85",
+    "/root/marin/training/analysis/vertikv_scaling_audit/06_marin_olmo_diagnostics.png": "cdbfd86cc6d8b47c14bc42b498a0397d7bd8f4111e0135b842eea3eb59c23fd3"
+  },
+  "equations": [
+    {
+      "tex": "L(C)=a\\,C^{-\\alpha}",
+      "display": true
+    },
+    {
+      "tex": "C_{\\mathrm{DC}}=\\frac{6N_{\\mathrm{ne}}D+12n_{\\mathrm{layer}}dSD}{86{,}400\\times10^{15}}",
+      "display": true
+    },
+    {
+      "tex": "L_{\\mathrm{obs}}(C)=L_{\\mathrm{ref}}(C)\\,[1+\\varepsilon(C)]",
+      "display": true
+    },
+    {
+      "tex": "\\alpha_{\\mathrm{obs}}=\\alpha_{\\mathrm{ref}}-\\frac{d\\log(1+\\varepsilon)}{d\\log C}",
+      "display": true
+    },
+    {
+      "tex": "L_{\\mathrm{B}}(C)=3.045712\\,C^{-0.0516196}",
+      "display": true
+    },
+    {
+      "tex": "L_{\\mathrm{KV}}(C)=3.013520\\,C^{-0.0510374}",
+      "display": true
+    },
+    {
+      "tex": "L(C)=a\\,C^{-\\alpha}",
+      "display": true
+    },
+    {
+      "tex": "C_{\\mathrm{old,KV}}=C_{\\mathrm{old,B}}\\left(1+\\frac{\\Delta P}{N_{\\mathrm{core}}}\\right)",
+      "display": true
+    },
+    {
+      "tex": "N_{\\mathrm{core}}=16\\,n_{\\mathrm{layer}}\\,d^2",
+      "display": true
+    },
+    {
+      "tex": "F_{\\mathrm{fwd}}=2N_{\\mathrm{core}}+n_{\\mathrm{layer}}(4Sd+3SH)+2d\\,n_{\\mathrm{vocab}}",
+      "display": true
+    },
+    {
+      "tex": "C_{\\mathrm{B}}=\\frac{3F_{\\mathrm{fwd}}D}{86{,}400\\times10^{15}}",
+      "display": true
+    },
+    {
+      "tex": "C_{\\mathrm{KV}}=C_{\\mathrm{B}}+\\frac{6\\Delta P\\,D}{86{,}400\\times10^{15}}",
+      "display": true
+    },
+    {
+      "tex": "\\log L=\\log a-\\alpha\\log C",
+      "display": true
+    },
+    {
+      "tex": "C(L_*)=\\left(\\frac{a}{L_*}\\right)^{1/\\alpha}",
+      "display": true
+    },
+    {
+      "tex": "R(L_*)=\\frac{C_{\\mathrm{B}}(L_*)}{C_{\\mathrm{KV}}(L_*)}",
+      "display": true
+    },
+    {
+      "tex": "\\mathrm{Saving}(L_*)=\\left(1-\\frac{1}{R(L_*)}\\right)\\times100\\%",
+      "display": true
+    },
+    {
+      "tex": "R(3.15)\\approx\\frac{0.520885}{0.419846}\\approx1.24066",
+      "display": true
+    },
+    {
+      "tex": "\\mathrm{Saving}(3.15)\\approx\\left(1-\\frac{1}{1.24066}\\right)\\times100\\%\\approx19.398\\%",
+      "display": true
+    },
+    {
+      "tex": "s_l=(1-w_l\\rho_l)s_{l-1}+w_l v_l",
+      "display": true
+    },
+    {
+      "tex": "\\eta_{\\mathrm{peak}}=\\frac{0.0047}{4}\\left(\\frac{N}{108\\times10^6}\\right)^{-1/3}",
+      "display": true
+    },
+    {
+      "tex": "\\mathrm{TokensPerParameter}=\\frac{D}{N}",
+      "display": true
+    },
+    {
+      "tex": "\\frac{L_{\\mathrm{B}}(C)}{L_{\\mathrm{KV}}(C)}=\\frac{a_{\\mathrm{B}}}{a_{\\mathrm{KV}}}\\,C^{-(\\alpha_{\\mathrm{B}}-\\alpha_{\\mathrm{KV}})}",
+      "display": true
+    },
+    {
+      "tex": "L(C)=E+A\\,C^{-\\beta}",
+      "display": true
+    },
+    {
+      "tex": "\\alpha_{\\mathrm{eff}}=-\\frac{d\\log L}{d\\log C}=\\beta\\,\\frac{L-E}{L}",
+      "display": true
+    },
+    {
+      "tex": "L(N,D)=E+\\frac{A_N}{N^{\\alpha_N}}+\\frac{A_D}{D^{\\beta_D}}",
+      "display": true
+    },
+    {
+      "tex": "n_{\\mathrm{layer}}",
+      "display": false
+    },
+    {
+      "tex": "n_{\\mathrm{vocab}}",
+      "display": false
+    },
+    {
+      "tex": "N_{\\mathrm{core}}",
+      "display": false
+    },
+    {
+      "tex": "F_{\\mathrm{fwd}}",
+      "display": false
+    },
+    {
+      "tex": "2N_{\\mathrm{core}}",
+      "display": false
+    },
+    {
+      "tex": "n_{\\mathrm{layer}}(4Sd+3SH)",
+      "display": false
+    },
+    {
+      "tex": "2d\\,n_{\\mathrm{vocab}}",
+      "display": false
+    },
+    {
+      "tex": "s_{l-1}",
+      "display": false
+    },
+    {
+      "tex": "s_l",
+      "display": false
+    },
+    {
+      "tex": "v_l",
+      "display": false
+    },
+    {
+      "tex": "w_l",
+      "display": false
+    },
+    {
+      "tex": "\\rho_l",
+      "display": false
+    },
+    {
+      "tex": "(1-w_l\\rho_l)s_{l-1}",
+      "display": false
+    },
+    {
+      "tex": "w_l v_l",
+      "display": false
+    }
+  ],
+  "display_equations": 25,
+  "inline_equations": 14,
+  "network_assets": false
+}

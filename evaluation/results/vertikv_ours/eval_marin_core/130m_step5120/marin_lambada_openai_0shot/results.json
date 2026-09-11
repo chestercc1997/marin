@@ -1,0 +1,107 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.3504754511934795,
+    "macro_avg_perplexity,none": 32.289699576835034,
+    "micro_avg_acc,none": 0.3504754511934795,
+    "micro_avg_perplexity,none": 32.289699576835034
+  },
+  "configs": {
+    "lambada_openai": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "default",
+      "dataset_path": "EleutherAI/lambada_openai",
+      "description": "",
+      "doc_to_decontamination_query": "{{text}}",
+      "doc_to_target": "{{' '+text.split(' ')[-1]}}",
+      "doc_to_text": "{{text.split(' ')[:-1]|join(' ')}}",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "perplexity",
+          "higher_is_better": false,
+          "metric": "perplexity"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 0,
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "tag": [
+        "lambada"
+      ],
+      "target_delimiter": " ",
+      "task": "lambada_openai",
+      "test_split": "test"
+    }
+  },
+  "group_subtasks": {
+    "lambada_openai": []
+  },
+  "higher_is_better": {
+    "lambada_openai": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true,
+      "perplexity": false
+    }
+  },
+  "n-samples": {
+    "lambada_openai": {
+      "effective": 5153,
+      "original": 5153
+    }
+  },
+  "n-shot": {
+    "lambada_openai": 0
+  },
+  "results": {
+    "lambada_openai": {
+      "acc,none": 0.3504754511934795,
+      "acc_stderr,none": "N/A",
+      "alias": "lambada_openai",
+      "perplexity,none": 32.289699576835034,
+      "perplexity_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "lambada_openai": 1.0
+  }
+}

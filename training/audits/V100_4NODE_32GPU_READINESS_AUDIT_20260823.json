@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "audited_at_utc": "2026-08-22T19:49:09Z",
+  "objective_state": "INCOMPLETE_WAITING_FOR_LIVE_REMOTE_AUDITS_AND_RUNTIME_GATES",
+  "completion_claim_allowed": false,
+  "target": {
+    "model": "marin_baseline_130m",
+    "world_size": 32,
+    "execution": "four-node Ray placement group; one JAX process per V100; NCCL on private eth0; no Slurm",
+    "allocation": {
+      "zju-k39": 8,
+      "zju-k42": 8,
+      "zju-k51": 8,
+      "zju-k53": 8
+    }
+  },
+  "requirements": {
+    "local_four_node_contract": {
+      "state": "READY_LOCAL_ONLY",
+      "evidence": {
+        "contract_tests": "29/29 passed",
+        "launcher_sha256": "5a733ba8c737ca6bb9df744e4e790afd497f237ee9b4bdcf5195a236c1552bc2",
+        "test_suite_sha256": "e8c693fed958eebff47f2f298fdf610552573a7d60f48ba38969e2a23de829eb",
+        "validator_sha256": "3a518adc4a84daf72b28497c35dfbad471ddb30f2e71b6bd52cb554066b7c562",
+        "example_manifest_sha256": "112113fd1f35004e8b30f4c65b2e42461265cb7292a572b710acc19d225d804d",
+        "authorization_sha256": "a92bf0ae0896a0bf9ead0c12ec7c5d177ae25728bbf19a98d4e8936f44c9c20c",
+        "rendered_bundle_counts": {
+          "zju-k39": 8,
+          "zju-k42": 8,
+          "zju-k51": 8,
+          "zju-k53": 8
+        }
+      },
+      "does_not_prove": "remote GPU health, driver equality, private-network performance, data, checkpoint, smoke, or training readiness"
+    },
+    "live_four_node_hardware_audit": {
+      "state": "MISSING_0_OF_4_CURRENT_REPORTS",
+      "expected_collector": "/root/marin/training/tools/audit_v100_4node_over_ssh.sh",
+      "expected_report_root_pattern": "/root/marin/training/audits/live_4node_*/",
+      "last_retained_observation": "K39=8 PCI V100, K42=8 PCI V100, K51=7 PCI V100, K53=8 PCI V100; retained observations are stale and do not authorize the new topology"
+    },
+    "strict_cluster_manifest": {
+      "state": "MISSING_FAIL_CLOSED",
+      "expected_path": "/root/marin/training/configs/V100_32GPU_CLUSTER.json",
+      "blockers": [
+        "all four live GPU audits are missing",
+        "exact common NVIDIA runtime version is unresolved"
+      ]
+    },
+    "uniform_environment": {
+      "state": "READY_1_OF_4_LOCAL_RECORDS",
+      "ready": {
+        "zju-k53": {
+          "record": "/root/marin/provenance/env_status/v100/zju-k53.json",
+          "driver": "580.173.02",
+          "jax": "0.5.2",
+          "ray": "2.45.0",
+          "cuda_probe": "cuda:0"
+        }
+      },
+      "missing_local_records": [
+        "zju-k39",
+        "zju-k42",
+        "zju-k51"
+      ]
+    },
+    "private_network": {
+      "state": "MISSING_0_OF_6",
+      "required": "K39 to each of K42, K51, and K53, forward and reverse; receiver >=20 Gbit/s and median RTT <=2 ms",
+      "collective_floor": "multi-GPU conservative ring bus bandwidth >=8 Gbit/s"
+    },
+    "native_tokenized_cache": {
+      "state": "MISSING_ON_CURRENT_NODE",
+      "expected_path": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1",
+      "strict_training_allowed": false
+    },
+    "shared_checkpoint_storage": {
+      "state": "MISSING_ON_CURRENT_NODE",
+      "expected_mount": "/mnt/marin-checkpoints"
+    },
+    "staged_acceptance": {
+      "state": "MISSING",
+      "required_chain": "preflight/collective/checkpoint_io then 1->8->2->16->32 GPU smoke10/smoke100"
+    },
+    "full_training": {
+      "state": "NOT_STARTED",
+      "required_steps": 5120,
+      "resume_required": true,
+      "explicit_final_confirmation_required": true
+    }
+  },
+  "safe_progress_completed": [
+    "migrated validator and example manifest to four-node 8+8+8+8 topology",
+    "created explicit four-node 32-GPU user authorization artifact",
+    "updated Ray, infrastructure, network, environment, and replica tooling aliases",
+    "updated operating plan and infrastructure runbook",
+    "created read-only four-node SSH audit collector",
+    "verified 29 GPU-free contract tests"
+  ],
+  "remote_mutations_performed": [],
+  "training_process_started": false
+}

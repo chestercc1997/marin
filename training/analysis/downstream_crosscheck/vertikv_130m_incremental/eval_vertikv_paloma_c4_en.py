@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""Evaluate the VertiKV 130M final checkpoint on Marin Paloma C4-en."""
+
+from __future__ import annotations
+
+import argparse
+import contextlib
+import dataclasses
+import hashlib
+import io
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+
+MARIN_ROOT = Path("/root/marin")
+HERE = Path(__file__).resolve().parent
+RUNTIME = MARIN_ROOT / "code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime"
+CHECKPOINT = Path(
+    "/mnt/marin-checkpoints/official_1x_v100_bf16/"
+    "vertikv_ours/130m/full/step-5120"
+)
+TOKENIZER = MARIN_ROOT / "data/tokenizer/llama3_1_8b"
+TOKENIZED = MARIN_ROOT / "data/tokenized/paloma_65cd6fc/c4_en"
+DATA_PROVENANCE = HERE / "results/paloma_c4_en_data.json"
+DEFAULT_OUTPUT = HERE / "results/vertikv_130m_paloma_c4_en.json"
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--max-eval-batches", type=int)
+    parser.add_argument("--eval-batch-size", type=int, default=2)
+    return parser.parse_args()
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        while chunk := stream.read(1024 * 1024):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def main() -> None:
+    args = parse_args()
+    if args.eval_batch_size <= 0:
+        raise ValueError("--eval-batch-size must be positive")
+    if args.max_eval_batches is not None and args.max_eval_batches <= 0:
+        raise ValueError("--max-eval-batches must be positive")
+    for required in (
+        CHECKPOINT / "metadata.json",
+        TOKENIZER / "tokenizer.json",
+        TOKENIZED / "validation/shard_ledger.json",
+        DATA_PROVENANCE,
+    ):
+        if not required.is_file():
+            raise RuntimeError(f"required evaluation input is missing: {required}")
+
+    os.environ.update(
+        {
+            "CUDA_VISIBLE_DEVICES": "0",
+            "MARIN_PREFIX": str(MARIN_ROOT),
+            "PYTHONPATH": f"{MARIN_ROOT}:{RUNTIME}",
+            "WANDB_MODE": "offline",
+            "TOKENIZERS_PARALLELISM": "false",
+            "XLA_PYTHON_CLIENT_PREALLOCATE": "false",
+        }
+    )
+    for path in (MARIN_ROOT, RUNTIME):
+        sys.path.insert(0, str(path))
+
+    import jmp
+    from levanter.data.text import LMMixtureDatasetConfig, UrlDatasetSourceConfig
+    from levanter.distributed import DistributedConfig, RayConfig
+    from levanter.layers.attention import AttentionBackend
+    from levanter.main.eval_lm import EvalLmConfig, main as eval_lm
+    from levanter.tracker.tracker import NoopConfig
+    from levanter.trainer import TrainerConfig
+    from marin.optimizer_sweep.models import map_tag_to_model
+    from vertikv_marin import VertiKVLlamaConfig
+
+    baseline_model = map_tag_to_model["130m"]
+    config_values = {
+        field.name: getattr(baseline_model, field.name)
+        for field in dataclasses.fields(VertiKVLlamaConfig)
+        if hasattr(baseline_model, field.name)
+    }
+    model = VertiKVLlamaConfig(**config_values)
+    model = dataclasses.replace(
+        model,
+        reference_checkpoint=None,
+        tokenizer=str(TOKENIZER),
+        attn_backend=AttentionBackend.VANILLA,
+        flash_attention_block_size=None,
+    )
+    dataset_name = "paloma/c4_en"
+    data = LMMixtureDatasetConfig(
+        configs={
+            dataset_name: UrlDatasetSourceConfig(
+                tags=["paloma"],
+                cache_dir=str(TOKENIZED),
+                train_urls=[],
+                validation_urls=[],
+            )
+        },
+        train_weights={dataset_name: 1.0},
+        tokenizer=str(TOKENIZER),
+        cache_dir=None,
+        shuffle=False,
+    )
+    trainer = TrainerConfig(
+        id="vertikv-130m-paloma-c4-en-step5120",
+        tracker=NoopConfig(),
+        log_dir=HERE / "logs/paloma_c4_en",
+        mp=jmp.get_policy("p=f32,c=bfloat16"),
+        log_jaxprs=False,
+        log_xla_hlo=False,
+        fsdp_axis=None,
+        tensor_parallel_axes=None,
+        replica_ici_axis_size=1,
+        replica_dcn_axis_size=1,
+        model_axis_size=1,
+        train_batch_size=args.eval_batch_size,
+        per_device_parallelism=1,
+        per_device_eval_parallelism=args.eval_batch_size,
+        max_eval_batches=args.max_eval_batches,
+        distributed=DistributedConfig(),
+        ray=RayConfig(address=None, start_workers=False, auto_start_cluster=False),
+        require_accelerator=True,
+        shutdown_at_exit=False,
+    )
+    config = EvalLmConfig(
+        checkpoint_path=str(CHECKPOINT),
+        trainer=trainer,
+        data=data,
+        model=model,
+    )
+
+    captured = io.StringIO()
+    with contextlib.redirect_stdout(captured):
+        eval_lm(config)
+    stdout = captured.getvalue()
+    print(stdout, end="")
+    matches = re.findall(r"^Loss:\s*([0-9.eE+-]+)\s*$", stdout, flags=re.MULTILINE)
+    if len(matches) != 1:
+        raise RuntimeError(f"could not uniquely recover loss from evaluator output: {stdout!r}")
+    loss = float(matches[0])
+    if not (0 < loss < 20):
+        raise RuntimeError(f"invalid Paloma C4-en loss: {loss}")
+
+    record = {
+        "state": "COMPLETE" if args.max_eval_batches is None else "SMOKE_COMPLETE",
+        "metric": "eval/paloma/c4_en/loss",
+        "paloma_c4_en_loss": loss,
+        "max_eval_batches": args.max_eval_batches,
+        "eval_batch_size": args.eval_batch_size,
+        "precision": "p=f32,c=bfloat16",
+        "checkpoint": str(CHECKPOINT),
+        "checkpoint_step": json.loads((CHECKPOINT / "metadata.json").read_text())["step"],
+        "checkpoint_metadata_sha256": sha256(CHECKPOINT / "metadata.json"),
+        "tokenized_cache": str(TOKENIZED),
+        "tokenized_cache_ledger_sha256": sha256(TOKENIZED / "validation/shard_ledger.json"),
+        "data_provenance": str(DATA_PROVENANCE),
+        "data_provenance_sha256": sha256(DATA_PROVENANCE),
+        "model_class": type(model).__name__,
+        "attention_backend": "vanilla",
+    }
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(record, indent=2, sort_keys=True) + "\n")
+    print(json.dumps(record, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,12 @@
+{
+  "completed_at_utc": "2026-09-02T12:08:04+00:00",
+  "error": "worker preflight failed: rank 0: hostname='zju-k39', expected 'n1'; rank 1: hostname='zju-k39', expected 'n1'; rank 2: hostname='zju-k39', expected 'n1'; rank 3: hostname='zju-k39', expected 'n1'; rank 4: hostname='zju-k39', expected 'n1'; rank 5: hostname='zju-k39', expected 'n1'; rank 6: hostname='zju-k39', expected 'n1'; rank 7: hostname='zju-k39', expected 'n1'; rank 8: hostname='zju-k42', expected 'n1'; rank 9: hostname='zju-k42', expected 'n1'; rank 10: hostname='zju-k42', expected 'n1'; rank 11: hostname='zju-k42', expected 'n1'; rank 12: hostname='zju-k42', expected 'n1'; rank 13: hostname='zju-k42', expected 'n1'; rank 14: hostname='zju-k42', expected 'n1'; rank 15: hostname='zju-k42', expected 'n1'; rank 16: hostname='zju-k51', expected 'n1'; rank 17: hostname='zju-k51', expected 'n1'; rank 18: hostname='zju-k51', expected 'n1'; rank 19: hostname='zju-k51', expected 'n1'; rank 20: hostname='zju-k51', expected 'n1'; rank 21: hostname='zju-k51', expected 'n1'; rank 22: hostname='zju-k51', expected 'n1'; rank 23: hostname='zju-k51', expected 'n1'; rank 24: hostname='zju-k53', expected 'n1'; rank 25: hostname='zju-k53', expected 'n1'; rank 26: hostname='zju-k53', expected 'n1'; rank 27: hostname='zju-k53', expected 'n1'; rank 28: hostname='zju-k53', expected 'n1'; rank 29: hostname='zju-k53', expected 'n1'; rank 30: hostname='zju-k53', expected 'n1'; rank 31: hostname='zju-k53', expected 'n1'",
+  "error_type": "RuntimeError",
+  "manifest": "/root/marin/training/configs/V100_32GPU_CLUSTER.json",
+  "manifest_sha256": "c6c426d5f6acdefc71f8dc87f8ecacb9ce8cf423a96b2c65f9e1ab6e5857fc02",
+  "scope": "all-32gpu",
+  "stage": "checkpoint_io",
+  "state": "ERROR",
+  "training_execution_state": "NOT_APPLICABLE",
+  "training_stage_requested": false
+}

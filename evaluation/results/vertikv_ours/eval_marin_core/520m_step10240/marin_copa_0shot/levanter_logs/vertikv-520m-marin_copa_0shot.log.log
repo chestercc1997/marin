@@ -1,0 +1,47 @@
+2026-09-10T15:44:49 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T15:44:49 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:49 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-10T15:44:56 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-10T15:44:56 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-10T15:45:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T15:45:01 - 0 - lm-eval - task.py:801 - WARNING :: [Task: copa] metric acc is defined, but aggregation is not. using default aggregation=mean
+2026-09-10T15:45:01 - 0 - lm-eval - task.py:813 - WARNING :: [Task: copa] metric acc is defined, but higher_is_better is not. using default higher_is_better=True
+2026-09-10T15:45:01 - 0 - datasets.load - load.py:1377 - WARNING :: Using the latest cached version of the dataset since super_glue couldn't be found on the Hugging Face Hub
+2026-09-10T15:45:01 - 0 - datasets.packaged_modules.cache.cache - cache.py:94 - WARNING :: Found the latest cached dataset configuration 'copa' at /root/.cache/huggingface/datasets/super_glue/copa/0.0.0/3de24cf8022e94f4ee4b9d55a6f539891524d646 (last modified on Fri Aug 28 09:40:52 2026).
+2026-09-10T15:45:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 801705024 parameters in the model.
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-10T15:45:02 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-10T15:45:02 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for copa on rank 0...
+2026-09-10T15:45:02 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-10T15:45:02 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-10T15:45:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/16384 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T15:45:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 8.19ktok/16.4ktok rate:1,027.4tok/s remaining:00:07 elapsed:00:10 postfix:padding=9166/12288 = 0.75, this_padding=3111/4096= 0.76
+2026-09-10T15:45:13 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 200 loglikelihoods.
+2026-09-10T15:45:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 16.4ktok/16.4ktok rate:2,228.4tok/s remaining:00:00 elapsed:00:10 postfix:padding=13135/16384 = 0.80, this_padding=3969/4096= 0.97
+2026-09-10T15:45:13 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-10T15:45:13 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-10T15:45:13 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-10T15:45:13 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...

@@ -1,0 +1,241 @@
+2026-09-10:15:44:37,861 INFO     [eval_harness.py:398] Loading tasks...
+2026-09-10:15:44:43,762 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+Using the latest cached version of the dataset since tau/commonsense_qa couldn't be found on the Hugging Face Hub
+2026-09-10:15:44:43,768 WARNING  [load.py:1377] Using the latest cached version of the dataset since tau/commonsense_qa couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/tau___commonsense_qa/default/0.0.0/94630fe30dad47192a8546eb75f094926d47e155 (last modified on Mon Aug 24 00:52:32 2026).
+2026-09-10:15:44:43,768 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/tau___commonsense_qa/default/0.0.0/94630fe30dad47192a8546eb75f094926d47e155 (last modified on Mon Aug 24 00:52:32 2026).
+2026-09-10:15:44:43,793 WARNING  [task.py:992] [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10:15:44:43,793 WARNING  [task.py:992] [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10:15:44:44,867 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:1.1s/it remaining:00:00 elapsed:00:01 postfix:-
+2026-09-10:15:44:44,867 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-09-10:15:44:44,868 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-09-10 15:44:47,742:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-09-10:15:44:47,742 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-09-10 15:44:47,743:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-10:15:44:47,743 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-10T15:44:50 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T15:44:50 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T15:44:50 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-09-10 15:44:50,036:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-09-10T15:44:50 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-10T15:44:55 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-10T15:44:55 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-10T15:45:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+Using the latest cached version of the dataset since tau/commonsense_qa couldn't be found on the Hugging Face Hub
+2026-09-10T15:45:01 - 0 - datasets.load - load.py:1377 - WARNING :: Using the latest cached version of the dataset since tau/commonsense_qa couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/tau___commonsense_qa/default/0.0.0/94630fe30dad47192a8546eb75f094926d47e155 (last modified on Mon Aug 24 00:52:32 2026).
+2026-09-10T15:45:01 - 0 - datasets.packaged_modules.cache.cache - cache.py:94 - WARNING :: Found the latest cached dataset configuration 'default' at /root/.cache/huggingface/datasets/tau___commonsense_qa/default/0.0.0/94630fe30dad47192a8546eb75f094926d47e155 (last modified on Mon Aug 24 00:52:32 2026).
+2026-09-10T15:45:01 - 0 - lm-eval - task.py:992 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10T15:45:01 - 0 - lm-eval - task.py:992 - WARNING :: [Task: commonsense_qa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10T15:45:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:1.6it/s remaining:00:00 elapsed:00:00 postfix:-
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 801705024 parameters in the model.
+2026-09-10T15:45:01 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-10T15:45:02 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-10T15:45:02 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for commonsense_qa on rank 0...
+  0%|          | 0/1221 [00:00<?, ?it/s]  1%|          | 7/1221 [00:00<00:19, 61.63it/s]  1%|          | 14/1221 [00:00<00:19, 61.97it/s]  2%|▏         | 21/1221 [00:00<00:19, 62.68it/s]  2%|▏         | 28/1221 [00:00<00:18, 63.36it/s]  3%|▎         | 35/1221 [00:00<00:18, 63.01it/s]  3%|▎         | 42/1221 [00:00<00:18, 63.17it/s]  4%|▍         | 49/1221 [00:00<00:18, 63.48it/s]  5%|▍         | 56/1221 [00:00<00:18, 63.80it/s]  5%|▌         | 63/1221 [00:00<00:18, 63.76it/s]  6%|▌         | 70/1221 [00:01<00:17, 64.18it/s]  6%|▋         | 77/1221 [00:01<00:17, 63.69it/s]  7%|▋         | 84/1221 [00:01<00:18, 60.63it/s]  7%|▋         | 91/1221 [00:01<00:19, 58.94it/s]  8%|▊         | 97/1221 [00:01<00:19, 57.25it/s]  8%|▊         | 103/1221 [00:01<00:20, 55.62it/s]  9%|▉         | 109/1221 [00:01<00:20, 54.73it/s]  9%|▉         | 115/1221 [00:01<00:20, 52.85it/s] 10%|▉         | 121/1221 [00:02<00:20, 54.62it/s] 10%|█         | 128/1221 [00:02<00:19, 56.92it/s] 11%|█         | 135/1221 [00:02<00:18, 58.72it/s] 12%|█▏        | 142/1221 [00:02<00:17, 60.14it/s] 12%|█▏        | 149/1221 [00:02<00:17, 61.26it/s] 13%|█▎        | 156/1221 [00:02<00:17, 62.11it/s] 13%|█▎        | 163/1221 [00:02<00:16, 62.46it/s] 14%|█▍        | 170/1221 [00:02<00:16, 63.05it/s] 14%|█▍        | 177/1221 [00:02<00:16, 63.46it/s] 15%|█▌        | 184/1221 [00:03<00:16, 63.49it/s] 16%|█▌        | 191/1221 [00:03<00:16, 63.04it/s] 16%|█▌        | 198/1221 [00:03<00:16, 62.20it/s] 17%|█▋        | 205/1221 [00:03<00:16, 62.15it/s] 17%|█▋        | 212/1221 [00:03<00:16, 62.51it/s] 18%|█▊        | 219/1221 [00:03<00:16, 62.53it/s] 19%|█▊        | 226/1221 [00:03<00:15, 62.84it/s] 19%|█▉        | 233/1221 [00:03<00:15, 63.15it/s] 20%|█▉        | 240/1221 [00:03<00:15, 63.32it/s] 20%|██        | 247/1221 [00:04<00:15, 63.33it/s] 21%|██        | 254/1221 [00:04<00:15, 63.56it/s] 21%|██▏       | 261/1221 [00:04<00:15, 62.92it/s] 22%|██▏       | 268/1221 [00:04<00:15, 62.85it/s] 23%|██▎       | 275/1221 [00:04<00:14, 63.18it/s] 23%|██▎       | 282/1221 [00:04<00:14, 63.35it/s] 24%|██▎       | 289/1221 [00:04<00:15, 61.83it/s] 24%|██▍       | 296/1221 [00:04<00:14, 61.69it/s] 25%|██▍       | 303/1221 [00:04<00:15, 60.78it/s] 25%|██▌       | 310/1221 [00:05<00:14, 61.56it/s] 26%|██▌       | 317/1221 [00:05<00:14, 62.04it/s] 27%|██▋       | 324/1221 [00:05<00:14, 62.22it/s] 27%|██▋       | 331/1221 [00:05<00:14, 62.20it/s] 28%|██▊       | 338/1221 [00:05<00:14, 62.55it/s] 28%|██▊       | 345/1221 [00:05<00:13, 62.80it/s] 29%|██▉       | 352/1221 [00:05<00:13, 63.15it/s] 29%|██▉       | 359/1221 [00:05<00:13, 63.42it/s] 30%|██▉       | 366/1221 [00:05<00:13, 63.38it/s] 31%|███       | 373/1221 [00:06<00:13, 63.50it/s] 31%|███       | 380/1221 [00:06<00:13, 63.60it/s] 32%|███▏      | 387/1221 [00:06<00:13, 63.37it/s] 32%|███▏      | 394/1221 [00:06<00:13, 63.16it/s] 33%|███▎      | 401/1221 [00:06<00:13, 63.08it/s] 33%|███▎      | 408/1221 [00:06<00:12, 62.73it/s] 34%|███▍      | 415/1221 [00:06<00:12, 63.16it/s] 35%|███▍      | 422/1221 [00:06<00:12, 63.18it/s] 35%|███▌      | 429/1221 [00:06<00:12, 63.41it/s] 36%|███▌      | 436/1221 [00:07<00:12, 63.48it/s] 36%|███▋      | 443/1221 [00:07<00:12, 63.65it/s] 37%|███▋      | 450/1221 [00:07<00:12, 63.40it/s] 37%|███▋      | 457/1221 [00:07<00:11, 63.74it/s] 38%|███▊      | 464/1221 [00:07<00:11, 63.81it/s] 39%|███▊      | 471/1221 [00:07<00:11, 63.84it/s] 39%|███▉      | 478/1221 [00:07<00:11, 64.20it/s] 40%|███▉      | 485/1221 [00:07<00:16, 45.09it/s] 40%|████      | 492/1221 [00:08<00:14, 49.51it/s] 41%|████      | 499/1221 [00:08<00:13, 53.01it/s] 41%|████▏     | 506/1221 [00:08<00:12, 55.83it/s] 42%|████▏     | 513/1221 [00:08<00:12, 57.88it/s] 43%|████▎     | 520/1221 [00:08<00:11, 59.53it/s] 43%|████▎     | 527/1221 [00:08<00:11, 60.73it/s] 44%|████▎     | 534/1221 [00:08<00:11, 61.71it/s] 44%|████▍     | 541/1221 [00:08<00:10, 62.62it/s] 45%|████▍     | 548/1221 [00:08<00:10, 62.87it/s] 45%|████▌     | 555/1221 [00:09<00:10, 63.44it/s] 46%|████▌     | 562/1221 [00:09<00:10, 63.88it/s] 47%|████▋     | 569/1221 [00:09<00:10, 64.23it/s] 47%|████▋     | 576/1221 [00:09<00:10, 64.17it/s] 48%|████▊     | 583/1221 [00:09<00:09, 64.44it/s] 48%|████▊     | 590/1221 [00:09<00:09, 64.84it/s] 49%|████▉     | 597/1221 [00:09<00:09, 64.68it/s] 49%|████▉     | 604/1221 [00:09<00:09, 64.60it/s] 50%|█████     | 611/1221 [00:09<00:09, 64.37it/s] 51%|█████     | 618/1221 [00:10<00:09, 64.28it/s] 51%|█████     | 625/1221 [00:10<00:09, 64.19it/s] 52%|█████▏    | 632/1221 [00:10<00:09, 64.21it/s] 52%|█████▏    | 639/1221 [00:10<00:09, 64.40it/s] 53%|█████▎    | 646/1221 [00:10<00:08, 64.61it/s] 53%|█████▎    | 653/1221 [00:10<00:08, 64.75it/s] 54%|█████▍    | 660/1221 [00:10<00:08, 63.76it/s] 55%|█████▍    | 667/1221 [00:10<00:08, 62.84it/s] 55%|█████▌    | 674/1221 [00:10<00:08, 62.28it/s] 56%|█████▌    | 681/1221 [00:11<00:08, 61.87it/s] 56%|█████▋    | 688/1221 [00:11<00:08, 61.66it/s] 57%|█████▋    | 695/1221 [00:11<00:08, 61.51it/s] 57%|█████▋    | 702/1221 [00:11<00:08, 61.45it/s] 58%|█████▊    | 709/1221 [00:11<00:08, 61.22it/s] 59%|█████▊    | 716/1221 [00:11<00:08, 61.55it/s] 59%|█████▉    | 723/1221 [00:11<00:08, 61.23it/s] 60%|█████▉    | 730/1221 [00:11<00:08, 61.05it/s] 60%|██████    | 737/1221 [00:11<00:07, 60.84it/s] 61%|██████    | 744/1221 [00:12<00:07, 60.50it/s] 62%|██████▏   | 751/1221 [00:12<00:07, 58.80it/s] 62%|██████▏   | 757/1221 [00:12<00:08, 55.98it/s] 62%|██████▏   | 763/1221 [00:12<00:08, 53.68it/s] 63%|██████▎   | 769/1221 [00:12<00:08, 52.28it/s] 63%|██████▎   | 775/1221 [00:12<00:08, 51.71it/s] 64%|██████▍   | 781/1221 [00:12<00:08, 51.23it/s] 64%|██████▍   | 787/1221 [00:12<00:08, 50.45it/s] 65%|██████▍   | 793/1221 [00:13<00:08, 50.07it/s] 65%|██████▌   | 799/1221 [00:13<00:08, 50.12it/s] 66%|██████▌   | 805/1221 [00:13<00:08, 50.81it/s] 67%|██████▋   | 812/1221 [00:13<00:07, 54.73it/s] 67%|██████▋   | 819/1221 [00:13<00:06, 57.61it/s] 68%|██████▊   | 826/1221 [00:13<00:06, 59.32it/s] 68%|██████▊   | 833/1221 [00:13<00:06, 61.05it/s] 69%|██████▉   | 840/1221 [00:13<00:06, 61.93it/s] 69%|██████▉   | 847/1221 [00:13<00:06, 59.47it/s] 70%|██████▉   | 853/1221 [00:14<00:06, 56.37it/s] 70%|███████   | 859/1221 [00:14<00:06, 54.31it/s] 71%|███████   | 865/1221 [00:14<00:06, 52.69it/s] 71%|███████▏  | 871/1221 [00:14<00:06, 54.33it/s] 72%|███████▏  | 878/1221 [00:14<00:05, 57.38it/s] 72%|███████▏  | 885/1221 [00:14<00:05, 59.15it/s] 73%|███████▎  | 892/1221 [00:14<00:05, 60.19it/s] 74%|███████▎  | 899/1221 [00:14<00:05, 60.91it/s] 74%|███████▍  | 906/1221 [00:14<00:05, 61.42it/s] 75%|███████▍  | 913/1221 [00:15<00:04, 61.94it/s] 75%|███████▌  | 920/1221 [00:15<00:04, 62.24it/s] 76%|███████▌  | 927/1221 [00:15<00:04, 62.43it/s] 76%|███████▋  | 934/1221 [00:15<00:04, 62.51it/s] 77%|███████▋  | 941/1221 [00:15<00:04, 62.29it/s] 78%|███████▊  | 948/1221 [00:15<00:04, 62.50it/s] 78%|███████▊  | 955/1221 [00:15<00:04, 62.16it/s] 79%|███████▉  | 962/1221 [00:15<00:04, 62.34it/s] 79%|███████▉  | 969/1221 [00:15<00:04, 62.52it/s] 80%|███████▉  | 976/1221 [00:16<00:03, 62.54it/s] 81%|████████  | 983/1221 [00:16<00:03, 62.25it/s] 81%|████████  | 990/1221 [00:16<00:03, 62.33it/s] 82%|████████▏ | 997/1221 [00:16<00:03, 62.34it/s] 82%|████████▏ | 1004/1221 [00:16<00:03, 62.54it/s] 83%|████████▎ | 1011/1221 [00:16<00:03, 62.55it/s] 83%|████████▎ | 1018/1221 [00:16<00:03, 62.56it/s] 84%|████████▍ | 1025/1221 [00:16<00:03, 58.81it/s] 84%|████████▍ | 1031/1221 [00:17<00:03, 55.75it/s] 85%|████████▍ | 1037/1221 [00:17<00:03, 54.27it/s] 85%|████████▌ | 1043/1221 [00:17<00:03, 55.32it/s] 86%|████████▌ | 1049/1221 [00:17<00:03, 55.10it/s] 86%|████████▋ | 1055/1221 [00:17<00:03, 52.74it/s] 87%|████████▋ | 1061/1221 [00:17<00:02, 54.63it/s] 87%|████████▋ | 1068/1221 [00:17<00:02, 56.64it/s] 88%|████████▊ | 1074/1221 [00:17<00:02, 57.47it/s] 88%|████████▊ | 1080/1221 [00:17<00:02, 58.05it/s] 89%|████████▉ | 1087/1221 [00:18<00:02, 58.75it/s] 90%|████████▉ | 1094/1221 [00:18<00:02, 59.32it/s] 90%|█████████ | 1100/1221 [00:18<00:02, 59.18it/s] 91%|█████████ | 1107/1221 [00:18<00:01, 59.45it/s] 91%|█████████ | 1113/1221 [00:18<00:01, 59.44it/s] 92%|█████████▏| 1120/1221 [00:18<00:01, 59.74it/s] 92%|█████████▏| 1127/1221 [00:18<00:01, 60.06it/s] 93%|█████████▎| 1134/1221 [00:18<00:01, 60.09it/s] 93%|█████████▎| 1141/1221 [00:18<00:01, 59.89it/s] 94%|█████████▍| 1147/1221 [00:19<00:01, 58.13it/s] 94%|█████████▍| 1153/1221 [00:19<00:01, 56.04it/s] 95%|█████████▌| 1160/1221 [00:19<00:01, 57.48it/s] 95%|█████████▌| 1166/1221 [00:19<00:00, 55.98it/s] 96%|█████████▌| 1172/1221 [00:19<00:00, 56.70it/s] 96%|█████████▋| 1178/1221 [00:19<00:00, 57.21it/s] 97%|█████████▋| 1184/1221 [00:19<00:00, 56.89it/s] 97%|█████████▋| 1190/1221 [00:19<00:00, 57.05it/s] 98%|█████████▊| 1196/1221 [00:19<00:00, 57.80it/s] 98%|█████████▊| 1202/1221 [00:19<00:00, 57.48it/s] 99%|█████████▉| 1208/1221 [00:20<00:00, 57.41it/s] 99%|█████████▉| 1214/1221 [00:20<00:00, 57.39it/s]100%|█████████▉| 1220/1221 [00:20<00:00, 57.08it/s]100%|██████████| 1221/1221 [00:20<00:00, 60.09it/s]
+2026-09-10T15:45:22 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-10T15:45:22 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-10T15:45:28 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/3166208 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T15:45:38 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 4.10ktok/3.17Mtok rate:439.8tok/s remaining:1:59:49 elapsed:00:10 postfix:padding=379/8192 = 0.05, this_padding=221/4096= 0.05
+2026-09-10T15:45:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 57.3ktok/3.17Mtok rate:5,077.2tok/s remaining:10:12 elapsed:00:20 postfix:padding=3963/61440 = 0.06, this_padding=394/4096= 0.10
+2026-09-10T15:45:59 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 111ktok/3.17Mtok rate:5,229.0tok/s remaining:09:44 elapsed:00:30 postfix:padding=6553/114688 = 0.06, this_padding=181/4096= 0.04
+2026-09-10T15:46:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 164ktok/3.17Mtok rate:5,224.2tok/s remaining:09:34 elapsed:00:40 postfix:padding=9650/167936 = 0.06, this_padding=435/4096= 0.11
+2026-09-10T15:46:19 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 217ktok/3.17Mtok rate:5,228.3tok/s remaining:09:24 elapsed:00:50 postfix:padding=11813/221184 = 0.05, this_padding=247/4096= 0.06
+2026-09-10T15:46:30 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 270ktok/3.17Mtok rate:5,042.8tok/s remaining:09:34 elapsed:01:01 postfix:padding=13965/274432 = 0.05, this_padding=32/4096= 0.01
+2026-09-10T15:46:40 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 324ktok/3.17Mtok rate:5,079.4tok/s remaining:09:19 elapsed:01:12 postfix:padding=16444/327680 = 0.05, this_padding=143/4096= 0.03
+2026-09-10T15:46:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 377ktok/3.17Mtok rate:5,169.4tok/s remaining:08:59 elapsed:01:22 postfix:padding=19604/380928 = 0.05, this_padding=280/4096= 0.07
+2026-09-10T15:47:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 430ktok/3.17Mtok rate:5,106.7tok/s remaining:08:55 elapsed:01:32 postfix:padding=21546/434176 = 0.05, this_padding=251/4096= 0.06
+2026-09-10T15:47:11 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 483ktok/3.17Mtok rate:5,154.5tok/s remaining:08:40 elapsed:01:43 postfix:padding=24043/487424 = 0.05, this_padding=142/4096= 0.03
+2026-09-10T15:47:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 537ktok/3.17Mtok rate:5,177.9tok/s remaining:08:27 elapsed:01:53 postfix:padding=26573/540672 = 0.05, this_padding=147/4096= 0.04
+2026-09-10T15:47:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 590ktok/3.17Mtok rate:5,187.9tok/s remaining:08:16 elapsed:02:03 postfix:padding=29916/593920 = 0.05, this_padding=465/4096= 0.11
+2026-09-10T15:47:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 643ktok/3.17Mtok rate:5,179.8tok/s remaining:08:07 elapsed:02:14 postfix:padding=31868/647168 = 0.05, this_padding=396/4096= 0.10
+2026-09-10T15:47:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 696ktok/3.17Mtok rate:5,196.3tok/s remaining:07:55 elapsed:02:24 postfix:padding=34411/700416 = 0.05, this_padding=65/4096= 0.02
+2026-09-10T15:48:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 750ktok/3.17Mtok rate:5,207.7tok/s remaining:07:44 elapsed:02:34 postfix:padding=37461/753664 = 0.05, this_padding=338/4096= 0.08
+2026-09-10T15:48:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 803ktok/3.17Mtok rate:5,194.0tok/s remaining:07:35 elapsed:02:44 postfix:padding=40162/806912 = 0.05, this_padding=105/4096= 0.03
+2026-09-10T15:48:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 856ktok/3.17Mtok rate:5,204.2tok/s remaining:07:23 elapsed:02:54 postfix:padding=42695/860160 = 0.05, this_padding=271/4096= 0.07
+2026-09-10T15:48:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 909ktok/3.17Mtok rate:5,176.3tok/s remaining:07:16 elapsed:03:05 postfix:padding=45397/913408 = 0.05, this_padding=100/4096= 0.02
+2026-09-10T15:48:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 963ktok/3.17Mtok rate:5,187.5tok/s remaining:07:04 elapsed:03:15 postfix:padding=48802/966656 = 0.05, this_padding=377/4096= 0.09
+2026-09-10T15:48:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.02Mtok/3.17Mtok rate:5,100.1tok/s remaining:07:01 elapsed:03:25 postfix:padding=51284/1019904 = 0.05, this_padding=129/4096= 0.03
+2026-09-10T15:49:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.07Mtok/3.17Mtok rate:5,182.2tok/s remaining:06:44 elapsed:03:36 postfix:padding=54278/1073152 = 0.05, this_padding=246/4096= 0.06
+2026-09-10T15:49:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.12Mtok/3.17Mtok rate:5,115.5tok/s remaining:06:39 elapsed:03:46 postfix:padding=56975/1126400 = 0.05, this_padding=133/4096= 0.03
+2026-09-10T15:49:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.18Mtok/3.17Mtok rate:5,172.2tok/s remaining:06:24 elapsed:03:56 postfix:padding=59698/1179648 = 0.05, this_padding=112/4096= 0.03
+2026-09-10T15:49:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.23Mtok/3.17Mtok rate:5,162.1tok/s remaining:06:15 elapsed:04:07 postfix:padding=62140/1232896 = 0.05, this_padding=125/4096= 0.03
+2026-09-10T15:49:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.28Mtok/3.17Mtok rate:5,143.2tok/s remaining:06:06 elapsed:04:17 postfix:padding=64668/1286144 = 0.05, this_padding=288/4096= 0.07
+2026-09-10T15:49:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.34Mtok/3.17Mtok rate:5,148.6tok/s remaining:05:55 elapsed:04:27 postfix:padding=67562/1339392 = 0.05, this_padding=281/4096= 0.07
+2026-09-10T15:50:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.39Mtok/3.17Mtok rate:5,172.9tok/s remaining:05:43 elapsed:04:38 postfix:padding=70107/1392640 = 0.05, this_padding=144/4096= 0.04
+2026-09-10T15:50:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.44Mtok/3.17Mtok rate:5,169.6tok/s remaining:05:33 elapsed:04:48 postfix:padding=73311/1445888 = 0.05, this_padding=84/4096= 0.02
+2026-09-10T15:50:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.50Mtok/3.17Mtok rate:5,194.0tok/s remaining:05:21 elapsed:04:58 postfix:padding=76136/1499136 = 0.05, this_padding=192/4096= 0.05
+2026-09-10T15:50:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.55Mtok/3.17Mtok rate:5,196.0tok/s remaining:05:11 elapsed:05:09 postfix:padding=78944/1552384 = 0.05, this_padding=451/4096= 0.11
+2026-09-10T15:50:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.60Mtok/3.17Mtok rate:5,187.3tok/s remaining:05:01 elapsed:05:19 postfix:padding=81517/1605632 = 0.05, this_padding=86/4096= 0.02
+2026-09-10T15:50:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.65Mtok/3.17Mtok rate:5,194.4tok/s remaining:04:50 elapsed:05:29 postfix:padding=84819/1658880 = 0.05, this_padding=152/4096= 0.04
+2026-09-10T15:51:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.71Mtok/3.17Mtok rate:5,171.5tok/s remaining:04:41 elapsed:05:39 postfix:padding=87224/1712128 = 0.05, this_padding=287/4096= 0.07
+2026-09-10T15:51:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.76Mtok/3.17Mtok rate:5,120.8tok/s remaining:04:34 elapsed:05:50 postfix:padding=90096/1765376 = 0.05, this_padding=238/4096= 0.06
+2026-09-10T15:51:29 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.81Mtok/3.17Mtok rate:5,073.8tok/s remaining:04:26 elapsed:06:00 postfix:padding=93290/1818624 = 0.05, this_padding=17/4096= 0.00
+2026-09-10T15:51:39 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.87Mtok/3.17Mtok rate:5,188.3tok/s remaining:04:10 elapsed:06:11 postfix:padding=96663/1871872 = 0.05, this_padding=277/4096= 0.07
+2026-09-10T15:51:50 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.92Mtok/3.17Mtok rate:5,192.4tok/s remaining:03:59 elapsed:06:21 postfix:padding=99373/1925120 = 0.05, this_padding=37/4096= 0.01
+2026-09-10T15:52:00 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.97Mtok/3.17Mtok rate:5,180.1tok/s remaining:03:50 elapsed:06:31 postfix:padding=101874/1978368 = 0.05, this_padding=191/4096= 0.05
+2026-09-10T15:52:10 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.03Mtok/3.17Mtok rate:5,196.8tok/s remaining:03:39 elapsed:06:41 postfix:padding=104773/2031616 = 0.05, this_padding=238/4096= 0.06
+2026-09-10T15:52:20 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.08Mtok/3.17Mtok rate:5,167.2tok/s remaining:03:30 elapsed:06:52 postfix:padding=107711/2084864 = 0.05, this_padding=225/4096= 0.05
+2026-09-10T15:52:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.13Mtok/3.17Mtok rate:5,086.5tok/s remaining:03:22 elapsed:07:02 postfix:padding=110919/2138112 = 0.05, this_padding=248/4096= 0.06
+2026-09-10T15:52:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.19Mtok/3.17Mtok rate:5,213.4tok/s remaining:03:07 elapsed:07:12 postfix:padding=113223/2191360 = 0.05, this_padding=184/4096= 0.04
+2026-09-10T15:52:51 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.24Mtok/3.17Mtok rate:5,225.5tok/s remaining:02:57 elapsed:07:23 postfix:padding=116731/2244608 = 0.05, this_padding=270/4096= 0.07
+2026-09-10T15:53:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.29Mtok/3.17Mtok rate:5,195.2tok/s remaining:02:47 elapsed:07:33 postfix:padding=119221/2297856 = 0.05, this_padding=90/4096= 0.02
+2026-09-10T15:53:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.35Mtok/3.17Mtok rate:5,174.9tok/s remaining:02:38 elapsed:07:43 postfix:padding=121532/2351104 = 0.05, this_padding=154/4096= 0.04
+2026-09-10T15:53:22 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.40Mtok/3.17Mtok rate:5,209.2tok/s remaining:02:27 elapsed:07:53 postfix:padding=125200/2404352 = 0.05, this_padding=174/4096= 0.04
+2026-09-10T15:53:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.45Mtok/3.17Mtok rate:5,218.6tok/s remaining:02:16 elapsed:08:04 postfix:padding=127580/2457600 = 0.05, this_padding=224/4096= 0.05
+2026-09-10T15:53:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.51Mtok/3.17Mtok rate:5,211.1tok/s remaining:02:06 elapsed:08:14 postfix:padding=130103/2510848 = 0.05, this_padding=4/4096= 0.00
+2026-09-10T15:53:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.56Mtok/3.17Mtok rate:5,218.2tok/s remaining:01:56 elapsed:08:24 postfix:padding=132684/2564096 = 0.05, this_padding=110/4096= 0.03
+2026-09-10T15:54:03 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.61Mtok/3.17Mtok rate:5,207.4tok/s remaining:01:46 elapsed:08:34 postfix:padding=135994/2617344 = 0.05, this_padding=333/4096= 0.08
+2026-09-10T15:54:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.67Mtok/3.17Mtok rate:5,202.4tok/s remaining:01:36 elapsed:08:44 postfix:padding=139287/2670592 = 0.05, this_padding=284/4096= 0.07
+2026-09-10T15:54:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.72Mtok/3.17Mtok rate:5,222.3tok/s remaining:01:25 elapsed:08:55 postfix:padding=141426/2723840 = 0.05, this_padding=36/4096= 0.01
+2026-09-10T15:54:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.77Mtok/3.17Mtok rate:5,190.7tok/s remaining:01:15 elapsed:09:05 postfix:padding=144238/2777088 = 0.05, this_padding=369/4096= 0.09
+2026-09-10T15:54:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.83Mtok/3.17Mtok rate:5,163.8tok/s remaining:01:05 elapsed:09:15 postfix:padding=147104/2830336 = 0.05, this_padding=176/4096= 0.04
+2026-09-10T15:54:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.88Mtok/3.17Mtok rate:5,114.8tok/s remaining:00:56 elapsed:09:26 postfix:padding=149414/2883584 = 0.05, this_padding=130/4096= 0.03
+2026-09-10T15:55:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.93Mtok/3.17Mtok rate:5,196.1tok/s remaining:00:44 elapsed:09:36 postfix:padding=151615/2936832 = 0.05, this_padding=44/4096= 0.01
+2026-09-10T15:55:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.99Mtok/3.17Mtok rate:5,189.3tok/s remaining:00:34 elapsed:09:46 postfix:padding=154983/2990080 = 0.05, this_padding=163/4096= 0.04
+2026-09-10T15:55:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.04Mtok/3.17Mtok rate:5,177.2tok/s remaining:00:24 elapsed:09:56 postfix:padding=157543/3043328 = 0.05, this_padding=278/4096= 0.07
+2026-09-10T15:55:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.09Mtok/3.17Mtok rate:5,208.8tok/s remaining:00:14 elapsed:10:07 postfix:padding=160660/3096576 = 0.05, this_padding=17/4096= 0.00
+2026-09-10T15:55:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.15Mtok/3.17Mtok rate:5,185.3tok/s remaining:00:03 elapsed:10:17 postfix:padding=162809/3149824 = 0.05, this_padding=111/4096= 0.03
+2026-09-10T15:55:49 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 6105 loglikelihoods.
+2026-09-10T15:55:49 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.17Mtok/3.17Mtok rate:5,198.7tok/s remaining:00:00 elapsed:10:20 postfix:padding=166773/3166208 = 0.05, this_padding=3612/4096= 0.88
+2026-09-10T15:55:49 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-10T15:55:49 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-10T15:55:49 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-10T15:55:49 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'commonsense_qa': ConfigurableTask(task_name=commonsense_qa,output_type=multiple_choice,num_fewshot=10,num_samples=1221)}
+{
+  "results": {
+    "commonsense_qa": {
+      "alias": "commonsense_qa",
+      "acc,none": 0.2031122031122031,
+      "acc_stderr,none": "N/A",
+      "bpb,none": 2.4737556518251322,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -1.714676755456823,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -1.692378880609045,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.20247944980583021,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.7729929830626616,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "commonsense_qa": []
+  },
+  "configs": {
+    "commonsense_qa": {
+      "task": "commonsense_qa",
+      "dataset_path": "tau/commonsense_qa",
+      "training_split": "train",
+      "validation_split": "validation",
+      "doc_to_text": "Question: {{ question.strip() }}\nA. {{choices['text'][0]}}\nB. {{choices['text'][1]}}\nC. {{choices['text'][2]}}\nD. {{choices['text'][3]}}\nE. {{choices['text'][4]}}\nAnswer:",
+      "doc_to_target": "answerKey",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false
+    }
+  },
+  "versions": {
+    "commonsense_qa": "Yaml"
+  },
+  "n-shot": {
+    "commonsense_qa": 10
+  },
+  "higher_is_better": {
+    "commonsense_qa": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "commonsense_qa": {
+      "original": 1221,
+      "effective": 1221
+    }
+  },
+  "averages": {
+    "macro_avg_bpb,none": 2.4737556518251322,
+    "micro_avg_bpb,none": 2.4737556518251322,
+    "macro_avg_choice_logprob_norm,none": -1.7729929830626616,
+    "micro_avg_choice_logprob_norm,none": -1.7729929830626616,
+    "macro_avg_choice_logprob,none": -1.692378880609045,
+    "micro_avg_choice_logprob,none": -1.692378880609045,
+    "macro_avg_acc,none": 0.2031122031122031,
+    "micro_avg_acc,none": 0.2031122031122031,
+    "macro_avg_logprob,none": -1.714676755456823,
+    "micro_avg_logprob,none": -1.714676755456823,
+    "macro_avg_choice_prob_norm,none": 0.20247944980583021,
+    "micro_avg_choice_prob_norm,none": 0.20247944980583021
+  }
+}
+COMPLETE family=marin_commonsense_qa_10shot results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_commonsense_qa_10shot/results.json

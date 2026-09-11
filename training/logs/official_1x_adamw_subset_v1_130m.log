@@ -76,7 +76,7 @@ Traceback (most recent call last):
                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/lpai/marin/envs/marin-97cfef-cuda12/lib/python3.12/site-packages/ray/_private/worker.py", line 930, in get_objects
     raise value.as_instanceof_cause()
-ray.exceptions.RayTaskError(IsADirectoryError): [36mray::run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-130m()[39m (pid=19606, ip=172.28.140.235)
+ray.exceptions.RayTaskError(IsADirectoryError): [36mray::run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-130m()[39m (pid=19606, ip=192.0.2.254)
   File "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/training/training.py", line 151, in run_levanter_train_lm
     default_launch_config = levanter.infra.cli_helpers.load_config()
                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -245,14 +245,14 @@ Traceback (most recent call last):
                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/lpai/marin/envs/marin-97cfef-cuda12/lib/python3.12/site-packages/ray/_private/worker.py", line 930, in get_objects
     raise value.as_instanceof_cause()
-ray.exceptions.RayTaskError(XlaRuntimeError): [36mray::run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-130m()[39m (pid=42242, ip=172.28.140.235)
+ray.exceptions.RayTaskError(XlaRuntimeError): [36mray::run_levanter_train_lm:checkpoints/official-1x-adamw-subset-v1-130m()[39m (pid=42242, ip=192.0.2.254)
   File "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/training/training.py", line 208, in run_levanter_train_lm
     return ray.get(train_lm_task.remote())
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
            ^^^^^^^^^^^^^^^^^^^
            ^^^^^^^^^^^^^^^^^^^^^
                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ray.exceptions.RayTaskError(XlaRuntimeError): [36mray::train_lm_task()[39m (pid=55533, ip=172.28.140.235)
+ray.exceptions.RayTaskError(XlaRuntimeError): [36mray::train_lm_task()[39m (pid=55533, ip=192.0.2.254)
   File "/lpai/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/marin/training/training.py", line 194, in train_lm_task
     train_lm.main(train_config)
   File "/lpai/marin/envs/marin-97cfef-cuda12/lib/python3.12/site-packages/levanter/main/train_lm.py", line 265, in main
@@ -2735,7 +2735,7 @@ For simplicity, JAX has removed its internal frames from the traceback of the fo
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. Using internal net plugin.
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO Failed to open libibverbs.so[.1]
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =eth0
-[36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO NET/Socket : Using [0]eth0:172.28.140.235<0>
+[36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO NET/Socket : Using [0]eth0:192.0.2.254<0>
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91477 [0] NCCL INFO Using network Socket
 [36m(train_lm_task pid=89106)[0m omlo-0:89106:91479 [2] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 

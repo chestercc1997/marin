@@ -1,0 +1,129 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.3819956184027086,
+    "macro_avg_acc_norm,none": 0.48396733718382795,
+    "macro_avg_bpb,none": 0.8218445233768266,
+    "macro_avg_choice_logprob,none": -17.403691872693777,
+    "macro_avg_choice_logprob_norm,none": -1.2990532474044374,
+    "macro_avg_choice_prob_norm,none": 0.2759971207498611,
+    "macro_avg_logprob,none": -75.61122572286698,
+    "micro_avg_acc,none": 0.3819956184027086,
+    "micro_avg_acc_norm,none": 0.48396733718382795,
+    "micro_avg_bpb,none": 0.8218445233768266,
+    "micro_avg_choice_logprob,none": -17.403691872693777,
+    "micro_avg_choice_logprob_norm,none": -1.2990532474044374,
+    "micro_avg_choice_prob_norm,none": 0.2759971207498611,
+    "micro_avg_logprob,none": -75.61122572286698
+  },
+  "configs": {
+    "hellaswag_10shot": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_path": "hellaswag",
+      "description": "",
+      "doc_to_choice": "choices",
+      "doc_to_target": "{{label}}",
+      "doc_to_text": "{{query}}",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 10,
+      "output_type": "multiple_choice",
+      "process_docs": "def process_docs(dataset: datasets.Dataset) -> datasets.Dataset:\n    def _process_doc(doc):\n        ctx = doc[\"ctx_a\"] + \" \" + doc[\"ctx_b\"].capitalize()\n        out_doc = {\n            \"query\": preprocess(doc[\"activity_label\"] + \": \" + ctx),\n            \"choices\": [preprocess(ending) for ending in doc[\"endings\"]],\n            \"gold\": int(doc[\"label\"]),\n        }\n        return out_doc\n\n    return dataset.map(_process_doc)\n",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": [
+        "multiple_choice"
+      ],
+      "target_delimiter": " ",
+      "task": "hellaswag_10shot",
+      "task_alias": "hellaswag_10shot",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "hellaswag_10shot": []
+  },
+  "higher_is_better": {
+    "hellaswag_10shot": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "hellaswag_10shot": {
+      "effective": 10042,
+      "original": 10042
+    }
+  },
+  "n-shot": {
+    "hellaswag_10shot": 10
+  },
+  "results": {
+    "hellaswag_10shot": {
+      "acc,none": 0.3819956184027086,
+      "acc_norm,none": 0.48396733718382795,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "hellaswag_10shot",
+      "bpb,none": 0.8218445233768266,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -17.403691872693777,
+      "choice_logprob_norm,none": -1.2990532474044374,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2759971207498611,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -75.61122572286698,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "hellaswag_10shot": 1.0
+  }
+}

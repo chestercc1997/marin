@@ -1,0 +1,101 @@
+{
+  "results": {
+    "agieval_lsat_ar": {
+      "alias": "agieval_lsat_ar",
+      "acc,none": 0.2565217391304348,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.23043478260869565,
+      "acc_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "agieval_lsat_ar": []
+  },
+  "configs": {
+    "agieval_lsat_ar": {
+      "task": "agieval_lsat_ar",
+      "dataset_path": "hails/agieval-lsat-ar",
+      "test_split": "test",
+      "doc_to_text": "{{query}}",
+      "doc_to_target": "{{gold}}",
+      "doc_to_choice": "{{choices}}",
+      "process_results": "def process_results_mcqa(doc, results):\n    results = [result[0] for result in results]\n\n    gold = doc[\"gold\"]\n\n    acc = 1.0 if int(np.argmax(results)) in gold else 0.0\n    completion_len = np.array([float(len(i)) for i in doc[\"choices\"]])\n    acc_norm = 1.0 if int(np.argmax(results / completion_len)) in gold else 0.0\n\n    return {\n        \"acc\": acc,\n        \"acc_norm\": acc_norm,\n    }\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 3,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "agieval_lsat_ar": 1.0
+  },
+  "n-shot": {
+    "agieval_lsat_ar": 3
+  },
+  "higher_is_better": {
+    "agieval_lsat_ar": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "agieval_lsat_ar": {
+      "original": 230,
+      "effective": 230
+    }
+  },
+  "averages": {
+    "macro_avg_acc_norm,none": 0.23043478260869565,
+    "micro_avg_acc_norm,none": 0.23043478260869565,
+    "macro_avg_acc,none": 0.2565217391304348,
+    "micro_avg_acc,none": 0.2565217391304348
+  }
+}

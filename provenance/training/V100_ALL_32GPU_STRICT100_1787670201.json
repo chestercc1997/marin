@@ -1,0 +1,12 @@
+{
+  "completed_at_utc": "2026-08-25T15:03:21+00:00",
+  "error": "cannot read JSON /root/marin/provenance/NATIVE_TOKENIZATION_VERIFICATION.json: [Errno 2] No such file or directory: '/root/marin/provenance/NATIVE_TOKENIZATION_VERIFICATION.json'",
+  "error_type": "RuntimeError",
+  "manifest": "/root/marin/training/configs/V100_32GPU_CLUSTER.json",
+  "manifest_sha256": "c6c426d5f6acdefc71f8dc87f8ecacb9ce8cf423a96b2c65f9e1ab6e5857fc02",
+  "scope": "all-32gpu",
+  "stage": "strict100",
+  "state": "ERROR",
+  "training_execution_state": "UNKNOWN_MAY_HAVE_STARTED",
+  "training_stage_requested": true
+}

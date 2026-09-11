@@ -1,0 +1,29 @@
+{
+  "status": "PRECOMPUTED_FROM_LOCKED_CONTRACT",
+  "baseline_300m": {
+    "contract": "/root/marin/training/recipes/OFFICIAL_1X_CONTRACTS.json",
+    "steps": 11520,
+    "global_batch_sequences": 128,
+    "sequence_length": 4096,
+    "training_tokens": 6039797760,
+    "core_parameters": 301989888,
+    "source_plot_compute_pflop_days": 0.2265
+  },
+  "vertikv_300m": {
+    "contract": "/root/marin/training/recipes/VERTIKV_OURS_MARIN_CONTRACT.json",
+    "steps": 11520,
+    "global_batch_sequences": 128,
+    "sequence_length": 4096,
+    "training_tokens": 6039797760,
+    "added_parameters": 1181248,
+    "parameter_increase_fraction": 0.0039115481906467015
+  },
+  "plot_coordinate": {
+    "method": "source plot baseline coordinate scaled only by the core-plus-added parameter ratio at identical token count",
+    "formula": "0.22650 * (301989888 + 1181248) / 301989888",
+    "compute_pflop_days": 0.2273859656651815,
+    "absolute_increase_pflop_days": 0.0008859656651814779,
+    "relative_increase_fraction": 0.0039115481906467015
+  },
+  "scope_note": "This is a reproducible parameter-token proxy tied to the supplied plot coordinate. It is not a profiler measurement of elementwise gate/state operations or wall-clock hardware utilization. Full-run elapsed time and throughput are recorded separately after step 11520 completes."
+}

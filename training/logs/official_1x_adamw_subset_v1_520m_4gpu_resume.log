@@ -8821,7 +8821,7 @@
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25622 [3] NCCL INFO NET/Plugin: Could not find: libnccl-net.so. Using internal net plugin.
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25622 [3] NCCL INFO Failed to open libibverbs.so[.1]
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25622 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to =eth0
-[36m(train_lm_task pid=24061)[0m omlo-0:24061:25622 [3] NCCL INFO NET/Socket : Using [0]eth0:172.28.139.38<0>
+[36m(train_lm_task pid=24061)[0m omlo-0:24061:25622 [3] NCCL INFO NET/Socket : Using [0]eth0:192.0.2.254<0>
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25620 [1] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25620 [1] NCCL INFO Using network Socket
 [36m(train_lm_task pid=24061)[0m omlo-0:24061:25619 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so. 

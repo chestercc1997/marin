@@ -1,0 +1,5576 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.2723809214820203,
+    "macro_avg_bpb,none": 2.064521182844367,
+    "macro_avg_choice_logprob,none": -1.3982485254331087,
+    "macro_avg_choice_logprob_norm,none": -1.4194530405691135,
+    "macro_avg_choice_prob_norm,none": 0.2551227967413963,
+    "macro_avg_logprob,none": -1.4310170370948563,
+    "micro_avg_acc,none": 0.271969804871101,
+    "micro_avg_bpb,none": 2.059023801554106,
+    "micro_avg_choice_logprob,none": -1.3966421366863024,
+    "micro_avg_choice_logprob_norm,none": -1.4154079079052082,
+    "micro_avg_choice_prob_norm,none": 0.2547719171033538,
+    "micro_avg_logprob,none": -1.4272065427530494
+  },
+  "configs": {
+    "mmlu_abstract_algebra": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "abstract_algebra",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about abstract algebra.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_abstract_algebra",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_anatomy": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "anatomy",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about anatomy.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_anatomy",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_astronomy": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "astronomy",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about astronomy.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_astronomy",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_business_ethics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "business_ethics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about business ethics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_business_ethics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_clinical_knowledge": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "clinical_knowledge",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about clinical knowledge.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_clinical_knowledge",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_biology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_biology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college biology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_biology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_chemistry": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_chemistry",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college chemistry.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_chemistry",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_computer_science": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_computer_science",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college computer science.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_computer_science",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_mathematics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_mathematics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college mathematics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_mathematics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_medicine": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_medicine",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college medicine.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_medicine",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_college_physics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "college_physics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about college physics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_college_physics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_computer_security": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "computer_security",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about computer security.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_computer_security",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_conceptual_physics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "conceptual_physics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about conceptual physics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_conceptual_physics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_econometrics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "econometrics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about econometrics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_econometrics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_electrical_engineering": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "electrical_engineering",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about electrical engineering.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_electrical_engineering",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_elementary_mathematics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "elementary_mathematics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about elementary mathematics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_elementary_mathematics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_formal_logic": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "formal_logic",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about formal logic.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_formal_logic",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_global_facts": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "global_facts",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about global facts.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_global_facts",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_biology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_biology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school biology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_biology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_chemistry": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_chemistry",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school chemistry.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_chemistry",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_computer_science": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_computer_science",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school computer science.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_computer_science",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_european_history": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_european_history",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school european history.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_european_history",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_geography": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_geography",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school geography.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_geography",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_government_and_politics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_government_and_politics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school government and politics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_government_and_politics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_macroeconomics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_macroeconomics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school macroeconomics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_macroeconomics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_mathematics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_mathematics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school mathematics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_mathematics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_microeconomics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_microeconomics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school microeconomics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_microeconomics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_physics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_physics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school physics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_physics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_psychology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_psychology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school psychology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_psychology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_statistics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_statistics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school statistics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_statistics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_us_history": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_us_history",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school us history.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_us_history",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_high_school_world_history": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "high_school_world_history",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about high school world history.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_high_school_world_history",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_human_aging": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "human_aging",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about human aging.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_human_aging",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_human_sexuality": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "human_sexuality",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about human sexuality.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_human_sexuality",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_international_law": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "international_law",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about international law.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_international_law",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_jurisprudence": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "jurisprudence",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about jurisprudence.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_jurisprudence",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_logical_fallacies": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "logical_fallacies",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about logical fallacies.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_logical_fallacies",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_machine_learning": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "machine_learning",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about machine learning.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_stem_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_machine_learning",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_management": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "management",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about management.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_management",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_marketing": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "marketing",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about marketing.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_marketing",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_medical_genetics": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "medical_genetics",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about medical genetics.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_medical_genetics",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_miscellaneous": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "miscellaneous",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about miscellaneous.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_miscellaneous",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_moral_disputes": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "moral_disputes",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about moral disputes.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_moral_disputes",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_moral_scenarios": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "moral_scenarios",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about moral scenarios.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_moral_scenarios",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_nutrition": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "nutrition",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about nutrition.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_nutrition",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_philosophy": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "philosophy",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about philosophy.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_philosophy",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_prehistory": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "prehistory",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about prehistory.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_prehistory",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_professional_accounting": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "professional_accounting",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about professional accounting.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_professional_accounting",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_professional_law": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "professional_law",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about professional law.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_professional_law",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_professional_medicine": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "professional_medicine",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about professional medicine.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_professional_medicine",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_professional_psychology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "professional_psychology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about professional psychology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_professional_psychology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_public_relations": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "public_relations",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about public relations.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_public_relations",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_security_studies": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "security_studies",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about security studies.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_security_studies",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_sociology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "sociology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about sociology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_sociology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_us_foreign_policy": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "us_foreign_policy",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about us foreign policy.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_social_sciences_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_us_foreign_policy",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_virology": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "virology",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about virology.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_other_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_virology",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    },
+    "mmlu_world_religions": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "world_religions",
+      "dataset_path": "hails/mmlu_no_train",
+      "description": "The following are multiple choice questions (with answers) about world religions.\n\n",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "doc_to_target": "answer",
+      "doc_to_text": "{{question.strip()}}\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "fewshot_delimiter": "\n\n",
+      "fewshot_split": "dev",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": "mmlu_humanities_tasks",
+      "target_delimiter": " ",
+      "task": "mmlu_world_religions",
+      "task_alias": "mmlu",
+      "test_split": "test"
+    }
+  },
+  "group_subtasks": {
+    "mmlu": [
+      "mmlu_stem",
+      "mmlu_other",
+      "mmlu_social_sciences",
+      "mmlu_humanities"
+    ],
+    "mmlu_humanities": [
+      "mmlu_high_school_world_history",
+      "mmlu_moral_scenarios",
+      "mmlu_world_religions",
+      "mmlu_prehistory",
+      "mmlu_logical_fallacies",
+      "mmlu_jurisprudence",
+      "mmlu_high_school_us_history",
+      "mmlu_moral_disputes",
+      "mmlu_high_school_european_history",
+      "mmlu_philosophy",
+      "mmlu_international_law",
+      "mmlu_professional_law",
+      "mmlu_formal_logic"
+    ],
+    "mmlu_other": [
+      "mmlu_human_aging",
+      "mmlu_business_ethics",
+      "mmlu_medical_genetics",
+      "mmlu_professional_medicine",
+      "mmlu_management",
+      "mmlu_professional_accounting",
+      "mmlu_college_medicine",
+      "mmlu_marketing",
+      "mmlu_miscellaneous",
+      "mmlu_virology",
+      "mmlu_clinical_knowledge",
+      "mmlu_nutrition",
+      "mmlu_global_facts"
+    ],
+    "mmlu_social_sciences": [
+      "mmlu_human_sexuality",
+      "mmlu_sociology",
+      "mmlu_high_school_psychology",
+      "mmlu_high_school_government_and_politics",
+      "mmlu_econometrics",
+      "mmlu_us_foreign_policy",
+      "mmlu_high_school_macroeconomics",
+      "mmlu_high_school_microeconomics",
+      "mmlu_public_relations",
+      "mmlu_security_studies",
+      "mmlu_high_school_geography",
+      "mmlu_professional_psychology"
+    ],
+    "mmlu_stem": [
+      "mmlu_college_mathematics",
+      "mmlu_anatomy",
+      "mmlu_high_school_mathematics",
+      "mmlu_high_school_statistics",
+      "mmlu_high_school_physics",
+      "mmlu_college_physics",
+      "mmlu_conceptual_physics",
+      "mmlu_abstract_algebra",
+      "mmlu_astronomy",
+      "mmlu_college_computer_science",
+      "mmlu_electrical_engineering",
+      "mmlu_high_school_chemistry",
+      "mmlu_computer_security",
+      "mmlu_college_biology",
+      "mmlu_high_school_biology",
+      "mmlu_machine_learning",
+      "mmlu_elementary_mathematics",
+      "mmlu_college_chemistry",
+      "mmlu_high_school_computer_science"
+    ]
+  },
+  "groups": {
+    "mmlu": {
+      "acc,none": 0.271969804871101,
+      "acc_stderr,none": "N/A",
+      "alias": "mmlu",
+      "bpb,none": 2.064521182844367,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3982485254331085,
+      "choice_logprob_norm,none": -1.4194530405691133,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2551227967413963,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4310170370948563,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_humanities": {
+      "acc,none": 0.2554729011689692,
+      "acc_stderr,none": "N/A",
+      "alias": " - humanities"
+    },
+    "mmlu_other": {
+      "acc,none": 0.2700354039266173,
+      "acc_stderr,none": "N/A",
+      "alias": " - other"
+    },
+    "mmlu_social_sciences": {
+      "acc,none": 0.28761780955476113,
+      "acc_stderr,none": "N/A",
+      "alias": " - social sciences"
+    },
+    "mmlu_stem": {
+      "acc,none": 0.28322232794164287,
+      "acc_stderr,none": "N/A",
+      "alias": " - stem"
+    }
+  },
+  "higher_is_better": {
+    "mmlu": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_abstract_algebra": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_anatomy": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_astronomy": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_business_ethics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_clinical_knowledge": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_biology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_chemistry": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_computer_science": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_mathematics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_medicine": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_college_physics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_computer_security": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_conceptual_physics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_econometrics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_electrical_engineering": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_elementary_mathematics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_formal_logic": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_global_facts": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_biology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_chemistry": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_computer_science": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_european_history": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_geography": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_government_and_politics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_macroeconomics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_mathematics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_microeconomics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_physics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_psychology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_statistics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_us_history": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_high_school_world_history": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_human_aging": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_human_sexuality": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_humanities": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_international_law": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_jurisprudence": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_logical_fallacies": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_machine_learning": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_management": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_marketing": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_medical_genetics": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_miscellaneous": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_moral_disputes": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_moral_scenarios": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_nutrition": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_other": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_philosophy": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_prehistory": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_professional_accounting": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_professional_law": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_professional_medicine": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_professional_psychology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_public_relations": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_security_studies": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_social_sciences": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_sociology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_stem": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_us_foreign_policy": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_virology": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    },
+    "mmlu_world_religions": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": false,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": false,
+      "logprob": false
+    }
+  },
+  "n-samples": {
+    "mmlu_abstract_algebra": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_anatomy": {
+      "effective": 135,
+      "original": 135
+    },
+    "mmlu_astronomy": {
+      "effective": 152,
+      "original": 152
+    },
+    "mmlu_business_ethics": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_clinical_knowledge": {
+      "effective": 265,
+      "original": 265
+    },
+    "mmlu_college_biology": {
+      "effective": 144,
+      "original": 144
+    },
+    "mmlu_college_chemistry": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_college_computer_science": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_college_mathematics": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_college_medicine": {
+      "effective": 173,
+      "original": 173
+    },
+    "mmlu_college_physics": {
+      "effective": 102,
+      "original": 102
+    },
+    "mmlu_computer_security": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_conceptual_physics": {
+      "effective": 235,
+      "original": 235
+    },
+    "mmlu_econometrics": {
+      "effective": 114,
+      "original": 114
+    },
+    "mmlu_electrical_engineering": {
+      "effective": 145,
+      "original": 145
+    },
+    "mmlu_elementary_mathematics": {
+      "effective": 378,
+      "original": 378
+    },
+    "mmlu_formal_logic": {
+      "effective": 126,
+      "original": 126
+    },
+    "mmlu_global_facts": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_high_school_biology": {
+      "effective": 310,
+      "original": 310
+    },
+    "mmlu_high_school_chemistry": {
+      "effective": 203,
+      "original": 203
+    },
+    "mmlu_high_school_computer_science": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_high_school_european_history": {
+      "effective": 165,
+      "original": 165
+    },
+    "mmlu_high_school_geography": {
+      "effective": 198,
+      "original": 198
+    },
+    "mmlu_high_school_government_and_politics": {
+      "effective": 193,
+      "original": 193
+    },
+    "mmlu_high_school_macroeconomics": {
+      "effective": 390,
+      "original": 390
+    },
+    "mmlu_high_school_mathematics": {
+      "effective": 270,
+      "original": 270
+    },
+    "mmlu_high_school_microeconomics": {
+      "effective": 238,
+      "original": 238
+    },
+    "mmlu_high_school_physics": {
+      "effective": 151,
+      "original": 151
+    },
+    "mmlu_high_school_psychology": {
+      "effective": 545,
+      "original": 545
+    },
+    "mmlu_high_school_statistics": {
+      "effective": 216,
+      "original": 216
+    },
+    "mmlu_high_school_us_history": {
+      "effective": 204,
+      "original": 204
+    },
+    "mmlu_high_school_world_history": {
+      "effective": 237,
+      "original": 237
+    },
+    "mmlu_human_aging": {
+      "effective": 223,
+      "original": 223
+    },
+    "mmlu_human_sexuality": {
+      "effective": 131,
+      "original": 131
+    },
+    "mmlu_international_law": {
+      "effective": 121,
+      "original": 121
+    },
+    "mmlu_jurisprudence": {
+      "effective": 108,
+      "original": 108
+    },
+    "mmlu_logical_fallacies": {
+      "effective": 163,
+      "original": 163
+    },
+    "mmlu_machine_learning": {
+      "effective": 112,
+      "original": 112
+    },
+    "mmlu_management": {
+      "effective": 103,
+      "original": 103
+    },
+    "mmlu_marketing": {
+      "effective": 234,
+      "original": 234
+    },
+    "mmlu_medical_genetics": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_miscellaneous": {
+      "effective": 783,
+      "original": 783
+    },
+    "mmlu_moral_disputes": {
+      "effective": 346,
+      "original": 346
+    },
+    "mmlu_moral_scenarios": {
+      "effective": 895,
+      "original": 895
+    },
+    "mmlu_nutrition": {
+      "effective": 306,
+      "original": 306
+    },
+    "mmlu_philosophy": {
+      "effective": 311,
+      "original": 311
+    },
+    "mmlu_prehistory": {
+      "effective": 324,
+      "original": 324
+    },
+    "mmlu_professional_accounting": {
+      "effective": 282,
+      "original": 282
+    },
+    "mmlu_professional_law": {
+      "effective": 1534,
+      "original": 1534
+    },
+    "mmlu_professional_medicine": {
+      "effective": 272,
+      "original": 272
+    },
+    "mmlu_professional_psychology": {
+      "effective": 612,
+      "original": 612
+    },
+    "mmlu_public_relations": {
+      "effective": 110,
+      "original": 110
+    },
+    "mmlu_security_studies": {
+      "effective": 245,
+      "original": 245
+    },
+    "mmlu_sociology": {
+      "effective": 201,
+      "original": 201
+    },
+    "mmlu_us_foreign_policy": {
+      "effective": 100,
+      "original": 100
+    },
+    "mmlu_virology": {
+      "effective": 166,
+      "original": 166
+    },
+    "mmlu_world_religions": {
+      "effective": 171,
+      "original": 171
+    }
+  },
+  "n-shot": {
+    "mmlu_abstract_algebra": 5,
+    "mmlu_anatomy": 5,
+    "mmlu_astronomy": 5,
+    "mmlu_business_ethics": 5,
+    "mmlu_clinical_knowledge": 5,
+    "mmlu_college_biology": 5,
+    "mmlu_college_chemistry": 5,
+    "mmlu_college_computer_science": 5,
+    "mmlu_college_mathematics": 5,
+    "mmlu_college_medicine": 5,
+    "mmlu_college_physics": 5,
+    "mmlu_computer_security": 5,
+    "mmlu_conceptual_physics": 5,
+    "mmlu_econometrics": 5,
+    "mmlu_electrical_engineering": 5,
+    "mmlu_elementary_mathematics": 5,
+    "mmlu_formal_logic": 5,
+    "mmlu_global_facts": 5,
+    "mmlu_high_school_biology": 5,
+    "mmlu_high_school_chemistry": 5,
+    "mmlu_high_school_computer_science": 5,
+    "mmlu_high_school_european_history": 5,
+    "mmlu_high_school_geography": 5,
+    "mmlu_high_school_government_and_politics": 5,
+    "mmlu_high_school_macroeconomics": 5,
+    "mmlu_high_school_mathematics": 5,
+    "mmlu_high_school_microeconomics": 5,
+    "mmlu_high_school_physics": 5,
+    "mmlu_high_school_psychology": 5,
+    "mmlu_high_school_statistics": 5,
+    "mmlu_high_school_us_history": 5,
+    "mmlu_high_school_world_history": 5,
+    "mmlu_human_aging": 5,
+    "mmlu_human_sexuality": 5,
+    "mmlu_international_law": 5,
+    "mmlu_jurisprudence": 5,
+    "mmlu_logical_fallacies": 5,
+    "mmlu_machine_learning": 5,
+    "mmlu_management": 5,
+    "mmlu_marketing": 5,
+    "mmlu_medical_genetics": 5,
+    "mmlu_miscellaneous": 5,
+    "mmlu_moral_disputes": 5,
+    "mmlu_moral_scenarios": 5,
+    "mmlu_nutrition": 5,
+    "mmlu_philosophy": 5,
+    "mmlu_prehistory": 5,
+    "mmlu_professional_accounting": 5,
+    "mmlu_professional_law": 5,
+    "mmlu_professional_medicine": 5,
+    "mmlu_professional_psychology": 5,
+    "mmlu_public_relations": 5,
+    "mmlu_security_studies": 5,
+    "mmlu_sociology": 5,
+    "mmlu_us_foreign_policy": 5,
+    "mmlu_virology": 5,
+    "mmlu_world_religions": 5
+  },
+  "results": {
+    "mmlu": {
+      "acc,none": 0.271969804871101,
+      "acc_stderr,none": "N/A",
+      "alias": "mmlu",
+      "bpb,none": 2.064521182844367,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3982485254331085,
+      "choice_logprob_norm,none": -1.4194530405691133,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2551227967413963,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4310170370948563,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_abstract_algebra": {
+      "acc,none": 0.22,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1218538549742036,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.431374462008783,
+      "choice_logprob_norm,none": -1.4856119973665656,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25309125558385437,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4707570171356201,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_anatomy": {
+      "acc,none": 0.2962962962962963,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.058098231698866,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3927637151308507,
+      "choice_logprob_norm,none": -1.4111103965569989,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2569500564597725,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4265649866174768,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_astronomy": {
+      "acc,none": 0.17763157894736842,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0936186347687813,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4186219569171683,
+      "choice_logprob_norm,none": -1.4372182368303819,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24075040819078253,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4511858538577431,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_business_ethics": {
+      "acc,none": 0.22,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.2164800990987397,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4993856768143488,
+      "choice_logprob_norm,none": -1.5837212734167208,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.22768367834118586,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.5363469314575195,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_clinical_knowledge": {
+      "acc,none": 0.2981132075471698,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0459375917551914,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3914399633370818,
+      "choice_logprob_norm,none": -1.4029982308370876,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25361734665791275,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4181358733267155,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_biology": {
+      "acc,none": 0.20833333333333334,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.065180761351255,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.405480046334241,
+      "choice_logprob_norm,none": -1.425324898369324,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2500872521091591,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4314742220772638,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_chemistry": {
+      "acc,none": 0.3,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0432229054483053,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3784476648407786,
+      "choice_logprob_norm,none": -1.3787861155832744,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2553365399654892,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.416254196166992,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_computer_science": {
+      "acc,none": 0.33,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0408794423304233,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3757511658412118,
+      "choice_logprob_norm,none": -1.3900350032687614,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26730893114922444,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4146298313140868,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_mathematics": {
+      "acc,none": 0.27,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0873257511944243,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4024327167515558,
+      "choice_logprob_norm,none": -1.4253831009480444,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25384446417036866,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4468239593505858,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_medicine": {
+      "acc,none": 0.23699421965317918,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.06196335443337,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3996560030660223,
+      "choice_logprob_norm,none": -1.4113827491025381,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24837151392250267,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4292440855434174,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_college_physics": {
+      "acc,none": 0.3235294117647059,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0311582170075853,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3676801879584342,
+      "choice_logprob_norm,none": -1.368228608382011,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26217005358144313,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4078915913899739,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_computer_security": {
+      "acc,none": 0.2,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.112521512235292,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4263917640626118,
+      "choice_logprob_norm,none": -1.4632300699822118,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24395814196027704,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.464288330078125,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_conceptual_physics": {
+      "acc,none": 0.2978723404255319,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0373920723973584,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3758086995546397,
+      "choice_logprob_norm,none": -1.3794200786660153,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25850672554687393,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4122125706774122,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_econometrics": {
+      "acc,none": 0.23684210526315788,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1423385801047594,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.432838509334581,
+      "choice_logprob_norm,none": -1.4790193171137134,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24738547890260792,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4849559466044109,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_electrical_engineering": {
+      "acc,none": 0.2689655172413793,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0979108245764837,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3968170613686015,
+      "choice_logprob_norm,none": -1.4122965130115404,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2530165921109695,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.45416097312138,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_elementary_mathematics": {
+      "acc,none": 0.23015873015873015,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0831135861784373,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4110660897177538,
+      "choice_logprob_norm,none": -1.4352917919461452,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24937657430668622,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4439043090457009,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_formal_logic": {
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.158273280465502,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4421896605915334,
+      "choice_logprob_norm,none": -1.4905050264188384,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24453231087161204,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4960010392325265,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_global_facts": {
+      "acc,none": 0.33,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.037204943563761,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3843020218364588,
+      "choice_logprob_norm,none": -1.431148945595677,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2771039092882319,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4120828628540039,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_biology": {
+      "acc,none": 0.3225806451612903,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0438937505185235,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3869229431058405,
+      "choice_logprob_norm,none": -1.412155165898803,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26539495411947905,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4167191905360068,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_chemistry": {
+      "acc,none": 0.270935960591133,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.055813801202604,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.388086085249872,
+      "choice_logprob_norm,none": -1.3982088728179973,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2542905472734244,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4249815400598085,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_computer_science": {
+      "acc,none": 0.3,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0467537643049667,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3800953166018124,
+      "choice_logprob_norm,none": -1.3952863457615516,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2630512026105904,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4187016010284423,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_european_history": {
+      "acc,none": 0.24848484848484848,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0659671303073432,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3989918349418833,
+      "choice_logprob_norm,none": -1.4181549807418297,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2518863280301347,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4320192915020566,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_geography": {
+      "acc,none": 0.24242424242424243,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.046353387998878,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3846755200693184,
+      "choice_logprob_norm,none": -1.388712050147926,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.252572061455306,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4184240813207145,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_government_and_politics": {
+      "acc,none": 0.36787564766839376,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 1.9893364466776817,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3517604771142964,
+      "choice_logprob_norm,none": -1.3560070802350903,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.27461528356218984,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.3789029491997753,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_macroeconomics": {
+      "acc,none": 0.32564102564102565,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.048802031814703,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3955945788482937,
+      "choice_logprob_norm,none": -1.4374855954022687,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.269068961220356,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4201213518778484,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_mathematics": {
+      "acc,none": 0.28888888888888886,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1319544867643008,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4357057942924878,
+      "choice_logprob_norm,none": -1.506385198369891,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2610318358847862,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4777582415828,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_microeconomics": {
+      "acc,none": 0.23949579831932774,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0506011919450224,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.391065173332492,
+      "choice_logprob_norm,none": -1.4114108060446278,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2578968329520726,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4213684346495556,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_physics": {
+      "acc,none": 0.3509933774834437,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.03846932174392,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3712155020277155,
+      "choice_logprob_norm,none": -1.3719508066430501,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2593585667354077,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4129592630247407,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_psychology": {
+      "acc,none": 0.29541284403669726,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.026150658645608,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3765031533741168,
+      "choice_logprob_norm,none": -1.3764060664924873,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2556787453203229,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.40442061642988,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_statistics": {
+      "acc,none": 0.4722222222222222,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 1.913079903682601,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.281569790290413,
+      "choice_logprob_norm,none": -1.279559164142196,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.318112990188385,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.3260459414234869,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_us_history": {
+      "acc,none": 0.24019607843137256,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1264199468739102,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4473247316821365,
+      "choice_logprob_norm,none": -1.5054858950171386,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24724388194973324,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4739219908620798,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_high_school_world_history": {
+      "acc,none": 0.2616033755274262,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0626820418652825,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4042569484397194,
+      "choice_logprob_norm,none": -1.4164796713089645,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24651773975085045,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.42974224171055,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_human_aging": {
+      "acc,none": 0.21973094170403587,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0772225849290504,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4163797922699453,
+      "choice_logprob_norm,none": -1.4394725407250129,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24487747148504746,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4398209781390134,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_human_sexuality": {
+      "acc,none": 0.2748091603053435,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.051300975616159,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3945087086365064,
+      "choice_logprob_norm,none": -1.4012288989045805,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24948321179400865,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4218534877282063,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_humanities": {
+      "acc,none": 0.2554729011689692,
+      "acc_stderr,none": "N/A",
+      "alias": " - humanities"
+    },
+    "mmlu_international_law": {
+      "acc,none": 0.34710743801652894,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0053312516280957,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3633170840665463,
+      "choice_logprob_norm,none": -1.3619446027330613,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2637972578674794,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.389989703154761,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_jurisprudence": {
+      "acc,none": 0.21296296296296297,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.120003409807952,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4406771306742858,
+      "choice_logprob_norm,none": -1.4880416048952985,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24187603983440423,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4694743862858526,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_logical_fallacies": {
+      "acc,none": 0.25153374233128833,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1076484161094067,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.426083035372909,
+      "choice_logprob_norm,none": -1.4777633090122917,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25421146243420645,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4609105572378709,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_machine_learning": {
+      "acc,none": 0.15178571428571427,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.1090037889221245,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.42484363942119,
+      "choice_logprob_norm,none": -1.4530537079547685,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.23992303232826814,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4618500300816126,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_management": {
+      "acc,none": 0.3106796116504854,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0097200641861632,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3655963021848159,
+      "choice_logprob_norm,none": -1.361468154985073,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2610253375951547,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.393031796205391,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_marketing": {
+      "acc,none": 0.18803418803418803,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.116439909682913,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4307989424042034,
+      "choice_logprob_norm,none": -1.4624486761877802,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2398061887093059,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.467004356221256,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_medical_genetics": {
+      "acc,none": 0.22,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0699746967211183,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.404035774042118,
+      "choice_logprob_norm,none": -1.418802751292071,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24815881889316388,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.434797124862671,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_miscellaneous": {
+      "acc,none": 0.24904214559386972,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0874467320233627,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4142935434403785,
+      "choice_logprob_norm,none": -1.4402012860448414,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24810135599225755,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4469078168710683,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_moral_disputes": {
+      "acc,none": 0.2023121387283237,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0685922577047036,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4079788429371871,
+      "choice_logprob_norm,none": -1.4227389503309722,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24508081249596161,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.433838891156147,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_moral_scenarios": {
+      "acc,none": 0.2737430167597765,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.050764998107416,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3982367071501451,
+      "choice_logprob_norm,none": -1.4145191068353766,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25237644151805,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4214819764291773,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_nutrition": {
+      "acc,none": 0.27124183006535946,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0624297931881617,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4006914482048742,
+      "choice_logprob_norm,none": -1.4137626020353309,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24976268759654663,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4295673962512048,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_other": {
+      "acc,none": 0.2700354039266173,
+      "acc_stderr,none": "N/A",
+      "alias": " - other"
+    },
+    "mmlu_philosophy": {
+      "acc,none": 0.28938906752411575,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.042342713680917,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3840422616021395,
+      "choice_logprob_norm,none": -1.3901474147636235,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2547737289045354,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4156440937250756,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_prehistory": {
+      "acc,none": 0.2839506172839506,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.049192958996327,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3907496705077107,
+      "choice_logprob_norm,none": -1.3974620959890622,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25111348721533533,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4203923219515953,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_professional_accounting": {
+      "acc,none": 0.2872340425531915,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0488658337189656,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3936515655824833,
+      "choice_logprob_norm,none": -1.4112496745855885,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25570485516288954,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4201655759879037,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_professional_law": {
+      "acc,none": 0.24315514993481094,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.057390515634578,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.400629902485466,
+      "choice_logprob_norm,none": -1.4146868555114882,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24898309458760953,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4260744352228794,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_professional_medicine": {
+      "acc,none": 0.4485294117647059,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 1.945563859570358,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.315277500513108,
+      "choice_logprob_norm,none": -1.3344485745986825,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.3136211327764233,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.3485621038605184,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_professional_psychology": {
+      "acc,none": 0.2549019607843137,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0488502409122846,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3902344193120844,
+      "choice_logprob_norm,none": -1.3962036187875602,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25123144693351457,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4201547678779154,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_public_relations": {
+      "acc,none": 0.2545454545454545,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0614086186180822,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3965270863071038,
+      "choice_logprob_norm,none": -1.4054817785497615,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24890049210186366,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4288595719770951,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_security_studies": {
+      "acc,none": 0.3877551020408163,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.002373557013418,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.3624618860151558,
+      "choice_logprob_norm,none": -1.360036890785121,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26312078437833164,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.3879395854716399,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_social_sciences": {
+      "acc,none": 0.28761780955476113,
+      "acc_stderr,none": "N/A",
+      "alias": " - social sciences"
+    },
+    "mmlu_sociology": {
+      "acc,none": 0.263681592039801,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0521514427114553,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.400925910299444,
+      "choice_logprob_norm,none": -1.4154823148326652,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.24994096391028653,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4224429865974693,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_stem": {
+      "acc,none": 0.28322232794164287,
+      "acc_stderr,none": "N/A",
+      "alias": " - stem"
+    },
+    "mmlu_us_foreign_policy": {
+      "acc,none": 0.26,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.105057272567278,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4286094208556803,
+      "choice_logprob_norm,none": -1.479000094093296,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.25217552831320045,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4591145133972168,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_virology": {
+      "acc,none": 0.21686746987951808,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.080981911444268,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.413097114704998,
+      "choice_logprob_norm,none": -1.4321590205340684,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2444501736328496,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4424267447138408,
+      "logprob_stderr,none": "N/A"
+    },
+    "mmlu_world_religions": {
+      "acc,none": 0.26900584795321636,
+      "acc_stderr,none": "N/A",
+      "alias": "  - mmlu",
+      "bpb,none": 2.0668981107062634,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.4103030458596515,
+      "choice_logprob_norm,none": -1.4326187350524082,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2496924436269048,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -1.4326645979407238,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "mmlu": 2,
+    "mmlu_abstract_algebra": 1.0,
+    "mmlu_anatomy": 1.0,
+    "mmlu_astronomy": 1.0,
+    "mmlu_business_ethics": 1.0,
+    "mmlu_clinical_knowledge": 1.0,
+    "mmlu_college_biology": 1.0,
+    "mmlu_college_chemistry": 1.0,
+    "mmlu_college_computer_science": 1.0,
+    "mmlu_college_mathematics": 1.0,
+    "mmlu_college_medicine": 1.0,
+    "mmlu_college_physics": 1.0,
+    "mmlu_computer_security": 1.0,
+    "mmlu_conceptual_physics": 1.0,
+    "mmlu_econometrics": 1.0,
+    "mmlu_electrical_engineering": 1.0,
+    "mmlu_elementary_mathematics": 1.0,
+    "mmlu_formal_logic": 1.0,
+    "mmlu_global_facts": 1.0,
+    "mmlu_high_school_biology": 1.0,
+    "mmlu_high_school_chemistry": 1.0,
+    "mmlu_high_school_computer_science": 1.0,
+    "mmlu_high_school_european_history": 1.0,
+    "mmlu_high_school_geography": 1.0,
+    "mmlu_high_school_government_and_politics": 1.0,
+    "mmlu_high_school_macroeconomics": 1.0,
+    "mmlu_high_school_mathematics": 1.0,
+    "mmlu_high_school_microeconomics": 1.0,
+    "mmlu_high_school_physics": 1.0,
+    "mmlu_high_school_psychology": 1.0,
+    "mmlu_high_school_statistics": 1.0,
+    "mmlu_high_school_us_history": 1.0,
+    "mmlu_high_school_world_history": 1.0,
+    "mmlu_human_aging": 1.0,
+    "mmlu_human_sexuality": 1.0,
+    "mmlu_humanities": 2,
+    "mmlu_international_law": 1.0,
+    "mmlu_jurisprudence": 1.0,
+    "mmlu_logical_fallacies": 1.0,
+    "mmlu_machine_learning": 1.0,
+    "mmlu_management": 1.0,
+    "mmlu_marketing": 1.0,
+    "mmlu_medical_genetics": 1.0,
+    "mmlu_miscellaneous": 1.0,
+    "mmlu_moral_disputes": 1.0,
+    "mmlu_moral_scenarios": 1.0,
+    "mmlu_nutrition": 1.0,
+    "mmlu_other": 2,
+    "mmlu_philosophy": 1.0,
+    "mmlu_prehistory": 1.0,
+    "mmlu_professional_accounting": 1.0,
+    "mmlu_professional_law": 1.0,
+    "mmlu_professional_medicine": 1.0,
+    "mmlu_professional_psychology": 1.0,
+    "mmlu_public_relations": 1.0,
+    "mmlu_security_studies": 1.0,
+    "mmlu_social_sciences": 2,
+    "mmlu_sociology": 1.0,
+    "mmlu_stem": 2,
+    "mmlu_us_foreign_policy": 1.0,
+    "mmlu_virology": 1.0,
+    "mmlu_world_religions": 1.0
+  }
+}

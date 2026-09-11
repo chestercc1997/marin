@@ -1,0 +1,66 @@
+2026-09-10T13:03:54 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T13:03:54 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/step-10240
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-10T13:03:54 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-10T13:04:02 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-10T13:04:02 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-10T13:04:09 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T13:04:11 - 0 - lm-eval - task.py:992 - WARNING :: [Task: social_iqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10T13:04:11 - 0 - lm-eval - task.py:992 - WARNING :: [Task: social_iqa] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-09-10T13:04:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:4.3s/it remaining:00:00 elapsed:00:04 postfix:-
+2026-09-10T13:04:13 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-09-10T13:04:13 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 801705024 parameters in the model.
+2026-09-10T13:04:13 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-10T13:04:13 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-10T13:04:13 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for social_iqa on rank 0...
+2026-09-10T13:04:30 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-10T13:04:30 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-10T13:04:32 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/1163264 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-10T13:04:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 8.19ktok/1.16Mtok rate:998.0tok/s remaining:19:17 elapsed:00:10 postfix:padding=117/12288 = 0.01, this_padding=15/4096= 0.00
+2026-09-10T13:04:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 61.4ktok/1.16Mtok rate:5,143.4tok/s remaining:03:34 elapsed:00:20 postfix:padding=1233/65536 = 0.02, this_padding=124/4096= 0.03
+2026-09-10T13:05:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 115ktok/1.16Mtok rate:5,246.3tok/s remaining:03:19 elapsed:00:30 postfix:padding=2527/118784 = 0.02, this_padding=193/4096= 0.05
+2026-09-10T13:05:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 156ktok/1.16Mtok rate:4,117.4tok/s remaining:04:04 elapsed:00:41 postfix:padding=3316/159744 = 0.02, this_padding=28/4096= 0.01
+2026-09-10T13:05:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 209ktok/1.16Mtok rate:5,127.5tok/s remaining:03:06 elapsed:00:51 postfix:padding=5027/212992 = 0.02, this_padding=10/4096= 0.00
+2026-09-10T13:05:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 262ktok/1.16Mtok rate:5,182.3tok/s remaining:02:53 elapsed:01:02 postfix:padding=6472/266240 = 0.02, this_padding=192/4096= 0.05
+2026-09-10T13:05:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 315ktok/1.16Mtok rate:5,180.0tok/s remaining:02:43 elapsed:01:12 postfix:padding=7915/319488 = 0.02, this_padding=18/4096= 0.00
+2026-09-10T13:05:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 369ktok/1.16Mtok rate:5,186.9tok/s remaining:02:33 elapsed:01:22 postfix:padding=9034/372736 = 0.02, this_padding=47/4096= 0.01
+2026-09-10T13:06:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 422ktok/1.16Mtok rate:5,186.1tok/s remaining:02:22 elapsed:01:32 postfix:padding=10645/425984 = 0.02, this_padding=182/4096= 0.04
+2026-09-10T13:06:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 475ktok/1.16Mtok rate:5,134.2tok/s remaining:02:14 elapsed:01:43 postfix:padding=11782/479232 = 0.02, this_padding=58/4096= 0.01
+2026-09-10T13:06:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 528ktok/1.16Mtok rate:5,199.5tok/s remaining:02:02 elapsed:01:53 postfix:padding=12997/532480 = 0.02, this_padding=12/4096= 0.00
+2026-09-10T13:06:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 582ktok/1.16Mtok rate:5,146.7tok/s remaining:01:53 elapsed:02:03 postfix:padding=14111/585728 = 0.02, this_padding=81/4096= 0.02
+2026-09-10T13:06:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 635ktok/1.16Mtok rate:5,165.4tok/s remaining:01:42 elapsed:02:14 postfix:padding=15469/638976 = 0.02, this_padding=87/4096= 0.02
+2026-09-10T13:06:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 688ktok/1.16Mtok rate:5,191.4tok/s remaining:01:31 elapsed:02:24 postfix:padding=16644/692224 = 0.02, this_padding=113/4096= 0.03
+2026-09-10T13:07:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 741ktok/1.16Mtok rate:5,182.5tok/s remaining:01:21 elapsed:02:34 postfix:padding=17759/745472 = 0.02, this_padding=87/4096= 0.02
+2026-09-10T13:07:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 795ktok/1.16Mtok rate:5,204.2tok/s remaining:01:10 elapsed:02:44 postfix:padding=19051/798720 = 0.02, this_padding=61/4096= 0.01
+2026-09-10T13:07:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 848ktok/1.16Mtok rate:5,177.6tok/s remaining:01:00 elapsed:02:55 postfix:padding=20092/851968 = 0.02, this_padding=11/4096= 0.00
+2026-09-10T13:07:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 901ktok/1.16Mtok rate:5,142.1tok/s remaining:00:50 elapsed:03:05 postfix:padding=21580/905216 = 0.02, this_padding=169/4096= 0.04
+2026-09-10T13:07:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 954ktok/1.16Mtok rate:5,185.1tok/s remaining:00:40 elapsed:03:15 postfix:padding=22997/958464 = 0.02, this_padding=58/4096= 0.01
+2026-09-10T13:07:58 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.01Mtok/1.16Mtok rate:5,190.8tok/s remaining:00:29 elapsed:03:26 postfix:padding=24275/1011712 = 0.02, this_padding=36/4096= 0.01
+2026-09-10T13:08:08 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.06Mtok/1.16Mtok rate:5,199.9tok/s remaining:00:19 elapsed:03:36 postfix:padding=25392/1064960 = 0.02, this_padding=32/4096= 0.01
+2026-09-10T13:08:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.11Mtok/1.16Mtok rate:5,207.8tok/s remaining:00:09 elapsed:03:46 postfix:padding=26670/1118208 = 0.02, this_padding=111/4096= 0.03
+2026-09-10T13:08:27 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 5862 loglikelihoods.
+2026-09-10T13:08:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.16Mtok/1.16Mtok rate:5,190.4tok/s remaining:00:00 elapsed:03:55 postfix:padding=28791/1163264 = 0.02, this_padding=1171/4096= 0.29
+2026-09-10T13:08:30 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-10T13:08:30 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-10T13:08:30 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-10T13:08:30 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...

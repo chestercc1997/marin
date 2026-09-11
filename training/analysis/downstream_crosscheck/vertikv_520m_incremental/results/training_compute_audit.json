@@ -1,0 +1,10 @@
+{
+  "training_tokens": 10737418240,
+  "core_parameters": 536870912,
+  "added_parameters": 2099264,
+  "baseline_compute_pflop_days": 0.56879,
+  "compute_pflop_days": 0.5710140735042095,
+  "formula": "0.56879 * (536870912 + 2099264) / 536870912",
+  "scope_note": "Same-token parameter proxy used in earlier figures; not measured hardware FLOPs.",
+  "run_contract": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/520m/full/RUN_CONTRACT.json"
+}

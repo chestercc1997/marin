@@ -1,0 +1,210 @@
+% ==============================================================
+\section{Experimental Configurations and Parameter Accounting}
+\label{app:experimental_details}
+
+\paragraph{Model configurations.}
+Table~\ref{tab:appendix_model_config} lists the architectural dimensions,
+final training steps, target global batch sizes, and token budgets used in the
+main experiments and scaling analysis. All configurations use 4,096-token
+sequences. The rounded token totals in the table are the target budgets implied
+by the listed final step, global batch, and sequence length; the scaling fits
+use the per-run recorded token totals from the archived logs. The 150M, 200M,
+300M, and 700M models use tied input and output embeddings. The 500M model
+instead uses separate input and output matrices. For the parameter-aware 6ND
+compute axis, we exclude the input embedding matrix at every scale and charge
+the untied 500M output projection as a non-embedding matrix. All
+configurations use $H=H_{KV}$ and $d_{\mathrm{ff}}=4d_{\mathrm{model}}$.
+
+\begin{table*}[!t]
+\centering
+\caption{Model configurations and target training budgets.}
+\label{tab:appendix_model_config}
+\setlength{\tabcolsep}{5.0pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Scale & Layers & $d_{\mathrm{model}}$ & $H_{KV}$ &
+$d_{\mathrm{ff}}$ & Final step & Batch & Target tokens \\
+\midrule
+150M & 12 & 768   & 12 & 3,072 & 1,750 & 416 & 2.981888B \\
+200M & 12 & 896   & 14 & 3,584 & 2,325 & 420 & 3.999744B \\
+300M & 16 & 1,024 & 16 & 4,096 & 3,500 & 416 & 5.963776B \\
+500M & 16 & 1,280 & 16 & 5,120 & 5,860 & 416 & 9.985065B \\
+700M & 16 & 1,536 & 24 & 6,144 & 8,166 & 416 & 13.914341B \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\paragraph{Gate-parameter accounting.}
+The model variants are summarized in Table~\ref{tab:variant_definitions}.
+Let $D=d_{\mathrm{model}}$, let $H_{KV}$ denote the number of K/V heads, and
+let $D_{KV}$ denote the flattened K/V width. Each variant uses separate K/V
+write gates and separate K/V read gates in every layer. The non-affine
+read-side RMSNorm modules in Dyn-Elem-AR and VertiKV do not add trainable
+parameters. The final $+2$ term in their parameter formulas comes from the K
+and V retention logits.
+
+\paragraph{Parameter counts.}
+Table~\ref{tab:appendix_parameter_counts} gives the parameter count for every
+scale--method combination used in the main comparisons. Total parameters
+include the embedding matrices, while ``Non-emb.'' denotes the canonical
+measured quantity used as $N_{\mathrm{ne}}$ in the compute calculation. For
+tied configurations, this subtracts one 50,304-token input embedding matrix.
+For the untied 500M configuration, this subtracts the input embedding matrix
+and charges the output language-modeling projection as non-embedding compute.
+Added parameters and percentages are measured relative to the Baseline at the
+same scale. Because the gate modules are non-embedding parameters, their
+absolute increase is the same in the total and non-embedding columns.
+
+\begin{table*}[!t]
+\centering
+\caption{Parameter counts across model scales.}
+\label{tab:appendix_parameter_counts}
+\small
+\renewcommand{\arraystretch}{0.87}
+\setlength{\tabcolsep}{5.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Scale & Method & Total params & Non-emb. params & Added params &
+Total overhead \\
+\midrule
+\multirow{7}{*}{150M} & Baseline & 151,898,880 & 113,265,408 & -- & -- \\
+ & Dyn-Head & 152,341,824 & 113,708,352 & 442,944 & 0.29\% \\
+ & Static-Elem & 151,935,744 & 113,302,272 & 36,864 & 0.02\% \\
+ & Static-Head & 151,899,456 & 113,265,984 & 576 & 0.00\% \\
+ & Dyn-Elem & 180,247,296 & 141,613,824 & 28,348,416 & 18.66\% \\
+ & Dyn-Elem-AR & 180,247,320 & 141,613,848 & 28,348,440 & 18.66\% \\
+ & VertiKV & 152,341,848 & 113,708,376 & 442,968 & 0.29\% \\
+\midrule
+\multirow{7}{*}{200M} & Baseline & 199,235,456 & 154,163,072 & -- & -- \\
+ & Dyn-Head & 199,838,240 & 154,765,856 & 602,784 & 0.30\% \\
+ & Static-Elem & 199,278,464 & 154,206,080 & 43,008 & 0.02\% \\
+ & Static-Head & 199,236,128 & 154,163,744 & 672 & 0.00\% \\
+ & Dyn-Elem & 237,813,632 & 192,741,248 & 38,578,176 & 19.36\% \\
+ & Dyn-Elem-AR & 237,813,656 & 192,741,272 & 38,578,200 & 19.36\% \\
+ & VertiKV & 199,838,264 & 154,765,880 & 602,808 & 0.30\% \\
+\midrule
+\multirow{7}{*}{300M} & Baseline & 319,980,544 & 268,469,248 & -- & -- \\
+ & Dyn-Head & 321,030,144 & 269,518,848 & 1,049,600 & 0.33\% \\
+ & Static-Elem & 320,046,080 & 268,534,784 & 65,536 & 0.02\% \\
+ & Static-Head & 319,981,568 & 268,470,272 & 1,024 & 0.00\% \\
+ & Dyn-Elem & 387,154,944 & 335,643,648 & 67,174,400 & 20.99\% \\
+ & Dyn-Elem-AR & 387,154,976 & 335,643,680 & 67,174,432 & 20.99\% \\
+ & VertiKV & 321,030,176 & 269,518,880 & 1,049,632 & 0.33\% \\
+\midrule
+\multirow{7}{*}{500M} & Baseline & 548,250,880 & 483,861,760 & -- & -- \\
+ & Dyn-Head & 549,562,624 & 485,173,504 & 1,311,744 & 0.24\% \\
+ & Static-Elem & 548,332,800 & 483,943,680 & 81,920 & 0.01\% \\
+ & Static-Head & 548,251,904 & 483,862,784 & 1,024 & 0.00\% \\
+ & Dyn-Elem & 653,190,400 & 588,801,280 & 104,939,520 & 19.14\% \\
+ & Dyn-Elem-AR & 653,190,432 & 588,801,312 & 104,939,552 & 19.14\% \\
+ & VertiKV & 549,562,656 & 485,173,536 & 1,311,776 & 0.24\% \\
+\midrule
+\multirow{7}{*}{700M} & Baseline & 681,297,408 & 604,030,464 & -- & -- \\
+ & Dyn-Head & 683,658,240 & 606,391,296 & 2,360,832 & 0.35\% \\
+ & Static-Elem & 681,395,712 & 604,128,768 & 98,304 & 0.01\% \\
+ & Static-Head & 681,298,944 & 604,032,000 & 1,536 & 0.00\% \\
+ & Dyn-Elem & 832,390,656 & 755,123,712 & 151,093,248 & 22.18\% \\
+ & Dyn-Elem-AR & 832,390,688 & 755,123,744 & 151,093,280 & 22.18\% \\
+ & VertiKV & 683,658,272 & 606,391,328 & 2,360,864 & 0.35\% \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The parameter counts separate two comparison regimes. Dyn-Head, the static
+variants, and VertiKV add no more than 0.35\% to the total parameter count
+across the five scales. Dyn-Elem and Dyn-Elem-AR use element-wise dynamic
+projections and add 18.7--22.2\% parameters. We retain them as high-capacity
+controls and use their measured non-embedding counts directly in the 6ND
+calculation rather than treating them as nominally size-matched models.
+
+\paragraph{Compute accounting.}
+For the scaling comparisons, we use the standard 6ND approximation
+\citep{kaplan2020scaling},
+\begin{equation}
+C_{\mathrm{6ND}} = 6N_{\mathrm{ne}}D_{\mathrm{actual}},
+\label{eq:compute_accounting}
+\end{equation}
+which assigns six FLOPs to each non-embedding parameter for every recorded
+training token, accounting for the forward and backward passes. Here,
+$N_{\mathrm{ne}}$ is the measured non-embedding count for each variant,
+including all gate and retention parameters. Embedding parameters are excluded
+as described above. $D_{\mathrm{actual}}$ is the recorded number of training
+tokens from the archived run logs; Table~\ref{tab:appendix_model_config}
+shows the corresponding target budgets. We convert FLOPs to PFLOP-days by
+dividing by $8.64\times10^{19}$, so one PFLOP-day corresponds to one PFLOP/s
+sustained for one day.
+
+\paragraph{Evaluation sets and aggregation.}
+The validation domains are drawn from C4 \citep{raffel2020c4}, Dolma
+\citep{soldaini2024dolma}, the ICE corpus \citep{greenbaum1996ice}, M2D2
+\citep{reid2022m2d2}, the Pile \citep{gao2021pile}, and WikiText-103
+\citep{merity2017pointer}. Table~\ref{tab:appendix_eval_sets} lists the
+validation domains and downstream tasks used in the main paper. Validation CE
+is averaged equally across the 11 domains. For downstream evaluation, we
+first average the 12 MMLU evaluator outputs into a single MMLU score and then
+average the ten task scores with equal weight. The non-MMLU tasks use the native
+OLMo task-specific multiple-choice evaluators and their standard prompt and
+scoring configurations. MMLU is evaluated over four subject groups (stem,
+humanities, social sciences, and other) under three evaluator variants:
+prompt-variation evaluation, 5-shot multiple-choice evaluation on validation,
+and 5-shot multiple-choice evaluation on test, yielding the 12 outputs that
+are averaged into one MMLU family score.
+
+\begin{table*}[!t]
+\centering
+\caption{Validation datasets and downstream evaluation tasks used for aggregate results.}
+\label{tab:appendix_eval_sets}
+\small
+\setlength{\tabcolsep}{5.5pt}
+\renewcommand{\arraystretch}{1.18}
+
+\begin{tabular*}{\textwidth}{
+    @{\extracolsep{\fill}}
+    c c c c c c
+    @{}
+}
+\toprule
+
+\multicolumn{6}{c}{\textbf{Validation Datasets}} \\
+\midrule
+C4
+& Dolma Books
+& Dolma Common Crawl
+& Dolma PeS2o
+& Dolma Reddit
+& Dolma Stack
+\\
+
+Dolma Wiki
+& ICE
+& M2D2 S2ORC
+& Pile
+& WikiText-103
+& 
+\\
+
+
+
+\midrule
+
+\multicolumn{6}{c}{\textbf{Downstream Tasks}} \\
+\midrule
+PIQA
+& HellaSwag
+& WinoGrande
+& OpenBookQA
+& SciQ
+& ARC-Easy
+\\
+
+CommonsenseQA
+& SocialIQA
+& MMLU
+& Basic Arithmetic
+&
+&
+\\
+
+\bottomrule
+\end{tabular*}
+\end{table*}

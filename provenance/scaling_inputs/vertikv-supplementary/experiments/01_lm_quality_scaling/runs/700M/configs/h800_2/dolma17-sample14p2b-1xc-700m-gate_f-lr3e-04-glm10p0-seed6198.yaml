@@ -1,0 +1,381 @@
+run_name: dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198
+seed: 6198
+dry_run: false
+wandb:
+  entity: anonymous
+  project: abc-llm-dolma17-1xc-sample14p2b-700m
+  group: dolma17_sample14p2b_1xc_700m
+  name: dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198
+  tags:
+  - dolma17
+  - sample14p2b
+  - 1xc
+  - 700m
+  - gate_f
+model:
+  d_model: 1536
+  n_heads: 24
+  n_layers: 16
+  mlp_ratio: 8
+  weight_tying: true
+  alibi: false
+  rope: true
+  flash_attention: true
+  attention_dropout: 0.0
+  attention_layer_norm: false
+  clip_qkv: null
+  include_bias: false
+  block_type: llama
+  layer_norm_type: rms
+  layer_norm_with_affine: true
+  layer_norm_eps: 1e-6
+  bias_for_layer_norm: false
+  attention_layer_norm_with_affine: false
+  activation_type: swiglu
+  residual_dropout: 0.0
+  embedding_dropout: 0.0
+  max_sequence_length: 4096
+  vocab_size: 50280
+  embedding_size: 50304
+  eos_token_id: 0
+  pad_token_id: 1
+  init_device: cuda
+  init_fn: normal
+  init_std: 0.02
+  init_cutoff_factor: 3
+  ddp_find_unused_parameters: false
+activation_checkpointing: whole_layer
+ddp:
+  grad_sync_mode: batch
+  find_unused_params: false
+compile: null
+optimizer:
+  name: adamw
+  learning_rate: 0.0003
+  weight_decay: 0.1
+  gate_lr_multiplier: 10.0
+  eps: 1e-8
+  decay_norm_and_bias: false
+  decay_embeddings: false
+  betas:
+  - 0.9
+  - 0.95
+  metrics_log_interval: 10
+scheduler:
+  name: cosine_with_warmup
+  t_warmup: 816
+  alpha_f: 0.1
+  warmup_min_lr: 0
+tokenizer:
+  identifier: /cluster/ABC-LLM/olmo_data/tokenizers/allenai_gpt-neox-olmo-dolma-v1_5.json
+  truncate_direction: right
+save_folder: /cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_700m_20260712/workspace/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198
+save_overwrite: false
+save_interval_unsharded: 800
+save_num_unsharded_checkpoints_to_keep: -1
+load_path: null
+max_duration: 8166
+stop_at: 8166
+global_train_batch_size: 416
+device_train_microbatch_size: 4
+precision: amp_bf16
+distributed_strategy: ddp
+gen1_gc_interval: 1
+max_grad_norm: 1.0
+max_grad_norm_ratio: null
+speed_monitor:
+  window_size: 20
+eval_interval: 800
+eval_subset_num_batches: 50
+device_eval_batch_size: 2
+evaluators:
+- label: all-small-ppl-validation
+  data:
+    num_workers: 0
+    drop_last: true
+    datasets:
+      c4_en-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/c4_en/part-0-00000.npy
+      dolma_books-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_books/part-0-00000.npy
+      dolma_common-crawl-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_common-crawl/part-0-00000.npy
+      dolma_pes2o-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_pes2o/part-0-00000.npy
+      dolma_reddit-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_reddit/part-0-00000.npy
+      dolma_stack-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_stack/part-0-00000.npy
+      dolma_wiki-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/dolma_wiki/part-0-00000.npy
+      ice-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/ice/part-0-00000.npy
+      m2d2_s2orc-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/m2d2_s2orc/part-0-00000.npy
+      pile-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/pile/part-0-00000.npy
+      wikitext_103-validation:
+      - /cluster/ABC-LLM/local_dolma_data/eval-data/wikitext_103/part-0-00000.npy
+    paths: null
+  type: lm
+  subset_num_batches: null
+data:
+  pad_direction: right
+  num_workers: 8
+  drop_last: true
+  pin_memory: true
+  prefetch_factor: 4
+  persistent_workers: true
+  timeout: 0
+  instance_filter:
+    repetition_max_period: 13
+    repetition_min_period: 1
+    repetition_max_count: 32
+  paths:
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/books/window-00-d9783dc06a2f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/books/window-01-03051d6ed737.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/books/window-02-1c4f0eade2ad.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-00-527f602c5847.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-01-88a7255858fa.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-02-ebadb970afc2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-03-ce710644b208.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-04-17f3421a1df4.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-05-723be41d4bee.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-06-2a46e20bc00a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-07-c9a57dd72b59.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-08-0a97c1b89465.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-09-0e41a82b0c07.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-10-b72bc9fdbdea.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-11-bc251b3addc4.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-12-880c1bef3c82.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-13-61ead07417da.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-14-f55e255004ed.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/pes2o/window-15-b7b15ecbd8bc.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/wiki/window-00-464db02158ef.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/wiki/window-01-f273ab1370bb.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-00-9a313d178cb2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-01-c2abe8456a70.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-02-782a88322237.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-03-43ff5f9ed354.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-04-9d7089feedee.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-05-819a47a23e98.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-06-3f5314b75740.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-07-3307f1e1b9ce.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-08-56be56c3dd6e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-09-7ba9cafe1b97.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-10-1f07fae1fb7d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-11-6551955fecfa.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-12-4ff8ba320b56.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-13-2035e3ce3991.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-14-d01bd32753e3.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/megawika/window-15-3e902aa35d99.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-00-108cdac14ffd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-01-74dbb48ff57f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-02-bbc48f1cb92e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-03-a52c46ec7e3e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-04-f63fb5af43f2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-05-dffd20e27595.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-06-fa2b8338c51f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-07-cfaaf7584e48.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-08-a8b70793606f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-09-ff278a758d19.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-10-8b0f55da8c75.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-11-f5941d77e8d9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-12-e91175a2d794.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-13-909bf8391a11.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-14-efb1560fa764.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/stackexchange/window-15-0ad8cb41c86b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-00-fc218de62532.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-01-a3d8dbddb8da.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-02-64177e3cafe1.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-03-f2fcda9cf752.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-04-edc823d57931.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-05-7f315b0ac618.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-06-8efd1dc7f0c8.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-07-455745e3a4a7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-08-5d0efd7f1b95.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-09-6e3cbbfb5ec8.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-10-4b5099dec10e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-11-0c5dda2e0fcf.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-12-fe4a52c5f627.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-13-0fa5b2edfa3d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-14-40ac289579f8.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/arxiv/window-15-42183614f430.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-00-e8f9f344610a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-01-fbb4f839a62f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-02-b37f5ca1ae88.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-03-99e4cf03cf92.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-04-971d7826b237.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-05-8628838dc4e4.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-06-ed8cb8a73ade.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-07-f943cae2166d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-08-0dc3bc82a05b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-09-12ece463c7ba.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-10-c07e7128e063.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-11-0e819a0ba4f1.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-12-76158dfc627a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-13-38c8dbbdfb97.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-14-0b4577cae82a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/algebraic_stack/window-15-349cd6eb3ad8.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-00-e120cf067651.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-01-5bd66bc3b216.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-02-f9528be8bf19.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-03-22b60a2bece6.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-04-db2e24a0eb50.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-05-1b59488bdae7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-06-423fb7ff0456.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-07-708fc447032e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-08-33f4d26ab9fd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-09-831a15d46ae5.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-10-72b20944d2cd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-11-095e738a6cfd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/openwebmath/window-12-72863608e338.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-00-405bcfbd6652.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-01-241a38f48475.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-02-cec2a0029d35.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-03-8990b42d63a2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-04-340838711417.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-05-f38adedaa923.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-06-756c1cf09ea7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-07-b881f70fd232.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-08-307f4fdf6554.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-09-dd9af6fc29a2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-10-b6af6051f3e9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-11-499ded494fb6.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-12-aa095dd2e0ee.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-13-356996b2d68b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-14-abf22543d1cb.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/tulu_flan/window-15-674bd28fc922.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-00-e7eb50423abc.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-01-8ae4658bafdb.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-02-e65df7c438ec.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-03-5efecb390ba9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-04-d72ab2d4ad08.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-05-fba9fcea5a8b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-06-edcae45273e7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-07-909647be72ef.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-08-adf71d3894d9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-09-c5f44d0a2a47.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-10-13b2cbc13497.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-11-243d289a739e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-12-d21fd3fb02da.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-13-135598051520.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-14-fbfae5ebf704.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_news/window-15-15e96b579ace.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-00-3fc2ca7cca0b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-01-b8889cbff783.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-02-f544daeadbf9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-03-96ffd204ca3e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-04-0cf542d288d3.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-05-3ac1b5dd04c0.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-06-cfadeff2a4a6.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-07-104b98766f6e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-08-624b317b997d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-09-e9c646dd7dcf.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-10-5fa00b54e62f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-11-b6c95f863bb7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-12-35debc48831e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-13-a421b5324e38.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-14-108a93a89458.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/starcoder/window-15-e837c77b4c2e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-00-9db33565f43c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-01-badfe5c8ed05.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-02-1d1c35d71259.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-03-fbbaee5dc209.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-04-614b403b42e0.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-05-3a145a363d32.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-06-73c05beb56e5.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-07-43985393d4ce.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-08-b9b85fb0009b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-09-0e15675a35a7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-10-ffa521afcc61.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-11-85af31aa8247.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-12-ea0309ffa8df.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-13-50587d53ae8b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-14-ebc44fe8ba4c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/c4/window-15-456a151d2900.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-00-ae61ffaf6c2e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-01-975cd893453d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-02-ea6bf75269ea.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-03-b4ae99dffc4a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-04-bb232045f094.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-05-145ca60991da.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-06-23a3783a2145.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-07-a0effc671fab.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-08-bed1db7d411c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-09-3fbdc0e15df9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-10-2920abb83031.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-11-cd9294e88558.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-12-07b632372302.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-13-db98e3d99973.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-14-c6e7e7656f2b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/reddit/window-15-a8ec089d916b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-00-4233b6304455.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-01-d8b331fa2161.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-02-ca9e73043717.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-03-b1e299183a7f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-04-f0c7c52f59e9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-05-e7cf60ee11bd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-06-89bdb55e5aad.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-07-c39ce1b48f75.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-08-db2b2a31ee89.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-09-080a2a96b734.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-10-2fb754858f69.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-11-1bc0763fdb0b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-12-8f63289cd2ee.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-13-e2b851040055.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-14-d95ca8da03c8.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/falcon_refinedweb/window-15-a8be210ccf72.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-00-be0e43e86c30.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-01-cc99a6d1b37c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-02-93271ef14790.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-03-1afa3e66cc28.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-04-74cdb6855df6.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-05-45b11fec473f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-06-39e46bb20d12.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-07-9d99b3679174.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-08-4f16f97c341c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-09-ba03b3c7cc85.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-10-9c7d7caa509a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-11-d022153f26c9.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-12-5ffe5e042936.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-13-5c3fc669caf6.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-14-2f1cb8ea6967.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_head/window-15-40839285b7dc.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-00-61eb86e7eb9a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-01-858ef63499ac.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-02-a9783c4ab9c2.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-03-76fd1bb27e5b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-04-1a3c9c69b49a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-05-9ec42eb7461f.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-06-8f1edb0e9d6b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-07-1885184432b7.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-08-15007cd21541.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-09-1a9cca04409e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-10-7cc711f2a14b.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-11-f96fc9fe6f29.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-12-603250f98cf3.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-13-3c8b31febbcf.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-14-685716548a6a.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_middle/window-15-be693ac639b0.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-00-f3deb23f8635.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-01-7527870de13d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-02-2bc704043b40.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-03-228cd04227a1.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-04-d6eb1d4a8e77.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-05-80abca5b49eb.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-06-9486fb1d87bd.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-07-33c2aa1fa66d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-08-115fedcd5ece.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-09-10cfdc26d22c.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-10-b3b091aebb4d.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-11-7c1fd85e8569.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-12-8a005d494be1.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-13-81180df3732e.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-14-12786ec2e201.npy
+  - /cluster/ABC-LLM_data/dolma17_sample14p2b_seed6198_20260710/cc_tail/window-15-569f01b1cd74.npy
+  datasets: null
+  seed: 6198
+epoch: null
+try_load_latest_save: false
+remote_save_folder: null

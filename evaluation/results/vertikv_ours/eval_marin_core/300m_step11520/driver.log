@@ -1,0 +1,120 @@
+started_at_utc=2026-09-01T06:28:44Z
+command=/root/marin/envs/marin-v100-jax052/bin/python /root/marin/training/tools/run_vertikv_marin_core_ray.py --model 300m --checkpoint /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520 --output /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520 
+eval_precision=p=f32,c=bfloat16
+2026-09-01 14:28:45,324	INFO worker.py:1694 -- Connecting to existing Ray cluster at address: 192.0.2.10:6379...
+2026-09-01 14:28:45,342	INFO worker.py:1888 -- Connected to Ray cluster.
+pending_tasks=['marin_agieval_lsat_ar_3shot', 'marin_arc_easy_10shot', 'marin_arc_challenge_10shot', 'marin_boolq_10shot', 'marin_commonsense_qa_10shot', 'marin_copa_0shot', 'marin_hellaswag_0shot', 'marin_hellaswag_10shot', 'marin_lambada_openai_0shot', 'marin_openbookqa_0shot', 'marin_piqa_10shot', 'marin_wsc273_0shot', 'marin_winogrande_0shot']
+{'task': 'marin_agieval_lsat_ar_3shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_agieval_lsat_ar_3shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_agieval_lsat_ar_3shot/run.log', 'complete': True}
+{'task': 'marin_arc_easy_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_easy_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_easy_10shot/run.log', 'complete': True}
+{'task': 'marin_arc_challenge_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_challenge_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_challenge_10shot/run.log', 'complete': True}
+{'task': 'marin_boolq_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_boolq_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_boolq_10shot/run.log', 'complete': True}
+{'task': 'marin_commonsense_qa_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_commonsense_qa_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_commonsense_qa_10shot/run.log', 'complete': True}
+{'task': 'marin_copa_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_copa_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_copa_0shot/run.log', 'complete': True}
+{'task': 'marin_hellaswag_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_0shot/run.log', 'complete': True}
+{'task': 'marin_hellaswag_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_10shot/run.log', 'complete': True}
+{'task': 'marin_lambada_openai_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_lambada_openai_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_lambada_openai_0shot/run.log', 'complete': True}
+{'task': 'marin_openbookqa_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_openbookqa_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_openbookqa_0shot/run.log', 'complete': True}
+{'task': 'marin_piqa_10shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_piqa_10shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_piqa_10shot/run.log', 'complete': True}
+{'task': 'marin_wsc273_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_wsc273_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_wsc273_0shot/run.log', 'complete': True}
+{'task': 'marin_winogrande_0shot', 'returncode': 0, 'output': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_winogrande_0shot', 'log': '/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_winogrande_0shot/run.log', 'complete': True}
+{
+  "protocol": "Marin optimizer-sweep CORE_TASKS exact task and shot configuration",
+  "schema_version": 1,
+  "state": "COMPLETE",
+  "task_count": 13,
+  "task_macro_accuracy": 0.4558319277180841,
+  "tasks": [
+    {
+      "metric": "acc_norm,none",
+      "result_key": "agieval_lsat_ar",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_agieval_lsat_ar_3shot/results.json",
+      "score": 0.2217391304347826,
+      "task": "marin_agieval_lsat_ar_3shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "arc_easy",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_easy_10shot/results.json",
+      "score": 0.5597643097643098,
+      "task": "marin_arc_easy_10shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "arc_challenge",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_challenge_10shot/results.json",
+      "score": 0.2738907849829352,
+      "task": "marin_arc_challenge_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "boolq",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_boolq_10shot/results.json",
+      "score": 0.5831804281345566,
+      "task": "marin_boolq_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "commonsense_qa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_commonsense_qa_10shot/results.json",
+      "score": 0.2113022113022113,
+      "task": "marin_commonsense_qa_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "copa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_copa_0shot/results.json",
+      "score": 0.71,
+      "task": "marin_copa_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "hellaswag_0shot",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_0shot/results.json",
+      "score": 0.40370444134634537,
+      "task": "marin_hellaswag_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "hellaswag_10shot",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_10shot/results.json",
+      "score": 0.4082852021509659,
+      "task": "marin_hellaswag_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "lambada_openai",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_lambada_openai_0shot/results.json",
+      "score": 0.4471181835823792,
+      "task": "marin_lambada_openai_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "openbookqa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_openbookqa_0shot/results.json",
+      "score": 0.308,
+      "task": "marin_openbookqa_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "piqa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_piqa_10shot/results.json",
+      "score": 0.6779107725788901,
+      "task": "marin_piqa_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "wsc273",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_wsc273_0shot/results.json",
+      "score": 0.5897435897435898,
+      "task": "marin_wsc273_0shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "winogrande",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_winogrande_0shot/results.json",
+      "score": 0.5311760063141279,
+      "task": "marin_winogrande_0shot"
+    }
+  ]
+}
+finished_at_utc=2026-09-01T07:56:52Z exit_status=0

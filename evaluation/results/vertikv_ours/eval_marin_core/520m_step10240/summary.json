@@ -1,0 +1,100 @@
+{
+  "protocol": "Marin optimizer-sweep CORE_TASKS exact task and shot configuration",
+  "schema_version": 1,
+  "state": "COMPLETE",
+  "task_count": 13,
+  "task_macro_accuracy": 0.49100312776498234,
+  "tasks": [
+    {
+      "metric": "acc_norm,none",
+      "result_key": "agieval_lsat_ar",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_agieval_lsat_ar_3shot/results.json",
+      "score": 0.21739130434782608,
+      "task": "marin_agieval_lsat_ar_3shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "arc_easy",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_arc_easy_10shot/results.json",
+      "score": 0.6043771043771043,
+      "task": "marin_arc_easy_10shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "arc_challenge",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_arc_challenge_10shot/results.json",
+      "score": 0.29180887372013653,
+      "task": "marin_arc_challenge_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "boolq",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_boolq_10shot/results.json",
+      "score": 0.6048929663608563,
+      "task": "marin_boolq_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "commonsense_qa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_commonsense_qa_10shot/results.json",
+      "score": 0.2031122031122031,
+      "task": "marin_commonsense_qa_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "copa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_copa_0shot/results.json",
+      "score": 0.73,
+      "task": "marin_copa_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "hellaswag_0shot",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_hellaswag_0shot/results.json",
+      "score": 0.4785899223262298,
+      "task": "marin_hellaswag_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "hellaswag_10shot",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_hellaswag_10shot/results.json",
+      "score": 0.48396733718382795,
+      "task": "marin_hellaswag_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "lambada_openai",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_lambada_openai_0shot/results.json",
+      "score": 0.5156219677857559,
+      "task": "marin_lambada_openai_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "openbookqa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_openbookqa_0shot/results.json",
+      "score": 0.332,
+      "task": "marin_openbookqa_0shot"
+    },
+    {
+      "metric": "acc_norm,none",
+      "result_key": "piqa",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_piqa_10shot/results.json",
+      "score": 0.7034820457018498,
+      "task": "marin_piqa_10shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "wsc273",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_wsc273_0shot/results.json",
+      "score": 0.673992673992674,
+      "task": "marin_wsc273_0shot"
+    },
+    {
+      "metric": "acc,none",
+      "result_key": "winogrande",
+      "results": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/marin_winogrande_0shot/results.json",
+      "score": 0.5438042620363063,
+      "task": "marin_winogrande_0shot"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "blocking_components": [],
-  "checked_at_utc": "2026-08-10T17:58:43+00:00",
+  "checked_at_utc": "2026-08-20T11:38:30+00:00",
   "components": {
     "dclm_baseline": {
       "acquisition_policy": "OFFICIAL_PINNED_1P2B_1X_SUBSET_V1",
@@ -45,11 +45,11 @@
     }
   },
   "data_scope": {
-    "contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+    "contract": "/root/marin/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
     "not_claimed": "full-pool bitwise data-order reproduction",
     "policy": "official pinned subset sized for Marin optimizer-study 1.2B/1x plus 25 percent token margin",
     "user_authorized": true,
-    "verification": "./provenance/OFFICIAL_1P2B_1X_SUBSET_VERIFICATION.json"
+    "verification": "/root/marin/provenance/OFFICIAL_1P2B_1X_SUBSET_VERIFICATION.json"
   },
   "gate": "READY_OFFICIAL_1P2B_SUBSET_INPUTS",
   "legacy_quarantine_root": "../marin-legacy-quarantine",
@@ -60,7 +60,7 @@
     "starcoderdata": 0.25
   },
   "native_tokenized_artifacts_ready": true,
-  "native_tokenized_verification": "./provenance/NATIVE_TOKENIZATION_VERIFICATION.json",
+  "native_tokenized_verification": "/root/marin/provenance/NATIVE_TOKENIZATION_VERIFICATION.json",
   "official_subset_training_allowed": true,
   "prohibited_inputs": [
     "../marin-legacy-quarantine/data/tokenized/recipe_port_v1",

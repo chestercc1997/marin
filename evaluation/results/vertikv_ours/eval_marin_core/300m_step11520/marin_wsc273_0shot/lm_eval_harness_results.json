@@ -1,0 +1,113 @@
+{
+  "results": {
+    "wsc273": {
+      "alias": "wsc273",
+      "acc,none": 0.5897435897435898,
+      "acc_stderr,none": "N/A",
+      "bpb,none": 0.7114516408963375,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -29.54057207212343,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -0.7227880581890506,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.5033730343073239,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -0.687363433634408,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "wsc273": []
+  },
+  "configs": {
+    "wsc273": {
+      "task": "wsc273",
+      "dataset_path": "winograd_wsc",
+      "dataset_name": "wsc273",
+      "test_split": "test",
+      "process_docs": "def process_doc(dataset):\n    def process_fn(doc):\n        # The HF implementation of `wsc273` is not `partial evaluation` friendly.\n        doc[\"text\"] = doc[\"text\"].replace(\"  \", \" \")\n        doc[\"options\"][0] = __normalize_option(doc, doc[\"options\"][0])\n        doc[\"options\"][1] = __normalize_option(doc, doc[\"options\"][1])\n        return doc\n\n    return dataset.map(process_fn)\n",
+      "doc_to_text": "label",
+      "doc_to_target": "{% set index = pronoun_loc + pronoun | length %}{{text[index:]}}",
+      "doc_to_choice": "{% set template = text[:pronoun_loc] %}{{[template+options[0], template+options[1]]}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "text",
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "wsc273": 1.0
+  },
+  "n-shot": {
+    "wsc273": 0
+  },
+  "higher_is_better": {
+    "wsc273": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "wsc273": {
+      "original": 273,
+      "effective": 273
+    }
+  },
+  "averages": {
+    "macro_avg_logprob,none": -29.54057207212343,
+    "micro_avg_logprob,none": -29.54057207212343,
+    "macro_avg_choice_prob_norm,none": 0.5033730343073239,
+    "micro_avg_choice_prob_norm,none": 0.5033730343073239,
+    "macro_avg_choice_logprob,none": -0.7227880581890506,
+    "micro_avg_choice_logprob,none": -0.7227880581890506,
+    "macro_avg_choice_logprob_norm,none": -0.687363433634408,
+    "micro_avg_choice_logprob_norm,none": -0.687363433634408,
+    "macro_avg_acc,none": 0.5897435897435898,
+    "micro_avg_acc,none": 0.5897435897435898,
+    "macro_avg_bpb,none": 0.7114516408963375,
+    "micro_avg_bpb,none": 0.7114516408963375
+  }
+}

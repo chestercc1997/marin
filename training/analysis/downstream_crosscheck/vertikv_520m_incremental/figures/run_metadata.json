@@ -1,0 +1,37 @@
+{
+  "candidate_label": "VertiKV 520M",
+  "candidate_scale_millions": 520,
+  "candidate_scores": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/task_scores.csv",
+  "candidate_shared10_macro_percent": 54.78569816300912,
+  "candidate_compute_pflop_days": 0.5710140735042095,
+  "candidate_paloma_c4_en_loss": 3.0736887454986572,
+  "candidates": [
+    {
+      "label": "VertiKV 520M",
+      "scale_millions": 520,
+      "scores": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/520m_step10240/task_scores.csv",
+      "shared10_macro_percent": 54.78569816300912,
+      "compute_pflop_days": 0.5710140735042095,
+      "paloma_c4_en_loss": 3.0736887454986572
+    },
+    {
+      "label": "VertiKV 130M",
+      "scale_millions": 130,
+      "scores": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/130m_step5120/task_scores.csv",
+      "shared10_macro_percent": 45.97457068708158,
+      "compute_pflop_days": 0.047766245069503784,
+      "paloma_c4_en_loss": 3.4754903316497803
+    },
+    {
+      "label": "VertiKV 300M",
+      "scale_millions": 300,
+      "scores": "/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/task_scores.csv",
+      "shared10_macro_percent": 50.84488516447134,
+      "compute_pflop_days": 0.2273859656651815,
+      "paloma_c4_en_loss": 3.222230911254883
+    }
+  ],
+  "baseline_tasks": "/root/marin/training/analysis/downstream_crosscheck/vertikv_300m_incremental/data/baseline_task_values.csv",
+  "baseline_macros": "/root/marin/training/analysis/downstream_crosscheck/vertikv_300m_incremental/data/baseline_macro_values.csv",
+  "baseline_loss": "/root/marin/training/analysis/downstream_crosscheck/vertikv_300m_incremental/data/baseline_loss_scaling.json"
+}

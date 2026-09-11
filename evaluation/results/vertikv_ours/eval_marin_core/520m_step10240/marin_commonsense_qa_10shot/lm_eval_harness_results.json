@@ -1,0 +1,114 @@
+{
+  "results": {
+    "commonsense_qa": {
+      "alias": "commonsense_qa",
+      "acc,none": 0.2031122031122031,
+      "acc_stderr,none": "N/A",
+      "bpb,none": 2.4737556518251322,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -1.714676755456823,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -1.692378880609045,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.20247944980583021,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.7729929830626616,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "commonsense_qa": []
+  },
+  "configs": {
+    "commonsense_qa": {
+      "task": "commonsense_qa",
+      "dataset_path": "tau/commonsense_qa",
+      "training_split": "train",
+      "validation_split": "validation",
+      "doc_to_text": "Question: {{ question.strip() }}\nA. {{choices['text'][0]}}\nB. {{choices['text'][1]}}\nC. {{choices['text'][2]}}\nD. {{choices['text'][3]}}\nE. {{choices['text'][4]}}\nAnswer:",
+      "doc_to_target": "answerKey",
+      "doc_to_choice": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false
+    }
+  },
+  "versions": {
+    "commonsense_qa": "Yaml"
+  },
+  "n-shot": {
+    "commonsense_qa": 10
+  },
+  "higher_is_better": {
+    "commonsense_qa": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "commonsense_qa": {
+      "original": 1221,
+      "effective": 1221
+    }
+  },
+  "averages": {
+    "macro_avg_bpb,none": 2.4737556518251322,
+    "micro_avg_bpb,none": 2.4737556518251322,
+    "macro_avg_choice_logprob_norm,none": -1.7729929830626616,
+    "micro_avg_choice_logprob_norm,none": -1.7729929830626616,
+    "macro_avg_choice_logprob,none": -1.692378880609045,
+    "micro_avg_choice_logprob,none": -1.692378880609045,
+    "macro_avg_acc,none": 0.2031122031122031,
+    "micro_avg_acc,none": 0.2031122031122031,
+    "macro_avg_logprob,none": -1.714676755456823,
+    "micro_avg_logprob,none": -1.714676755456823,
+    "macro_avg_choice_prob_norm,none": 0.20247944980583021,
+    "micro_avg_choice_prob_norm,none": 0.20247944980583021
+  }
+}

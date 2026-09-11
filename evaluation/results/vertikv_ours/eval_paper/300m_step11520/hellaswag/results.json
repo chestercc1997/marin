@@ -1,0 +1,129 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.3377813184624577,
+    "macro_avg_acc_norm,none": 0.4032065325632344,
+    "macro_avg_bpb,none": 0.8730309836370584,
+    "macro_avg_choice_logprob,none": -20.07234143921491,
+    "macro_avg_choice_logprob_norm,none": -1.3259624163264987,
+    "macro_avg_choice_prob_norm,none": 0.26890276151371406,
+    "macro_avg_logprob,none": -80.5052209098936,
+    "micro_avg_acc,none": 0.3377813184624577,
+    "micro_avg_acc_norm,none": 0.4032065325632344,
+    "micro_avg_bpb,none": 0.8730309836370584,
+    "micro_avg_choice_logprob,none": -20.07234143921491,
+    "micro_avg_choice_logprob_norm,none": -1.3259624163264987,
+    "micro_avg_choice_prob_norm,none": 0.26890276151371406,
+    "micro_avg_logprob,none": -80.5052209098936
+  },
+  "configs": {
+    "hellaswag": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_path": "hellaswag",
+      "description": "",
+      "doc_to_choice": "choices",
+      "doc_to_target": "{{label}}",
+      "doc_to_text": "{{query}}",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 5,
+      "output_type": "multiple_choice",
+      "process_docs": "def process_docs(dataset: datasets.Dataset) -> datasets.Dataset:\n    def _process_doc(doc):\n        ctx = doc[\"ctx_a\"] + \" \" + doc[\"ctx_b\"].capitalize()\n        out_doc = {\n            \"query\": preprocess(doc[\"activity_label\"] + \": \" + ctx),\n            \"choices\": [preprocess(ending) for ending in doc[\"endings\"]],\n            \"gold\": int(doc[\"label\"]),\n        }\n        return out_doc\n\n    return dataset.map(_process_doc)\n",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": [
+        "multiple_choice"
+      ],
+      "target_delimiter": " ",
+      "task": "hellaswag",
+      "task_alias": "hellaswag",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "hellaswag": []
+  },
+  "higher_is_better": {
+    "hellaswag": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "hellaswag": {
+      "effective": 10042,
+      "original": 10042
+    }
+  },
+  "n-shot": {
+    "hellaswag": 5
+  },
+  "results": {
+    "hellaswag": {
+      "acc,none": 0.3377813184624577,
+      "acc_norm,none": 0.4032065325632344,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "hellaswag",
+      "bpb,none": 0.8730309836370584,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -20.07234143921491,
+      "choice_logprob_norm,none": -1.3259624163264987,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26890276151371406,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -80.5052209098936,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "hellaswag": 1.0
+  }
+}

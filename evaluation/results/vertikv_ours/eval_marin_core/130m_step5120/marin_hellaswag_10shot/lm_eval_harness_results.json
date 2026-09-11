@@ -1,0 +1,129 @@
+{
+  "results": {
+    "hellaswag_10shot": {
+      "alias": "hellaswag_10shot",
+      "acc,none": 0.2927703644692292,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.3202549292969528,
+      "acc_norm_stderr,none": "N/A",
+      "bpb,none": 0.9444452405377541,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -87.27185808892887,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -24.06383906532432,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.26051038166444807,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.3588043838209118,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "hellaswag_10shot": []
+  },
+  "configs": {
+    "hellaswag_10shot": {
+      "task": "hellaswag_10shot",
+      "task_alias": "hellaswag_10shot",
+      "tag": [
+        "multiple_choice"
+      ],
+      "dataset_path": "hellaswag",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "training_split": "train",
+      "validation_split": "validation",
+      "process_docs": "def process_docs(dataset: datasets.Dataset) -> datasets.Dataset:\n    def _process_doc(doc):\n        ctx = doc[\"ctx_a\"] + \" \" + doc[\"ctx_b\"].capitalize()\n        out_doc = {\n            \"query\": preprocess(doc[\"activity_label\"] + \": \" + ctx),\n            \"choices\": [preprocess(ending) for ending in doc[\"endings\"]],\n            \"gold\": int(doc[\"label\"]),\n        }\n        return out_doc\n\n    return dataset.map(_process_doc)\n",
+      "doc_to_text": "{{query}}",
+      "doc_to_target": "{{label}}",
+      "doc_to_choice": "choices",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "hellaswag_10shot": 1.0
+  },
+  "n-shot": {
+    "hellaswag_10shot": 10
+  },
+  "higher_is_better": {
+    "hellaswag_10shot": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "hellaswag_10shot": {
+      "original": 10042,
+      "effective": 10042
+    }
+  },
+  "averages": {
+    "macro_avg_choice_prob_norm,none": 0.26051038166444807,
+    "micro_avg_choice_prob_norm,none": 0.26051038166444807,
+    "macro_avg_logprob,none": -87.27185808892887,
+    "micro_avg_logprob,none": -87.27185808892887,
+    "macro_avg_choice_logprob,none": -24.06383906532432,
+    "micro_avg_choice_logprob,none": -24.06383906532432,
+    "macro_avg_bpb,none": 0.9444452405377541,
+    "micro_avg_bpb,none": 0.9444452405377541,
+    "macro_avg_acc_norm,none": 0.3202549292969528,
+    "micro_avg_acc_norm,none": 0.3202549292969528,
+    "macro_avg_acc,none": 0.2927703644692292,
+    "micro_avg_acc,none": 0.2927703644692292,
+    "macro_avg_choice_logprob_norm,none": -1.3588043838209118,
+    "micro_avg_choice_logprob_norm,none": -1.3588043838209118
+  }
+}

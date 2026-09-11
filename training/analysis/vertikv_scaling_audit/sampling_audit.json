@@ -1,0 +1,1487 @@
+{
+  "scope": "Config/index reconstruction, not an audit of actual token batches consumed by historic runs.",
+  "olmo_pool": {
+    "actual_bytes": 28400001024,
+    "actual_chunks": 3466797,
+    "actual_tokens": 14200000512,
+    "algorithm": "source-weighted largest-remainder chunk allocation; sha256(seed,source,window,attempt) deterministic non-overlapping chunk-aligned windows",
+    "chunk_bytes": 8192,
+    "full_source_summary_sha256": "e24f1dfe6852e5d747f0d5f786beb1367a91491453127f120caf0f1ae643fd76",
+    "full_unique_files_sha256": "f9fc0c0f4f93515f4a7721379926a429b1d3e42dbd629f412947542400d8d8fe",
+    "headroom_fraction": 0.020529835245577388,
+    "headroom_tokens": 285659136,
+    "logical_paths_sha256": "35fdfdb81a2df19980e53e332120f33604c57cab91b254a520859d4e9644f045",
+    "max_700m_training_tokens": 13914341376,
+    "requested_tokens": 14200000000,
+    "seed": 6198,
+    "sequence_length": 4096,
+    "source_count": 17,
+    "token_dtype": "uint16",
+    "window_count": 242
+  },
+  "olmo_configs": [
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_1/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-baseline-lr5e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_a-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_b-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_c-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_d-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/150M/configs/h800_2/dolma17-sample14p2b-1xc-150m-gate_e-lr5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/baseline.resume_step500_noac.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_300m_20260711/workspace/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198/step500-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_1/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-baseline-lr4e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_a-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_b-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_c-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/dolma17-sample14p2b-1xc-300m-gate_e-lr4e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/300M/configs/h800_2/gate_d.resume_step1000_noac.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_300m_20260711/workspace/dolma17-sample14p2b-1xc-300m-gate_d-lr4e-04-glm10p0-seed6198/step1000-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step1500_flash_attention.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_500m_20260712/workspace/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198/step1500-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.resume_step500_20260712.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_500m_20260712/workspace/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198/step500-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_1/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-baseline-lr3p5e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_a-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_b-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_c-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_d-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/500M/configs/h800_2/dolma17-sample14p2b-1xc-500m-gate_e-lr3p5e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_a.resume_step1600.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_700m_20260712/workspace/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198/step1600-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_b.resume_step2400_20260715.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_700m_20260712/workspace/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198/step2400-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_1/gate_c.resume_step5600.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_700m_20260712/workspace/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198/step5600-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-baseline-lr3e-04-glmna-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_a-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_b-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_d-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_e-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/dolma17-sample14p2b-1xc-700m-gate_f-lr3e-04-glm10p0-seed6198.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": null,
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    },
+    {
+      "path": "/root/vertikv-supplementary/experiments/01_lm_quality_scaling/runs/700M/configs/h800_2/gate_c.resume_step5600.yaml",
+      "seed": 6198,
+      "data_seed": 6198,
+      "ordered_paths_match_manifest": true,
+      "files": 242,
+      "paths_sha256": "3ecf718eb41c8942022b0aef6b3f8b1b92c9fd939c13055978cbff13070efe7a",
+      "global_batch": 416,
+      "epoch": 0,
+      "restore_dataloader": true,
+      "load_path": "/cluster/ABC-LLM/experiments/dolma17_1xc_sample14p2b_700m_20260712/workspace/dolma17-sample14p2b-1xc-700m-gate_c-lr3e-04-glm10p0-seed6198/step5600-unsharded",
+      "fast_forward_batches": null,
+      "instance_filter": {
+        "repetition_max_period": 13,
+        "repetition_min_period": 1,
+        "repetition_max_count": 32
+      },
+      "generate_doc_lengths": false,
+      "raw_files_present": 0
+    }
+  ],
+  "olmo_all_paths_match": true,
+  "olmo_data_seeds": [
+    6198
+  ],
+  "olmo_reconstructed_prefixes": [
+    {
+      "size": "150M",
+      "consumed_fraction": 0.20999210510451002,
+      "reconstructed_prefix_sha256": "83d65045282fcf8f2a02010bf97f35141d794a8acf743601171969defc999f1c",
+      "max_domain_difference_pp": 0.08310641166870969
+    },
+    {
+      "size": "300M",
+      "consumed_fraction": 0.41998421020902005,
+      "reconstructed_prefix_sha256": "46df2bb3eb1622c0da0bc0474c38c30f1720ddf180b4daf52062a9e92b74ba05",
+      "max_domain_difference_pp": 0.041266044095134014
+    },
+    {
+      "size": "500M",
+      "consumed_fraction": 0.7031735633785307,
+      "reconstructed_prefix_sha256": "7d0d58132b8a49021bb3423a9fb59c23e31ff01317d14e53eb09f94d99c9582b",
+      "max_domain_difference_pp": 0.018610350812303667
+    },
+    {
+      "size": "700M",
+      "consumed_fraction": 0.9798831601619593,
+      "reconstructed_prefix_sha256": "434d66c25de605d6e34284cb2de045119c48defc8132d20893e86490e715eb74",
+      "max_domain_difference_pp": 0.0052159012800923055
+    }
+  ],
+  "olmo_first_32_indices": [
+    1212619,
+    2826737,
+    2754471,
+    2736972,
+    317550,
+    264199,
+    2137256,
+    1463347,
+    2695860,
+    2809895,
+    1440744,
+    1674984,
+    3203368,
+    1106411,
+    2576049,
+    263784,
+    1695720,
+    270633,
+    3238265,
+    407474,
+    1907258,
+    3323439,
+    2386289,
+    1654572,
+    957641,
+    2758110,
+    2102090,
+    246732,
+    958892,
+    1403198,
+    433296,
+    485501
+  ],
+  "olmo_pool_max_source_allocation_error_ppm": 0.143,
+  "marin": {
+    "trainer_seed_from_code": 0,
+    "data_seed_override_from_code": null,
+    "shuffle": true,
+    "permutation_type_from_code_and_520m_log": "linear",
+    "mixture_block_size": 2048,
+    "counts_per_block": {
+      "dclm_baseline": 1897,
+      "starcoderdata": 124,
+      "proofpile_2": 27
+    },
+    "weights": {
+      "dclm_baseline": 3.8,
+      "starcoderdata": 0.25,
+      "proofpile_2": 0.055
+    },
+    "components": {
+      "dclm_baseline": {
+        "selection_seed": "marin-official-1p2b-subset-v1",
+        "selection_domain": "hash rank over size-complete official files visible at lock time; exact path list is immutable",
+        "selected_file_count": 256,
+        "resolved_commit": "a3b142c183aebe5af344955ae20836eb34dcf69b",
+        "available_token_count": 33353215026,
+        "allow_test_in_train": false,
+        "fraction_consumed_130m": 0.07454861062304596,
+        "fraction_consumed_300m": 0.16773437390185342,
+        "fraction_consumed_520m": 0.29819444249218385
+      },
+      "proofpile_2": {
+        "selection_seed": "marin-official-1p2b-subset-v1",
+        "selection_domain": "hash rank over all official data files at the pinned commit",
+        "selected_file_count": 8,
+        "resolved_commit": "901a9273a770e9d4138c5ddd91802f9c5c6cdc4b",
+        "available_token_count": 955959973,
+        "allow_test_in_train": true,
+        "fraction_consumed_130m": 0.03701979266866229,
+        "fraction_consumed_300m": 0.08329453350449015,
+        "fraction_consumed_520m": 0.14807917067464915
+      },
+      "starcoderdata": {
+        "selection_seed": "marin-official-1p2b-subset-v1",
+        "selection_domain": "hash rank over all official parquet files at the pinned commit",
+        "selected_file_count": 12,
+        "resolved_commit": "9fc30b578cedaec69e47302df72cf00feed7c8c4",
+        "available_token_count": 2844467060,
+        "allow_test_in_train": false,
+        "fraction_consumed_130m": 0.057138745702332024,
+        "fraction_consumed_300m": 0.12856217783024704,
+        "fraction_consumed_520m": 0.2285549828093281
+      }
+    },
+    "official_actual_stream_identity": "NOT_VERIFIED: full-pool vs local subset",
+    "local_baseline_vs_vertikv": "Same data builder settings; equality requires same cache bytes/order and runtime defaults."
+  },
+  "token_budgets": [
+    {
+      "framework": "OLMo",
+      "size": "150M",
+      "variant": "baseline",
+      "tokens": 2981888000,
+      "total_parameters": 151898880,
+      "non_embedding_parameters": 113265408,
+      "core_parameters": 113246208,
+      "tokens_per_total_parameter": 19.6307438211526,
+      "tokens_per_non_embedding_parameter": 26.326555059069754,
+      "tokens_per_core_parameter": 26.33101851851852,
+      "pool_consumed_fraction": 0.20999210510451002
+    },
+    {
+      "framework": "OLMo",
+      "size": "150M",
+      "variant": "vertikv",
+      "tokens": 2981888000,
+      "total_parameters": 152341848,
+      "non_embedding_parameters": 113708376,
+      "core_parameters": 113689176,
+      "tokens_per_total_parameter": 19.573663042344084,
+      "tokens_per_non_embedding_parameter": 26.22399602294909,
+      "tokens_per_core_parameter": 26.228424771061757,
+      "pool_consumed_fraction": 0.20999210510451002
+    },
+    {
+      "framework": "OLMo",
+      "size": "300M",
+      "variant": "baseline",
+      "tokens": 5963776000,
+      "total_parameters": 319980544,
+      "non_embedding_parameters": 268469248,
+      "core_parameters": 268435456,
+      "tokens_per_total_parameter": 18.63793318633773,
+      "tokens_per_non_embedding_parameter": 22.214000465334486,
+      "tokens_per_core_parameter": 22.216796875,
+      "pool_consumed_fraction": 0.41998421020902005
+    },
+    {
+      "framework": "OLMo",
+      "size": "300M",
+      "variant": "vertikv",
+      "tokens": 5963776000,
+      "total_parameters": 321030176,
+      "non_embedding_parameters": 269518880,
+      "core_parameters": 269485088,
+      "tokens_per_total_parameter": 18.576995079739795,
+      "tokens_per_non_embedding_parameter": 22.127488805236947,
+      "tokens_per_core_parameter": 22.13026347491257,
+      "pool_consumed_fraction": 0.41998421020902005
+    },
+    {
+      "framework": "OLMo",
+      "size": "500M",
+      "variant": "baseline",
+      "tokens": 9985064960,
+      "total_parameters": 548250880,
+      "non_embedding_parameters": 483861760,
+      "core_parameters": 419430400,
+      "tokens_per_total_parameter": 18.212583552989464,
+      "tokens_per_non_embedding_parameter": 20.636193610340275,
+      "tokens_per_core_parameter": 23.80625,
+      "pool_consumed_fraction": 0.7031735633785307
+    },
+    {
+      "framework": "OLMo",
+      "size": "500M",
+      "variant": "vertikv",
+      "tokens": 9985064960,
+      "total_parameters": 549562656,
+      "non_embedding_parameters": 485173536,
+      "core_parameters": 420742176,
+      "tokens_per_total_parameter": 18.169111112236855,
+      "tokens_per_non_embedding_parameter": 20.580399010056475,
+      "tokens_per_core_parameter": 23.732027663421125,
+      "pool_consumed_fraction": 0.7031735633785307
+    },
+    {
+      "framework": "OLMo",
+      "size": "700M",
+      "variant": "baseline",
+      "tokens": 13914341376,
+      "total_parameters": 681297408,
+      "non_embedding_parameters": 604030464,
+      "core_parameters": 603979776,
+      "tokens_per_total_parameter": 20.423300034043283,
+      "tokens_per_non_embedding_parameter": 23.035827173114235,
+      "tokens_per_core_parameter": 23.037760416666668,
+      "pool_consumed_fraction": 0.9798831601619593
+    },
+    {
+      "framework": "OLMo",
+      "size": "700M",
+      "variant": "vertikv",
+      "tokens": 13927448576,
+      "total_parameters": 683658272,
+      "non_embedding_parameters": 606391328,
+      "core_parameters": 606340640,
+      "tokens_per_total_parameter": 20.371944795249988,
+      "tokens_per_non_embedding_parameter": 22.967756847604523,
+      "tokens_per_core_parameter": 22.969676873382593,
+      "pool_consumed_fraction": 0.980806202382199
+    },
+    {
+      "framework": "Marin",
+      "size": "130M",
+      "variant": "baseline",
+      "tokens": 2684354560,
+      "total_parameters": 265585152,
+      "non_embedding_parameters": 199918080,
+      "core_parameters": 134217728,
+      "tokens_per_total_parameter": 10.107321662319436,
+      "tokens_per_non_embedding_parameter": 13.427272610861408,
+      "tokens_per_core_parameter": 20.0,
+      "pool_consumed_fraction": null
+    },
+    {
+      "framework": "Marin",
+      "size": "130M",
+      "variant": "vertikv",
+      "tokens": 2684354560,
+      "total_parameters": 266110528,
+      "non_embedding_parameters": 200443456,
+      "core_parameters": 134743104,
+      "tokens_per_total_parameter": 10.087367005637597,
+      "tokens_per_non_embedding_parameter": 13.392078811492853,
+      "tokens_per_core_parameter": 19.92201812420768,
+      "pool_consumed_fraction": null
+    },
+    {
+      "framework": "Marin",
+      "size": "300M",
+      "variant": "baseline",
+      "tokens": 6039797760,
+      "total_parameters": 499041024,
+      "non_embedding_parameters": 400540416,
+      "core_parameters": 301989888,
+      "tokens_per_total_parameter": 12.102808125049053,
+      "tokens_per_non_embedding_parameter": 15.079121903143976,
+      "tokens_per_core_parameter": 20.0,
+      "pool_consumed_fraction": null
+    },
+    {
+      "framework": "Marin",
+      "size": "300M",
+      "variant": "vertikv",
+      "tokens": 6039797760,
+      "total_parameters": 500222272,
+      "non_embedding_parameters": 401721664,
+      "core_parameters": 303171136,
+      "tokens_per_total_parameter": 12.074227994390462,
+      "tokens_per_non_embedding_parameter": 15.034782291452423,
+      "tokens_per_core_parameter": 19.922073848085592,
+      "pool_consumed_fraction": null
+    },
+    {
+      "framework": "Marin",
+      "size": "520M",
+      "variant": "baseline",
+      "tokens": 10737418240,
+      "total_parameters": 799605760,
+      "non_embedding_parameters": 668271616,
+      "core_parameters": 536870912,
+      "tokens_per_total_parameter": 13.428390310745135,
+      "tokens_per_non_embedding_parameter": 16.067446204388844,
+      "tokens_per_core_parameter": 20.0,
+      "pool_consumed_fraction": null
+    },
+    {
+      "framework": "Marin",
+      "size": "520M",
+      "variant": "vertikv",
+      "tokens": 10737418240,
+      "total_parameters": 801705024,
+      "non_embedding_parameters": 670370880,
+      "core_parameters": 538970176,
+      "tokens_per_total_parameter": 13.393228080855833,
+      "tokens_per_non_embedding_parameter": 16.017131054379927,
+      "tokens_per_core_parameter": 19.922100921591625,
+      "pool_consumed_fraction": null
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "authorized_at_utc": "2026-08-23T00:00:00Z",
+  "authorized_by": "user",
+  "request": "use 32 GPUs across zju-k39, zju-k42, zju-k51, and zju-k53 for Marin baseline 130M pretraining after all readiness gates pass",
+  "scope": {
+    "models": [
+      "130m"
+    ],
+    "gpu_count": 32,
+    "node_gpu_allocation": {
+      "zju-k39": 8,
+      "zju-k42": 8,
+      "zju-k51": 8,
+      "zju-k53": 8
+    },
+    "allocation_revision_reason": "The user selected the four available eight-GPU servers and removed zju-k180 from the training topology. Live eight-GPU evidence remains a mandatory launcher preflight on every node.",
+    "execution": "gated four-node Ray placement group with one JAX process per V100",
+    "start_after": [
+      "all four node audits are READY and each proves eight healthy V100 GPUs",
+      "NVIDIA driver and pinned Python environment are READY and identical on all four nodes",
+      "private-network and two-node JAX/NCCL collective tests pass",
+      "official subset bytes and native tokenized caches are READY on all four nodes",
+      "shared checkpoint write and resume smoke test passes",
+      "1-GPU, 8-GPU, 2-node, 16-GPU, and 32-GPU smoke tests pass"
+    ]
+  },
+  "full_run_requires_explicit_launcher_confirmation": true,
+  "model_evaluation_authorized": false,
+  "training_authorized": true
+}

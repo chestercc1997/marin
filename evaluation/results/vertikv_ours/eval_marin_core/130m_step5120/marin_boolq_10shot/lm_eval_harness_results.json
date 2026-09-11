@@ -1,0 +1,117 @@
+{
+  "results": {
+    "boolq": {
+      "alias": "boolq",
+      "acc,none": 0.5443425076452599,
+      "acc_stderr,none": "N/A",
+      "bpb,none": 0.5100275561777099,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -0.8644508752618726,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -0.7238358695230825,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.5235494294857846,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -0.6846293537687899,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "boolq": []
+  },
+  "configs": {
+    "boolq": {
+      "task": "boolq",
+      "tag": [
+        "super-glue-lm-eval-v1"
+      ],
+      "dataset_path": "super_glue",
+      "dataset_name": "boolq",
+      "training_split": "train",
+      "validation_split": "validation",
+      "doc_to_text": "{{passage}}\nQuestion: {{question}}?\nAnswer:",
+      "doc_to_target": "label",
+      "doc_to_choice": [
+        "no",
+        "yes"
+      ],
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc"
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "passage",
+      "metadata": {
+        "version": 2.0
+      }
+    }
+  },
+  "versions": {
+    "boolq": 2.0
+  },
+  "n-shot": {
+    "boolq": 10
+  },
+  "higher_is_better": {
+    "boolq": {
+      "acc": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "boolq": {
+      "original": 3270,
+      "effective": 3270
+    }
+  },
+  "averages": {
+    "macro_avg_logprob,none": -0.8644508752618726,
+    "micro_avg_logprob,none": -0.8644508752618726,
+    "macro_avg_acc,none": 0.5443425076452599,
+    "micro_avg_acc,none": 0.5443425076452599,
+    "macro_avg_choice_logprob_norm,none": -0.6846293537687899,
+    "micro_avg_choice_logprob_norm,none": -0.6846293537687899,
+    "macro_avg_choice_prob_norm,none": 0.5235494294857846,
+    "micro_avg_choice_prob_norm,none": 0.5235494294857846,
+    "macro_avg_choice_logprob,none": -0.7238358695230825,
+    "micro_avg_choice_logprob,none": -0.7238358695230825,
+    "macro_avg_bpb,none": 0.5100275561777099,
+    "micro_avg_bpb,none": 0.5100275561777099
+  }
+}

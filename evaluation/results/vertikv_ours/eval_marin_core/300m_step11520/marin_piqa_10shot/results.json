@@ -1,0 +1,125 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.6893362350380848,
+    "macro_avg_acc_norm,none": 0.6779107725788901,
+    "macro_avg_bpb,none": 1.1303888635350898,
+    "macro_avg_choice_logprob,none": -2.976941955163942,
+    "macro_avg_choice_logprob_norm,none": -0.6754028393579845,
+    "macro_avg_choice_prob_norm,none": 0.5125207892046458,
+    "macro_avg_logprob,none": -66.79915722903023,
+    "micro_avg_acc,none": 0.6893362350380848,
+    "micro_avg_acc_norm,none": 0.6779107725788901,
+    "micro_avg_bpb,none": 1.1303888635350898,
+    "micro_avg_choice_logprob,none": -2.976941955163942,
+    "micro_avg_choice_logprob_norm,none": -0.6754028393579845,
+    "micro_avg_choice_prob_norm,none": 0.5125207892046458,
+    "micro_avg_logprob,none": -66.79915722903023
+  },
+  "configs": {
+    "piqa": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_path": "piqa",
+      "description": "",
+      "doc_to_choice": "{{[sol1, sol2]}}",
+      "doc_to_decontamination_query": "goal",
+      "doc_to_target": "label",
+      "doc_to_text": "Question: {{goal}}\nAnswer:",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 10,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "target_delimiter": " ",
+      "task": "piqa",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "piqa": []
+  },
+  "higher_is_better": {
+    "piqa": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "piqa": {
+      "effective": 1838,
+      "original": 1838
+    }
+  },
+  "n-shot": {
+    "piqa": 10
+  },
+  "results": {
+    "piqa": {
+      "acc,none": 0.6893362350380848,
+      "acc_norm,none": 0.6779107725788901,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "piqa",
+      "bpb,none": 1.1303888635350898,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -2.976941955163942,
+      "choice_logprob_norm,none": -0.6754028393579845,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.5125207892046458,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -66.79915722903023,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "piqa": 1.0
+  }
+}

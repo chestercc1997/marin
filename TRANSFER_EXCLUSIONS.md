@@ -1,5 +1,11 @@
 # Transfer exclusions
 
+The 2026-09-11 update follows the payload exclusions below. It adds the small
+final-checkpoint `metadata.json` files and run contracts as evidence, without
+checkpoint tensor payloads. Only logs explicitly referenced by the current
+scaling audits and small evaluation records are included. See
+`docs/UPDATE_20260911_ZH.md` for the current update scope.
+
 The following content was intentionally excluded to avoid copying very large,
 machine-bound, secret-bearing, or reproducible cache data.
 

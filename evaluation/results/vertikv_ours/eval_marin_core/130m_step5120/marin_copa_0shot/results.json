@@ -1,0 +1,113 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.65,
+    "macro_avg_bpb,none": 1.8398999374441005,
+    "macro_avg_choice_logprob,none": -1.24311138164347,
+    "macro_avg_choice_logprob_norm,none": -0.6870741953849078,
+    "macro_avg_choice_prob_norm,none": 0.5108073127771179,
+    "macro_avg_logprob,none": -34.69710498809815,
+    "micro_avg_acc,none": 0.65,
+    "micro_avg_bpb,none": 1.8398999374441005,
+    "micro_avg_choice_logprob,none": -1.24311138164347,
+    "micro_avg_choice_logprob_norm,none": -0.6870741953849078,
+    "micro_avg_choice_prob_norm,none": 0.5108073127771179,
+    "micro_avg_logprob,none": -34.69710498809815
+  },
+  "configs": {
+    "copa": {
+      "dataset_name": "copa",
+      "dataset_path": "super_glue",
+      "description": "",
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [\" \" + convert_choice(doc[\"choice1\"]), \" \" + convert_choice(doc[\"choice2\"])]\n",
+      "doc_to_target": "def doc_to_target(doc):\n    correct_choice = doc[\"choice1\"] if doc[\"label\"] == 0 else doc[\"choice2\"]\n    # Connect the sentences\n    return \" \" + convert_choice(correct_choice)\n",
+      "doc_to_text": "def doc_to_text(doc):\n    # Drop the period\n    connector = {\n        \"cause\": \"because\",\n        \"effect\": \"therefore\",\n    }[doc[\"question\"]]\n    return doc[\"premise\"].strip()[:-1] + f\" {connector}\"\n",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 0,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "tag": [
+        "super-glue-lm-eval-v1"
+      ],
+      "target_delimiter": " ",
+      "task": "copa",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "copa": []
+  },
+  "higher_is_better": {
+    "copa": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "copa": {
+      "effective": 100,
+      "original": 100
+    }
+  },
+  "n-shot": {
+    "copa": 0
+  },
+  "results": {
+    "copa": {
+      "acc,none": 0.65,
+      "acc_stderr,none": "N/A",
+      "alias": "copa",
+      "bpb,none": 1.8398999374441005,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -1.24311138164347,
+      "choice_logprob_norm,none": -0.6870741953849078,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.5108073127771179,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -34.69710498809815,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "copa": 1.0
+  }
+}

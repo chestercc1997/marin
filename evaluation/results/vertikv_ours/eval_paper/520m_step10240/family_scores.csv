@@ -1,0 +1,11 @@
+family,metric,score,results
+piqa,"acc_norm,none",0.7023939064200218,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/piqa/results.json
+hellaswag,"acc_norm,none",0.4785899223262298,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/hellaswag/results.json
+winogrande,"acc,none",0.569060773480663,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/winogrande/results.json
+openbookqa,"acc_norm,none",0.344,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/openbookqa/results.json
+sciq,"acc_norm,none",0.77,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/sciq/results.json
+arc_easy,"acc_norm,none",0.5959595959595959,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/arc_easy/results.json
+commonsense_qa,"acc,none",0.20884520884520885,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/commonsense_qa/results.json
+social_iqa,"acc,none",0.4124872057318321,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/social_iqa/results.json
+mmlu,"acc,none",0.2608602763139154,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/mmlu/results.json
+arithmetic,"acc,none",0.0073999999999999995,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/520m_step10240/arithmetic/results.json

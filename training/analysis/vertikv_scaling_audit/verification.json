@@ -1,0 +1,6 @@
+{
+  "state": "PASS",
+  "checks": 599,
+  "installed_files_checked": true,
+  "scope": "Pure arithmetic, source/artifact hashes and Markdown local links; no GPU or new training."
+}

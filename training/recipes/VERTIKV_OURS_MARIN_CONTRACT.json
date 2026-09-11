@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "name": "VertiKV paper Ours on Marin baseline",
+  "user_name": "method E / Ours",
+  "artifact_name": "VertiKV (historical final snapshot Gate-F/RWGate)",
+  "source_evidence": {
+    "paper": "/root/vertikv-supplementary/VertiKV.pdf",
+    "paper_sha256": "3fcc6d3009db643db4e1a43d125c97285590cc9ae3ac2cbdbd395b1a1dfcafae",
+    "paper_equations": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "final_olmo_snapshot": "experiments/05_training_throughput/code_snapshots/vertikv/model.py",
+    "final_olmo_snapshot_sha256": "937ce12692773c4ed79dd4441c4d32cdf5dfbb4c7bb0487276a071e213dbe1b6",
+    "olmo_optimizer_snapshot": "olmo/optim.py",
+    "olmo_optimizer_snapshot_sha256": "4308568abe187faaa750504e33bf908302555778efb3b317d63115710f620efc"
+  },
+  "architecture": {
+    "streams": [
+      "K",
+      "V"
+    ],
+    "gate_granularity": "one input-conditioned scalar per token and KV head",
+    "gates_per_layer": [
+      "k_write",
+      "v_write",
+      "k_read",
+      "v_read"
+    ],
+    "gate_activation": "independent sigmoid",
+    "retention": "one learned sigmoid logit per layer and stream",
+    "update": "M_Z_l = (1 - alpha_Z_l * G_Z_write_l) * M_Z_(l-1) + G_Z_write_l * Z_l",
+    "read": "Z_tilde_l = (1 - G_Z_read_l) * Z_l + G_Z_read_l * RMSNorm_no_affine(M_Z_l)",
+    "ordering": "write before read",
+    "fusion_point": "projected K/V space before head attention and RoPE",
+    "state_lifetime": "fixed-size per-token state carried through layers and discarded after the forward pass",
+    "autoregressive_cache": "fused K/V only; no additional sequence-length-dependent cache",
+    "added_parameters": "num_layers * (4 * num_kv_heads * (hidden_dim + 1) + 2)"
+  },
+  "initialization": {
+    "gate_weight": "same initializer and scale as Marin baseline Q/K/V projections; nonzero",
+    "baseline_extension_seed": 5655382,
+    "write_gate_bias": 0.0,
+    "read_gate_bias": -2.0,
+    "retention_logit": 0.0,
+    "read_state_norm": "non-affine RMSNorm"
+  },
+  "optimizer": {
+    "base": "the matching Marin AdamW baseline pretraining recipe",
+    "initialization": "random initialization of the full expanded model; no pretrained baseline weights are loaded",
+    "backbone_frozen": false,
+    "trainable_parameter_scope": "all Marin backbone and VertiKV-added parameters",
+    "update_rule": "AdamW owns and updates the complete expanded model parameter tree",
+    "schedule_rule": "all smoke stages use the prefix of the full-run schedule; the 2000-step warmup is never compressed",
+    "full_run_loss_gate": "smoke loss must remain finite, maximum <= 20, and final <= 12 before full launch",
+    "backbone_to_gate_learning_rate_ratio": 1.0,
+    "gate_to_retention_learning_rate_ratio": 1.0,
+    "gate_weight_decay": true,
+    "gate_bias_weight_decay": false
+  },
+  "marin_scales": {
+    "130m": {
+      "hidden_dimension": 512,
+      "layers": 32,
+      "attention_heads": 8,
+      "kv_heads": 8,
+      "added_parameters": 525376,
+      "full_steps": 5120,
+      "global_batch_sequences": 128,
+      "backbone_peak_learning_rate": 0.008,
+      "optimizer_reference_peak_learning_rate": 0.008,
+      "baseline_checkpoint_repo": "OptimizerStudy/adamw_130m_1",
+      "baseline_checkpoint_revision": "3a0d8597d61243941aefa517ca691ed0e7ca0a4d",
+      "baseline_checkpoint_weights_sha256": "7d34c4c00ee12480ededf9c92f7fd37078ca6ea5dfc6dcde683e2c8af382a0f2",
+      "gate_projection_peak_learning_rate": 0.008,
+      "retention_logit_peak_learning_rate": 0.008
+    },
+    "300m": {
+      "hidden_dimension": 768,
+      "layers": 32,
+      "attention_heads": 12,
+      "kv_heads": 12,
+      "added_parameters": 1181248,
+      "full_steps": 11520,
+      "global_batch_sequences": 128,
+      "backbone_peak_learning_rate": 0.008,
+      "optimizer_reference_peak_learning_rate": 0.008,
+      "baseline_checkpoint_repo": "OptimizerStudy/adamw_300m_1",
+      "baseline_checkpoint_revision": "56acfe1d5d42c406b3822b6616188e57685b6e1d",
+      "baseline_checkpoint_weights_sha256": "66ddabb5396bd2db4874b078bd4494253b5da633d9d628f77f77a6fa73344101",
+      "gate_projection_peak_learning_rate": 0.008,
+      "retention_logit_peak_learning_rate": 0.008
+    },
+    "520m": {
+      "hidden_dimension": 1024,
+      "layers": 32,
+      "attention_heads": 16,
+      "kv_heads": 16,
+      "added_parameters": 2099264,
+      "full_steps": 10240,
+      "global_batch_sequences": 256,
+      "backbone_peak_learning_rate": 0.004,
+      "optimizer_reference_peak_learning_rate": 0.004,
+      "baseline_checkpoint_repo": "OptimizerStudy/adamw_520m_1",
+      "baseline_checkpoint_revision": "65e935eb6521740a7b718f4df2200b754cbe5943",
+      "baseline_checkpoint_weights_sha256": "b21fcafb8f3925d9fc4f511f44aa22344ee2224bf3d55d7630cd4dd4a2668b0b",
+      "gate_projection_peak_learning_rate": 0.004,
+      "retention_logit_peak_learning_rate": 0.004
+    }
+  },
+  "downstream_families": [
+    "PIQA",
+    "HellaSwag",
+    "WinoGrande",
+    "OpenBookQA",
+    "SciQ",
+    "ARC-Easy",
+    "CommonsenseQA",
+    "SocialIQA",
+    "MMLU",
+    "Basic Arithmetic"
+  ]
+}

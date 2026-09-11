@@ -80,6 +80,7 @@ nav:
     - Auto-Generated Summary: reports/summary.md
     - Marin 8B Retro: reports/marin-8b-retro.md
     - Markdownified Datasets: reports/markdownified-datasets.md
+    - VertiKV 520M NFSv4 Checkpoint Incident: reports/vertikv-520m-nfsv4-checkpoint-incident.md
   - Developer Guide:
     - Contributing: dev-guide/contributing.md
     - Deployment: dev-guide/deployment.md

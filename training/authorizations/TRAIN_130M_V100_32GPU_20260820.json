@@ -1,0 +1,29 @@
+{
+  "authorized_at_utc": "2026-08-20T00:00:00Z",
+  "authorized_by": "user",
+  "request": "use 32 GPUs across the five ZJU servers for the Marin 130M pretraining case after the data is ready",
+  "scope": {
+    "models": ["130m"],
+    "gpu_count": 32,
+    "node_gpu_allocation": {
+      "zju-k39": 8,
+      "zju-k42": 8,
+      "zju-k51": 7,
+      "zju-k53": 5,
+      "zju-k180": 4
+    },
+    "allocation_revision_reason": "Read-only PCI audit found 7 visible V100s on K51 and 8 on K53; 32 authorized GPUs are rebalanced across the same five authorized servers.",
+    "execution": "gated five-node Ray placement group with one JAX process per V100",
+    "start_after": [
+      "all five node audits are READY and consistent",
+      "NVIDIA driver and pinned Python environment are READY on all nodes",
+      "private-network and two-node JAX/NCCL collective tests pass",
+      "official subset bytes and native tokenized caches are READY",
+      "shared checkpoint write and resume smoke test passes",
+      "1-GPU, 8-GPU, 2-node, and 32-GPU smoke tests pass"
+    ]
+  },
+  "full_run_requires_explicit_launcher_confirmation": true,
+  "model_evaluation_authorized": false,
+  "training_authorized": true
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "state": "PARTIAL_K180_HOST_KEY_PENDING",
+  "read_only": true,
+  "parallel_remote_connections_used": false,
+  "common": {
+    "os": "Ubuntu 22.04.3 LTS",
+    "kernel": "5.15.0-78-generic",
+    "kernel_headers_installed": true,
+    "timezone": "Asia/Shanghai",
+    "ntp_synchronized": true,
+    "hostname": "n1",
+    "hostname_is_not_unique": true,
+    "boot_mode": "BIOS_OR_EFI_NOT_EXPOSED",
+    "secure_boot_state": "UNPROVEN_MOKUTIL_MISSING",
+    "nvidia_driver_installed": false,
+    "nouveau_loaded": true,
+    "network_interface": "eth0",
+    "network_cidr": "192.0.2.0/24",
+    "mtu": 1450,
+    "network_device": "Virtio",
+    "rdma_detected": false,
+    "iperf3_installed": false
+  },
+  "nodes": {
+    "zju-k39": {
+      "audit_source": "local read-only commands",
+      "private_ip": "192.0.2.10",
+      "cpu_count": 72,
+      "memory_gib": 314,
+      "gpu_count_pci": 8,
+      "gpu_model": "Tesla V100 PCIe 32GB",
+      "root_disk_gib": 1008,
+      "root_available_gib_at_latest_check": 900,
+      "nvidia_driver_550_server_candidate": "550.127.05-0ubuntu0.22.04.1"
+    },
+    "zju-k42": {
+      "audit_utc": "2026-08-19T18:55:49Z",
+      "private_ip": "192.0.2.11",
+      "cpu_count": 16,
+      "memory_gib": 314,
+      "gpu_count_pci": 8,
+      "gpu_model": "Tesla V100 PCIe 32GB",
+      "root_disk_gib": 1008,
+      "root_available_gib": 959,
+      "nvidia_driver_550_server_candidate": "550.163.01-0ubuntu0.22.04.2"
+    },
+    "zju-k51": {
+      "audit_utc": "2026-08-19T18:56:11Z",
+      "private_ip": "192.0.2.12",
+      "cpu_count": 56,
+      "memory_gib": 314,
+      "gpu_count_pci": 7,
+      "gpu_model": "Tesla V100 SXM2 32GB",
+      "root_disk_gib": 492,
+      "root_available_gib": 464,
+      "nvidia_driver_550_server_candidate": "550.163.01-0ubuntu0.22.04.2"
+    },
+    "zju-k53": {
+      "audit_utc": "2026-08-19T18:56:35Z",
+      "private_ip": "192.0.2.13",
+      "cpu_count": 56,
+      "memory_gib": 251,
+      "gpu_count_pci": 8,
+      "gpu_model": "Tesla V100 SXM2 32GB",
+      "root_disk_gib": 492,
+      "root_available_gib": 464,
+      "nvidia_driver_550_server_candidate": "550.163.01-0ubuntu0.22.04.2"
+    },
+    "zju-k180": {
+      "state": "PENDING_TRUSTED_HOST_KEY_AND_READ_ONLY_AUDIT",
+      "provisional_training_gpu_count": 4
+    }
+  },
+  "bounded_ping_from_zju_k39": {
+    "zju-k42": {
+      "packets_sent": 3,
+      "packets_received": 3,
+      "average_rtt_ms": 0.397
+    },
+    "zju-k51": {
+      "packets_sent": 3,
+      "packets_received": 3,
+      "average_rtt_ms": 0.631
+    },
+    "zju-k53": {
+      "packets_sent": 3,
+      "packets_received": 3,
+      "average_rtt_ms": 0.564
+    }
+  },
+  "private_management_identity_verification": {
+    "method": "Compare the private-IP SSH ED25519 fingerprint with the already-trusted per-node public gateway alias, then perform one BatchMode login using HostKeyAlias.",
+    "trusted_ed25519_sha256": "SHA256:BAmpBVvhM0/ENUl5xYNNYSvGfSCM2qc3PUpfTjOtGdg",
+    "zju-k42": {
+      "private_ip": "192.0.2.11",
+      "fingerprint_matched": true,
+      "batch_mode_private_login": true
+    },
+    "zju-k51": {
+      "private_ip": "192.0.2.12",
+      "fingerprint_matched": true,
+      "batch_mode_private_login": true
+    },
+    "zju-k53": {
+      "private_ip": "192.0.2.13",
+      "fingerprint_matched": true,
+      "batch_mode_private_login": true
+    },
+    "zju-k180": {
+      "state": "PENDING_TRUSTED_PUBLIC_ALIAS_HOST_KEY_AND_PRIVATE_IP"
+    }
+  },
+  "selected_training_allocation_if_k180_confirms_four_v100s": {
+    "zju-k39": 8,
+    "zju-k42": 8,
+    "zju-k51": 7,
+    "zju-k53": 5,
+    "zju-k180": 4
+  },
+  "mutations_performed": []
+}

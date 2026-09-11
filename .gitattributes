@@ -1,0 +1,5 @@
+# Preserve the bytes used by artifact hashes and keep binary/log diffs concise.
+*.pdf -text -diff
+*.png -text -diff
+*.log -text -diff
+*.csv -text whitespace=cr-at-eol

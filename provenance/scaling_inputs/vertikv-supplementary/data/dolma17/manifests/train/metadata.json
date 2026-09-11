@@ -1,0 +1,19 @@
+{
+  "actual_bytes": 28400001024,
+  "actual_chunks": 3466797,
+  "actual_tokens": 14200000512,
+  "algorithm": "source-weighted largest-remainder chunk allocation; sha256(seed,source,window,attempt) deterministic non-overlapping chunk-aligned windows",
+  "chunk_bytes": 8192,
+  "full_source_summary_sha256": "e24f1dfe6852e5d747f0d5f786beb1367a91491453127f120caf0f1ae643fd76",
+  "full_unique_files_sha256": "f9fc0c0f4f93515f4a7721379926a429b1d3e42dbd629f412947542400d8d8fe",
+  "headroom_fraction": 0.020529835245577388,
+  "headroom_tokens": 285659136,
+  "logical_paths_sha256": "35fdfdb81a2df19980e53e332120f33604c57cab91b254a520859d4e9644f045",
+  "max_700m_training_tokens": 13914341376,
+  "requested_tokens": 14200000000,
+  "seed": 6198,
+  "sequence_length": 4096,
+  "source_count": 17,
+  "token_dtype": "uint16",
+  "window_count": 242
+}

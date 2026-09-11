@@ -1,0 +1,14 @@
+task,result_key,metric,score,results
+marin_agieval_lsat_ar_3shot,agieval_lsat_ar,"acc_norm,none",0.2217391304347826,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_agieval_lsat_ar_3shot/results.json
+marin_arc_easy_10shot,arc_easy,"acc_norm,none",0.5597643097643098,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_easy_10shot/results.json
+marin_arc_challenge_10shot,arc_challenge,"acc_norm,none",0.2738907849829352,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_arc_challenge_10shot/results.json
+marin_boolq_10shot,boolq,"acc,none",0.5831804281345566,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_boolq_10shot/results.json
+marin_commonsense_qa_10shot,commonsense_qa,"acc,none",0.2113022113022113,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_commonsense_qa_10shot/results.json
+marin_copa_0shot,copa,"acc,none",0.71,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_copa_0shot/results.json
+marin_hellaswag_0shot,hellaswag_0shot,"acc_norm,none",0.40370444134634537,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_0shot/results.json
+marin_hellaswag_10shot,hellaswag_10shot,"acc_norm,none",0.4082852021509659,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_hellaswag_10shot/results.json
+marin_lambada_openai_0shot,lambada_openai,"acc,none",0.4471181835823792,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_lambada_openai_0shot/results.json
+marin_openbookqa_0shot,openbookqa,"acc_norm,none",0.308,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_openbookqa_0shot/results.json
+marin_piqa_10shot,piqa,"acc_norm,none",0.6779107725788901,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_piqa_10shot/results.json
+marin_wsc273_0shot,wsc273,"acc,none",0.5897435897435898,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_wsc273_0shot/results.json
+marin_winogrande_0shot,winogrande,"acc,none",0.5311760063141279,/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/300m_step11520/marin_winogrande_0shot/results.json

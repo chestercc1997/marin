@@ -1,0 +1,261 @@
+2026-08-28:09:33:31,883 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:33:37,842 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub
+2026-08-28:09:36:38,767 WARNING  [load.py:1377] Using the latest cached version of the dataset since allenai/ai2_arc couldn't be found on the Hugging Face Hub
+Found the latest cached dataset configuration 'ARC-Easy' at /root/.cache/huggingface/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Mon Aug 24 00:52:32 2026).
+2026-08-28:09:36:38,768 WARNING  [cache.py:94] Found the latest cached dataset configuration 'ARC-Easy' at /root/.cache/huggingface/datasets/allenai___ai2_arc/ARC-Easy/0.0.0/210d026faf9955653af8916fad021475a3f00453 (last modified on Mon Aug 24 00:52:32 2026).
+2026-08-28:09:36:38,795 WARNING  [task.py:992] [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:36:38,795 WARNING  [task.py:992] [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:36:38,955 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:181.1s/it remaining:00:00 elapsed:03:01 postfix:-
+2026-08-28:09:36:38,955 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:181.1s/it remaining:00:00 elapsed:03:01 postfix:-
+2026-08-28:09:36:38,955 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-08-28:09:36:38,957 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-08-28 09:36:42,958:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-08-28:09:36:42,958 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-08-28 09:36:42,959:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28:09:36:42,959 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28T09:36:45 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:36:45 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:36:45 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-08-28 09:36:45,008:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-08-28T09:36:45 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-08-28T09:36:46 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-08-28T09:36:46 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-08-28T09:36:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:37:57,797 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:38:03,635 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:40:28,355 INFO     [eval_harness.py:398] Loading tasks...
+2026-08-28:09:40:34,088 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28:09:40:40,862 WARNING  [task.py:992] [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:40:40,862 WARNING  [task.py:992] [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28:09:40:41,018 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:6.9s/it remaining:00:00 elapsed:00:06 postfix:-
+2026-08-28:09:40:41,018 INFO     [eval_harness.py:420] Loaded 1 tasks
+2026-08-28:09:40:41,019 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-08-28 09:40:47,106:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-08-28:09:40:47,106 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-08-28 09:40:47,107:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28:09:40:47,107 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-08-28T09:40:48 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:40:48 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/130m/full/step-5120
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-08-28T09:40:48 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-08-28 09:40:48,943:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-08-28T09:40:48 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-08-28T09:40:50 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-08-28T09:40:50 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-08-28T09:40:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:992 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28T09:41:00 - 0 - lm-eval - task.py:992 - WARNING :: [Task: arc_easy] num_fewshot > 0 but fewshot_split is None. using preconfigured rule.
+2026-08-28T09:41:01 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:4.6s/it remaining:00:00 elapsed:00:04 postfix:-
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 1 tasks
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 266110528 parameters in the model.
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-08-28T09:41:01 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-08-28T09:41:01 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arc_easy on rank 0...
+  0%|          | 0/2376 [00:00<?, ?it/s]  0%|          | 7/2376 [00:00<00:38, 62.13it/s]  1%|          | 14/2376 [00:00<00:39, 59.40it/s]  1%|          | 20/2376 [00:00<00:40, 57.78it/s]  1%|          | 26/2376 [00:00<00:43, 54.25it/s]  1%|▏         | 32/2376 [00:00<00:43, 53.82it/s]  2%|▏         | 38/2376 [00:00<00:42, 54.63it/s]  2%|▏         | 44/2376 [00:00<00:44, 52.53it/s]  2%|▏         | 51/2376 [00:00<00:41, 55.75it/s]  2%|▏         | 59/2376 [00:01<00:38, 60.87it/s]  3%|▎         | 67/2376 [00:01<00:35, 64.24it/s]  3%|▎         | 75/2376 [00:01<00:34, 66.50it/s]  3%|▎         | 83/2376 [00:01<00:33, 68.34it/s]  4%|▍         | 91/2376 [00:01<00:32, 69.63it/s]  4%|▍         | 99/2376 [00:01<00:32, 70.15it/s]  5%|▍         | 107/2376 [00:01<00:32, 70.47it/s]  5%|▍         | 115/2376 [00:01<00:32, 70.30it/s]  5%|▌         | 123/2376 [00:01<00:31, 71.35it/s]  6%|▌         | 131/2376 [00:02<00:31, 70.29it/s]  6%|▌         | 139/2376 [00:02<00:32, 69.11it/s]  6%|▌         | 147/2376 [00:02<00:32, 69.61it/s]  7%|▋         | 155/2376 [00:02<00:31, 70.28it/s]  7%|▋         | 163/2376 [00:02<00:31, 70.79it/s]  7%|▋         | 171/2376 [00:02<00:31, 70.71it/s]  8%|▊         | 179/2376 [00:02<00:30, 71.52it/s]  8%|▊         | 187/2376 [00:02<00:30, 71.71it/s]  8%|▊         | 195/2376 [00:02<00:29, 72.82it/s]  9%|▊         | 203/2376 [00:03<00:29, 74.03it/s]  9%|▉         | 211/2376 [00:03<00:28, 74.92it/s]  9%|▉         | 219/2376 [00:03<00:28, 75.24it/s] 10%|▉         | 227/2376 [00:03<00:28, 75.68it/s] 10%|▉         | 235/2376 [00:03<00:28, 75.80it/s] 10%|█         | 243/2376 [00:03<00:30, 70.47it/s] 11%|█         | 251/2376 [00:03<00:29, 72.29it/s] 11%|█         | 259/2376 [00:03<00:28, 73.44it/s] 11%|█         | 267/2376 [00:03<00:28, 74.29it/s] 12%|█▏        | 275/2376 [00:04<00:28, 74.71it/s] 12%|█▏        | 283/2376 [00:04<00:27, 75.52it/s] 12%|█▏        | 291/2376 [00:04<00:27, 75.95it/s] 13%|█▎        | 299/2376 [00:04<00:27, 76.35it/s] 13%|█▎        | 307/2376 [00:04<00:27, 76.58it/s] 13%|█▎        | 315/2376 [00:04<00:26, 76.40it/s] 14%|█▎        | 323/2376 [00:04<00:26, 76.82it/s] 14%|█▍        | 331/2376 [00:04<00:26, 77.05it/s] 14%|█▍        | 339/2376 [00:04<00:26, 77.24it/s] 15%|█▍        | 347/2376 [00:04<00:26, 77.40it/s] 15%|█▍        | 355/2376 [00:05<00:26, 77.04it/s] 15%|█▌        | 363/2376 [00:05<00:26, 77.34it/s] 16%|█▌        | 371/2376 [00:05<00:25, 77.36it/s] 16%|█▌        | 379/2376 [00:05<00:25, 77.28it/s] 16%|█▋        | 387/2376 [00:05<00:25, 77.03it/s] 17%|█▋        | 395/2376 [00:05<00:25, 76.22it/s] 17%|█▋        | 403/2376 [00:05<00:25, 76.43it/s] 17%|█▋        | 411/2376 [00:05<00:25, 76.74it/s] 18%|█▊        | 419/2376 [00:05<00:25, 77.07it/s] 18%|█▊        | 427/2376 [00:05<00:25, 77.30it/s] 18%|█▊        | 435/2376 [00:06<00:25, 77.28it/s] 19%|█▊        | 443/2376 [00:06<00:25, 77.17it/s] 19%|█▉        | 451/2376 [00:06<00:24, 77.12it/s] 19%|█▉        | 459/2376 [00:06<00:24, 77.29it/s] 20%|█▉        | 467/2376 [00:06<00:24, 77.15it/s] 20%|█▉        | 475/2376 [00:06<00:24, 77.17it/s] 20%|██        | 483/2376 [00:06<00:24, 77.00it/s] 21%|██        | 491/2376 [00:06<00:24, 76.99it/s] 21%|██        | 499/2376 [00:06<00:24, 77.21it/s] 21%|██▏       | 507/2376 [00:07<00:24, 76.68it/s] 22%|██▏       | 515/2376 [00:07<00:24, 76.78it/s] 22%|██▏       | 523/2376 [00:07<00:24, 76.53it/s] 22%|██▏       | 531/2376 [00:07<00:24, 76.26it/s] 23%|██▎       | 539/2376 [00:07<00:24, 75.83it/s] 23%|██▎       | 547/2376 [00:07<00:24, 75.20it/s] 23%|██▎       | 555/2376 [00:07<00:24, 75.29it/s] 24%|██▎       | 563/2376 [00:07<00:24, 74.45it/s] 24%|██▍       | 571/2376 [00:07<00:24, 74.73it/s] 24%|██▍       | 579/2376 [00:07<00:23, 75.08it/s] 25%|██▍       | 587/2376 [00:08<00:23, 75.50it/s] 25%|██▌       | 595/2376 [00:08<00:23, 75.47it/s] 25%|██▌       | 603/2376 [00:08<00:23, 74.91it/s] 26%|██▌       | 611/2376 [00:08<00:23, 75.28it/s] 26%|██▌       | 619/2376 [00:08<00:23, 75.03it/s] 26%|██▋       | 627/2376 [00:08<00:23, 75.66it/s] 27%|██▋       | 635/2376 [00:08<00:23, 75.64it/s] 27%|██▋       | 643/2376 [00:08<00:22, 75.69it/s] 27%|██▋       | 651/2376 [00:08<00:22, 75.78it/s] 28%|██▊       | 659/2376 [00:09<00:22, 75.97it/s] 28%|██▊       | 667/2376 [00:09<00:22, 76.42it/s] 28%|██▊       | 675/2376 [00:09<00:22, 76.28it/s] 29%|██▊       | 683/2376 [00:09<00:22, 76.71it/s] 29%|██▉       | 691/2376 [00:09<00:21, 77.03it/s] 29%|██▉       | 699/2376 [00:09<00:21, 76.67it/s] 30%|██▉       | 707/2376 [00:09<00:21, 76.84it/s] 30%|███       | 715/2376 [00:09<00:21, 76.72it/s] 30%|███       | 723/2376 [00:09<00:21, 76.67it/s] 31%|███       | 731/2376 [00:09<00:21, 76.39it/s] 31%|███       | 739/2376 [00:10<00:21, 76.37it/s] 31%|███▏      | 747/2376 [00:10<00:21, 76.04it/s] 32%|███▏      | 755/2376 [00:10<00:21, 75.68it/s] 32%|███▏      | 763/2376 [00:10<00:21, 76.07it/s] 32%|███▏      | 771/2376 [00:10<00:21, 76.08it/s] 33%|███▎      | 779/2376 [00:10<00:20, 76.23it/s] 33%|███▎      | 787/2376 [00:10<00:20, 76.56it/s] 33%|███▎      | 795/2376 [00:10<00:20, 76.69it/s] 34%|███▍      | 803/2376 [00:10<00:20, 76.81it/s] 34%|███▍      | 811/2376 [00:11<00:20, 76.38it/s] 34%|███▍      | 819/2376 [00:11<00:20, 75.97it/s] 35%|███▍      | 827/2376 [00:11<00:20, 75.37it/s] 35%|███▌      | 835/2376 [00:11<00:20, 75.44it/s] 35%|███▌      | 843/2376 [00:11<00:20, 75.95it/s] 36%|███▌      | 851/2376 [00:11<00:20, 75.41it/s] 36%|███▌      | 859/2376 [00:11<00:20, 75.58it/s] 36%|███▋      | 867/2376 [00:11<00:19, 75.73it/s] 37%|███▋      | 875/2376 [00:11<00:19, 76.01it/s] 37%|███▋      | 883/2376 [00:11<00:19, 75.95it/s] 38%|███▊      | 891/2376 [00:12<00:19, 75.98it/s] 38%|███▊      | 899/2376 [00:12<00:19, 76.02it/s] 38%|███▊      | 907/2376 [00:12<00:19, 75.71it/s] 39%|███▊      | 915/2376 [00:12<00:19, 76.03it/s] 39%|███▉      | 923/2376 [00:12<00:19, 75.79it/s] 39%|███▉      | 931/2376 [00:12<00:19, 75.79it/s] 40%|███▉      | 939/2376 [00:12<00:18, 76.03it/s] 40%|███▉      | 947/2376 [00:12<00:18, 76.32it/s] 40%|████      | 955/2376 [00:12<00:18, 76.65it/s] 41%|████      | 963/2376 [00:13<00:18, 76.50it/s] 41%|████      | 971/2376 [00:13<00:18, 76.26it/s] 41%|████      | 979/2376 [00:13<00:18, 75.95it/s] 42%|████▏     | 987/2376 [00:13<00:18, 75.52it/s] 42%|████▏     | 995/2376 [00:13<00:18, 75.73it/s] 42%|████▏     | 1003/2376 [00:13<00:18, 75.14it/s] 43%|████▎     | 1011/2376 [00:13<00:18, 75.51it/s] 43%|████▎     | 1019/2376 [00:13<00:17, 75.92it/s] 43%|████▎     | 1027/2376 [00:13<00:17, 76.34it/s] 44%|████▎     | 1035/2376 [00:13<00:17, 76.18it/s] 44%|████▍     | 1043/2376 [00:14<00:17, 76.28it/s] 44%|████▍     | 1051/2376 [00:14<00:18, 71.24it/s] 45%|████▍     | 1059/2376 [00:14<00:18, 72.40it/s] 45%|████▍     | 1067/2376 [00:14<00:17, 73.22it/s] 45%|████▌     | 1075/2376 [00:14<00:17, 73.91it/s] 46%|████▌     | 1083/2376 [00:14<00:17, 74.63it/s] 46%|████▌     | 1091/2376 [00:14<00:17, 75.08it/s] 46%|████▋     | 1099/2376 [00:14<00:16, 75.46it/s] 47%|████▋     | 1107/2376 [00:14<00:16, 75.80it/s] 47%|████▋     | 1115/2376 [00:15<00:16, 75.49it/s] 47%|████▋     | 1123/2376 [00:15<00:16, 75.78it/s] 48%|████▊     | 1131/2376 [00:15<00:16, 75.60it/s] 48%|████▊     | 1139/2376 [00:15<00:16, 75.39it/s] 48%|████▊     | 1147/2376 [00:15<00:16, 74.79it/s] 49%|████▊     | 1155/2376 [00:15<00:16, 74.69it/s] 49%|████▉     | 1163/2376 [00:15<00:16, 74.97it/s] 49%|████▉     | 1171/2376 [00:15<00:16, 75.07it/s] 50%|████▉     | 1179/2376 [00:15<00:15, 75.32it/s] 50%|████▉     | 1187/2376 [00:16<00:15, 75.42it/s] 50%|█████     | 1195/2376 [00:16<00:16, 70.86it/s] 51%|█████     | 1203/2376 [00:16<00:17, 66.89it/s] 51%|█████     | 1210/2376 [00:16<00:18, 64.13it/s] 51%|█████     | 1217/2376 [00:16<00:18, 62.63it/s] 52%|█████▏    | 1224/2376 [00:16<00:18, 61.14it/s] 52%|█████▏    | 1231/2376 [00:16<00:19, 60.13it/s] 52%|█████▏    | 1238/2376 [00:16<00:18, 60.06it/s] 52%|█████▏    | 1245/2376 [00:16<00:19, 59.12it/s] 53%|█████▎    | 1251/2376 [00:17<00:19, 59.01it/s] 53%|█████▎    | 1257/2376 [00:17<00:19, 58.66it/s] 53%|█████▎    | 1263/2376 [00:17<00:18, 58.72it/s] 53%|█████▎    | 1270/2376 [00:17<00:18, 59.53it/s] 54%|█████▎    | 1276/2376 [00:17<00:18, 58.67it/s] 54%|█████▍    | 1282/2376 [00:17<00:18, 58.15it/s] 54%|█████▍    | 1288/2376 [00:17<00:18, 57.84it/s] 54%|█████▍    | 1294/2376 [00:17<00:18, 57.96it/s] 55%|█████▍    | 1300/2376 [00:17<00:18, 58.14it/s] 55%|█████▍    | 1306/2376 [00:18<00:18, 58.17it/s] 55%|█████▌    | 1312/2376 [00:18<00:18, 58.24it/s] 55%|█████▌    | 1318/2376 [00:18<00:18, 58.47it/s] 56%|█████▌    | 1325/2376 [00:18<00:17, 59.29it/s] 56%|█████▌    | 1331/2376 [00:18<00:17, 58.89it/s] 56%|█████▋    | 1337/2376 [00:18<00:17, 59.18it/s] 57%|█████▋    | 1344/2376 [00:18<00:17, 60.61it/s] 57%|█████▋    | 1352/2376 [00:18<00:15, 65.45it/s] 57%|█████▋    | 1360/2376 [00:18<00:14, 68.69it/s] 58%|█████▊    | 1368/2376 [00:18<00:14, 71.22it/s] 58%|█████▊    | 1376/2376 [00:19<00:13, 72.95it/s] 58%|█████▊    | 1384/2376 [00:19<00:13, 74.04it/s] 59%|█████▊    | 1392/2376 [00:19<00:22, 43.17it/s] 59%|█████▉    | 1398/2376 [00:19<00:21, 46.02it/s] 59%|█████▉    | 1404/2376 [00:19<00:19, 48.71it/s] 59%|█████▉    | 1410/2376 [00:19<00:18, 51.03it/s] 60%|█████▉    | 1418/2376 [00:19<00:16, 56.97it/s] 60%|██████    | 1426/2376 [00:20<00:15, 62.54it/s] 60%|██████    | 1433/2376 [00:20<00:15, 60.93it/s] 61%|██████    | 1440/2376 [00:20<00:16, 57.96it/s] 61%|██████    | 1447/2376 [00:20<00:16, 56.53it/s] 61%|██████    | 1453/2376 [00:20<00:16, 55.95it/s] 61%|██████▏   | 1459/2376 [00:20<00:16, 56.47it/s] 62%|██████▏   | 1465/2376 [00:20<00:16, 55.86it/s] 62%|██████▏   | 1471/2376 [00:20<00:16, 55.70it/s] 62%|██████▏   | 1477/2376 [00:20<00:16, 56.04it/s] 62%|██████▏   | 1483/2376 [00:21<00:15, 56.35it/s] 63%|██████▎   | 1489/2376 [00:21<00:15, 56.16it/s] 63%|██████▎   | 1495/2376 [00:21<00:15, 55.96it/s] 63%|██████▎   | 1501/2376 [00:21<00:15, 56.63it/s] 63%|██████▎   | 1507/2376 [00:21<00:15, 55.46it/s] 64%|██████▎   | 1513/2376 [00:21<00:16, 53.54it/s] 64%|██████▍   | 1519/2376 [00:21<00:16, 53.25it/s] 64%|██████▍   | 1525/2376 [00:21<00:15, 53.78it/s] 64%|██████▍   | 1531/2376 [00:21<00:15, 53.58it/s] 65%|██████▍   | 1537/2376 [00:22<00:15, 53.72it/s] 65%|██████▍   | 1543/2376 [00:22<00:15, 53.35it/s] 65%|██████▌   | 1549/2376 [00:22<00:15, 53.02it/s] 65%|██████▌   | 1555/2376 [00:22<00:15, 53.23it/s] 66%|██████▌   | 1561/2376 [00:22<00:15, 52.85it/s] 66%|██████▌   | 1567/2376 [00:22<00:15, 53.64it/s] 66%|██████▌   | 1573/2376 [00:22<00:14, 53.97it/s] 66%|██████▋   | 1579/2376 [00:22<00:14, 54.22it/s] 67%|██████▋   | 1585/2376 [00:22<00:14, 54.50it/s] 67%|██████▋   | 1591/2376 [00:23<00:14, 54.26it/s] 67%|██████▋   | 1597/2376 [00:23<00:14, 53.37it/s] 67%|██████▋   | 1603/2376 [00:23<00:14, 53.40it/s] 68%|██████▊   | 1609/2376 [00:23<00:13, 55.15it/s] 68%|██████▊   | 1615/2376 [00:23<00:13, 55.50it/s] 68%|██████▊   | 1621/2376 [00:23<00:13, 56.10it/s] 68%|██████▊   | 1627/2376 [00:23<00:13, 56.77it/s] 69%|██████▉   | 1635/2376 [00:23<00:11, 61.97it/s] 69%|██████▉   | 1643/2376 [00:23<00:11, 66.35it/s] 69%|██████▉   | 1651/2376 [00:24<00:10, 68.97it/s] 70%|██████▉   | 1658/2376 [00:24<00:10, 68.75it/s] 70%|███████   | 1666/2376 [00:24<00:10, 69.23it/s] 70%|███████   | 1673/2376 [00:24<00:10, 69.08it/s] 71%|███████   | 1680/2376 [00:24<00:10, 68.67it/s] 71%|███████   | 1687/2376 [00:24<00:10, 68.88it/s] 71%|███████▏  | 1695/2376 [00:24<00:09, 69.69it/s] 72%|███████▏  | 1702/2376 [00:24<00:09, 69.24it/s] 72%|███████▏  | 1709/2376 [00:24<00:09, 69.13it/s] 72%|███████▏  | 1717/2376 [00:25<00:09, 70.32it/s] 73%|███████▎  | 1725/2376 [00:25<00:09, 71.27it/s] 73%|███████▎  | 1733/2376 [00:25<00:08, 71.93it/s] 73%|███████▎  | 1741/2376 [00:25<00:08, 72.99it/s] 74%|███████▎  | 1749/2376 [00:25<00:08, 72.50it/s] 74%|███████▍  | 1757/2376 [00:25<00:08, 73.06it/s] 74%|███████▍  | 1765/2376 [00:25<00:08, 72.74it/s] 75%|███████▍  | 1773/2376 [00:25<00:08, 72.84it/s] 75%|███████▍  | 1781/2376 [00:25<00:08, 73.56it/s] 75%|███████▌  | 1789/2376 [00:25<00:07, 74.26it/s] 76%|███████▌  | 1797/2376 [00:26<00:07, 74.75it/s] 76%|███████▌  | 1805/2376 [00:26<00:07, 74.89it/s] 76%|███████▋  | 1813/2376 [00:26<00:07, 75.03it/s] 77%|███████▋  | 1821/2376 [00:26<00:07, 75.08it/s] 77%|███████▋  | 1829/2376 [00:26<00:07, 73.45it/s] 77%|███████▋  | 1837/2376 [00:26<00:07, 71.51it/s] 78%|███████▊  | 1845/2376 [00:26<00:07, 69.34it/s] 78%|███████▊  | 1852/2376 [00:26<00:07, 67.69it/s] 78%|███████▊  | 1859/2376 [00:26<00:07, 67.11it/s] 79%|███████▊  | 1866/2376 [00:27<00:08, 62.24it/s] 79%|███████▉  | 1873/2376 [00:27<00:08, 58.54it/s] 79%|███████▉  | 1880/2376 [00:27<00:08, 57.27it/s] 79%|███████▉  | 1887/2376 [00:27<00:08, 59.98it/s] 80%|███████▉  | 1894/2376 [00:27<00:07, 61.93it/s] 80%|████████  | 1901/2376 [00:27<00:07, 59.97it/s] 80%|████████  | 1908/2376 [00:27<00:07, 60.46it/s] 81%|████████  | 1915/2376 [00:27<00:07, 58.32it/s] 81%|████████  | 1921/2376 [00:28<00:07, 57.89it/s] 81%|████████  | 1927/2376 [00:28<00:07, 56.31it/s] 81%|████████▏ | 1933/2376 [00:28<00:07, 56.95it/s] 82%|████████▏ | 1940/2376 [00:28<00:07, 57.98it/s] 82%|████████▏ | 1947/2376 [00:28<00:07, 60.78it/s] 82%|████████▏ | 1955/2376 [00:28<00:06, 63.46it/s] 83%|████████▎ | 1962/2376 [00:28<00:06, 64.40it/s] 83%|████████▎ | 1970/2376 [00:28<00:06, 66.66it/s] 83%|████████▎ | 1978/2376 [00:28<00:05, 67.47it/s] 84%|████████▎ | 1985/2376 [00:29<00:05, 67.82it/s] 84%|████████▍ | 1993/2376 [00:29<00:05, 67.88it/s] 84%|████████▍ | 2000/2376 [00:29<00:06, 61.29it/s] 84%|████████▍ | 2007/2376 [00:29<00:05, 62.81it/s] 85%|████████▍ | 2014/2376 [00:29<00:05, 64.52it/s] 85%|████████▌ | 2021/2376 [00:29<00:05, 64.24it/s] 85%|████████▌ | 2028/2376 [00:29<00:05, 60.26it/s] 86%|████████▌ | 2035/2376 [00:29<00:05, 60.39it/s] 86%|████████▌ | 2042/2376 [00:30<00:05, 58.16it/s] 86%|████████▌ | 2048/2376 [00:30<00:05, 58.32it/s] 86%|████████▋ | 2054/2376 [00:30<00:05, 56.02it/s] 87%|████████▋ | 2061/2376 [00:30<00:05, 59.14it/s] 87%|████████▋ | 2067/2376 [00:30<00:05, 55.47it/s] 87%|████████▋ | 2073/2376 [00:30<00:05, 56.42it/s] 88%|████████▊ | 2079/2376 [00:30<00:05, 57.10it/s] 88%|████████▊ | 2085/2376 [00:30<00:05, 54.28it/s] 88%|████████▊ | 2091/2376 [00:30<00:05, 55.57it/s] 88%|████████▊ | 2097/2376 [00:31<00:05, 54.92it/s] 89%|████████▊ | 2103/2376 [00:31<00:04, 55.59it/s] 89%|████████▉ | 2110/2376 [00:31<00:04, 55.42it/s] 89%|████████▉ | 2116/2376 [00:31<00:04, 55.21it/s] 89%|████████▉ | 2122/2376 [00:31<00:04, 54.63it/s] 90%|████████▉ | 2128/2376 [00:31<00:04, 54.34it/s] 90%|████████▉ | 2135/2376 [00:31<00:04, 56.74it/s] 90%|█████████ | 2141/2376 [00:31<00:04, 54.20it/s] 90%|█████████ | 2147/2376 [00:31<00:04, 55.64it/s] 91%|█████████ | 2153/2376 [00:32<00:04, 53.57it/s] 91%|█████████ | 2159/2376 [00:32<00:03, 54.84it/s] 91%|█████████ | 2165/2376 [00:32<00:03, 55.70it/s] 91%|█████████▏| 2171/2376 [00:32<00:03, 54.67it/s] 92%|█████████▏| 2177/2376 [00:32<00:03, 55.37it/s] 92%|█████████▏| 2183/2376 [00:32<00:03, 56.63it/s] 92%|█████████▏| 2189/2376 [00:32<00:03, 57.31it/s] 92%|█████████▏| 2195/2376 [00:32<00:03, 54.90it/s] 93%|█████████▎| 2201/2376 [00:32<00:03, 56.25it/s] 93%|█████████▎| 2207/2376 [00:32<00:03, 53.98it/s] 93%|█████████▎| 2213/2376 [00:33<00:02, 55.01it/s] 93%|█████████▎| 2219/2376 [00:33<00:02, 54.39it/s] 94%|█████████▎| 2225/2376 [00:33<00:02, 55.18it/s] 94%|█████████▍| 2231/2376 [00:33<00:02, 56.54it/s] 94%|█████████▍| 2237/2376 [00:33<00:02, 56.74it/s] 94%|█████████▍| 2243/2376 [00:33<00:02, 54.75it/s] 95%|█████████▍| 2249/2376 [00:33<00:02, 56.02it/s] 95%|█████████▍| 2255/2376 [00:33<00:02, 53.18it/s] 95%|█████████▌| 2261/2376 [00:33<00:02, 54.73it/s] 95%|█████████▌| 2267/2376 [00:34<00:02, 53.55it/s] 96%|█████████▌| 2273/2376 [00:34<00:01, 54.53it/s] 96%|█████████▌| 2279/2376 [00:34<00:01, 53.30it/s] 96%|█████████▌| 2286/2376 [00:34<00:01, 55.88it/s] 96%|█████████▋| 2292/2376 [00:34<00:01, 56.56it/s] 97%|█████████▋| 2299/2376 [00:34<00:01, 58.41it/s] 97%|█████████▋| 2305/2376 [00:34<00:01, 58.70it/s] 97%|█████████▋| 2313/2376 [00:34<00:00, 63.92it/s] 98%|█████████▊| 2321/2376 [00:34<00:00, 67.37it/s] 98%|█████████▊| 2329/2376 [00:35<00:00, 70.08it/s] 98%|█████████▊| 2337/2376 [00:35<00:00, 71.94it/s] 99%|█████████▊| 2345/2376 [00:35<00:00, 73.07it/s] 99%|█████████▉| 2353/2376 [00:35<00:00, 74.18it/s] 99%|█████████▉| 2361/2376 [00:35<00:00, 74.70it/s]100%|█████████▉| 2369/2376 [00:35<00:00, 75.29it/s]100%|██████████| 2376/2376 [00:35<00:00, 66.60it/s]
+2026-08-28T09:41:37 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-08-28T09:41:37 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-08-28T09:41:42 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/3432448 rate:- remaining:? elapsed:00:00 postfix:-
+2026-08-28T09:41:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 49.2ktok/3.43Mtok rate:10,801.6tok/s remaining:05:13 elapsed:00:10 postfix:padding=2598/53248 = 0.05, this_padding=16/4096= 0.00
+2026-08-28T09:42:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 147ktok/3.43Mtok rate:11,438.4tok/s remaining:04:47 elapsed:00:20 postfix:padding=6948/151552 = 0.05, this_padding=346/4096= 0.08
+2026-08-28T09:42:13 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 266ktok/3.43Mtok rate:11,655.4tok/s remaining:04:31 elapsed:00:30 postfix:padding=11706/270336 = 0.04, this_padding=282/4096= 0.07
+2026-08-28T09:42:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 385ktok/3.43Mtok rate:11,603.8tok/s remaining:04:22 elapsed:00:41 postfix:padding=16323/389120 = 0.04, this_padding=103/4096= 0.03
+2026-08-28T09:42:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 500ktok/3.43Mtok rate:10,516.7tok/s remaining:04:38 elapsed:00:51 postfix:padding=22047/503808 = 0.04, this_padding=408/4096= 0.10
+2026-08-28T09:42:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 610ktok/3.43Mtok rate:10,879.9tok/s remaining:04:19 elapsed:01:01 postfix:padding=26342/614400 = 0.04, this_padding=198/4096= 0.05
+2026-08-28T09:42:54 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 721ktok/3.43Mtok rate:10,683.9tok/s remaining:04:13 elapsed:01:11 postfix:padding=31949/724992 = 0.04, this_padding=155/4096= 0.04
+2026-08-28T09:43:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 836ktok/3.43Mtok rate:11,306.0tok/s remaining:03:49 elapsed:01:22 postfix:padding=37904/839680 = 0.05, this_padding=280/4096= 0.07
+2026-08-28T09:43:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 950ktok/3.43Mtok rate:11,532.3tok/s remaining:03:35 elapsed:01:32 postfix:padding=43140/954368 = 0.05, this_padding=242/4096= 0.06
+2026-08-28T09:43:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.07Mtok/3.43Mtok rate:11,732.1tok/s remaining:03:21 elapsed:01:42 postfix:padding=47920/1073152 = 0.04, this_padding=101/4096= 0.02
+2026-08-28T09:43:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.19Mtok/3.43Mtok rate:11,592.3tok/s remaining:03:13 elapsed:01:52 postfix:padding=53243/1191936 = 0.04, this_padding=174/4096= 0.04
+2026-08-28T09:43:44 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.31Mtok/3.43Mtok rate:11,591.4tok/s remaining:03:03 elapsed:02:02 postfix:padding=58647/1310720 = 0.04, this_padding=16/4096= 0.00
+2026-08-28T09:43:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.43Mtok/3.43Mtok rate:11,640.1tok/s remaining:02:52 elapsed:02:13 postfix:padding=63876/1429504 = 0.04, this_padding=309/4096= 0.08
+2026-08-28T09:44:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.54Mtok/3.43Mtok rate:11,809.5tok/s remaining:02:39 elapsed:02:23 postfix:padding=68982/1548288 = 0.04, this_padding=317/4096= 0.08
+2026-08-28T09:44:15 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.66Mtok/3.43Mtok rate:11,601.4tok/s remaining:02:32 elapsed:02:33 postfix:padding=73812/1667072 = 0.04, this_padding=256/4096= 0.06
+2026-08-28T09:44:25 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.78Mtok/3.43Mtok rate:11,742.9tok/s remaining:02:20 elapsed:02:43 postfix:padding=79211/1785856 = 0.04, this_padding=75/4096= 0.02
+2026-08-28T09:44:35 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.90Mtok/3.43Mtok rate:11,679.9tok/s remaining:02:11 elapsed:02:53 postfix:padding=84703/1904640 = 0.04, this_padding=305/4096= 0.07
+2026-08-28T09:44:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.02Mtok/3.43Mtok rate:11,732.0tok/s remaining:02:00 elapsed:03:03 postfix:padding=90369/2023424 = 0.04, this_padding=216/4096= 0.05
+2026-08-28T09:44:56 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.14Mtok/3.43Mtok rate:11,723.6tok/s remaining:01:50 elapsed:03:14 postfix:padding=95834/2142208 = 0.04, this_padding=222/4096= 0.05
+2026-08-28T09:45:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.26Mtok/3.43Mtok rate:11,789.3tok/s remaining:01:39 elapsed:03:24 postfix:padding=101628/2260992 = 0.04, this_padding=315/4096= 0.08
+2026-08-28T09:45:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.38Mtok/3.43Mtok rate:11,688.1tok/s remaining:01:30 elapsed:03:34 postfix:padding=106140/2379776 = 0.04, this_padding=256/4096= 0.06
+2026-08-28T09:45:26 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.49Mtok/3.43Mtok rate:11,015.7tok/s remaining:01:25 elapsed:03:44 postfix:padding=111238/2490368 = 0.04, this_padding=106/4096= 0.03
+2026-08-28T09:45:36 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.61Mtok/3.43Mtok rate:11,809.2tok/s remaining:01:10 elapsed:03:54 postfix:padding=117030/2609152 = 0.04, this_padding=382/4096= 0.09
+2026-08-28T09:45:46 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.72Mtok/3.43Mtok rate:11,611.4tok/s remaining:01:01 elapsed:04:04 postfix:padding=121382/2727936 = 0.04, this_padding=241/4096= 0.06
+2026-08-28T09:45:57 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.84Mtok/3.43Mtok rate:11,755.9tok/s remaining:00:50 elapsed:04:14 postfix:padding=126046/2846720 = 0.04, this_padding=96/4096= 0.02
+2026-08-28T09:46:07 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 2.96Mtok/3.43Mtok rate:11,511.3tok/s remaining:00:40 elapsed:04:25 postfix:padding=131463/2965504 = 0.04, this_padding=61/4096= 0.01
+2026-08-28T09:46:17 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.08Mtok/3.43Mtok rate:11,815.8tok/s remaining:00:29 elapsed:04:35 postfix:padding=136959/3084288 = 0.04, this_padding=19/4096= 0.00
+2026-08-28T09:46:27 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.20Mtok/3.43Mtok rate:11,645.8tok/s remaining:00:20 elapsed:04:45 postfix:padding=141509/3203072 = 0.04, this_padding=8/4096= 0.00
+2026-08-28T09:46:37 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.32Mtok/3.43Mtok rate:11,775.5tok/s remaining:00:09 elapsed:04:55 postfix:padding=146501/3321856 = 0.04, this_padding=314/4096= 0.08
+2026-08-28T09:46:47 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 9501 loglikelihoods.
+2026-08-28T09:46:47 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 3.43Mtok/3.43Mtok rate:11,794.4tok/s remaining:00:00 elapsed:05:04 postfix:padding=155211/3432448 = 0.05, this_padding=3466/4096= 0.85
+2026-08-28T09:46:50 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-08-28T09:46:50 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-08-28T09:46:50 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-08-28T09:46:50 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'arc_easy': ConfigurableTask(task_name=arc_easy,output_type=multiple_choice,num_fewshot=10,num_samples=2376)}
+{
+  "results": {
+    "arc_easy": {
+      "alias": "arc_easy",
+      "acc,none": 0.4861111111111111,
+      "acc_stderr,none": "N/A",
+      "acc_norm,none": 0.4743265993265993,
+      "acc_norm_stderr,none": "N/A",
+      "bpb,none": 1.0896725651146326,
+      "bpb_stderr,none": "N/A",
+      "logprob,none": -14.946091362723598,
+      "logprob_stderr,none": "N/A",
+      "choice_logprob,none": -2.5094017967815034,
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.2909809698076427,
+      "choice_prob_norm_stderr,none": "N/A",
+      "choice_logprob_norm,none": -1.2753471237984093,
+      "choice_logprob_norm_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "arc_easy": []
+  },
+  "configs": {
+    "arc_easy": {
+      "task": "arc_easy",
+      "tag": [
+        "ai2_arc"
+      ],
+      "dataset_path": "allenai/ai2_arc",
+      "dataset_name": "ARC-Easy",
+      "training_split": "train",
+      "validation_split": "validation",
+      "test_split": "test",
+      "doc_to_text": "Question: {{question}}\nAnswer:",
+      "doc_to_target": "{{choices.label.index(answerKey)}}",
+      "doc_to_choice": "{{choices.text}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "num_fewshot": 10,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "acc_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "bpb",
+          "aggregation": "mean",
+          "higher_is_better": false
+        },
+        {
+          "metric": "logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_prob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        },
+        {
+          "metric": "choice_logprob_norm",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "Question: {{question}}\nAnswer:",
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "arc_easy": 1.0
+  },
+  "n-shot": {
+    "arc_easy": 10
+  },
+  "higher_is_better": {
+    "arc_easy": {
+      "acc": true,
+      "acc_norm": true,
+      "bpb": false,
+      "logprob": true,
+      "choice_logprob": true,
+      "choice_prob_norm": true,
+      "choice_logprob_norm": true
+    }
+  },
+  "n-samples": {
+    "arc_easy": {
+      "original": 2376,
+      "effective": 2376
+    }
+  },
+  "averages": {
+    "macro_avg_choice_logprob_norm,none": -1.2753471237984093,
+    "micro_avg_choice_logprob_norm,none": -1.2753471237984093,
+    "macro_avg_bpb,none": 1.0896725651146326,
+    "micro_avg_bpb,none": 1.0896725651146326,
+    "macro_avg_acc_norm,none": 0.4743265993265993,
+    "micro_avg_acc_norm,none": 0.4743265993265993,
+    "macro_avg_choice_logprob,none": -2.5094017967815034,
+    "micro_avg_choice_logprob,none": -2.5094017967815034,
+    "macro_avg_logprob,none": -14.946091362723598,
+    "micro_avg_logprob,none": -14.946091362723598,
+    "macro_avg_choice_prob_norm,none": 0.2909809698076427,
+    "micro_avg_choice_prob_norm,none": 0.2909809698076427,
+    "macro_avg_acc,none": 0.4861111111111111,
+    "micro_avg_acc,none": 0.4861111111111111
+  }
+}
+COMPLETE family=marin_arc_easy_10shot results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_marin_core/130m_step5120/marin_arc_easy_10shot/results.json

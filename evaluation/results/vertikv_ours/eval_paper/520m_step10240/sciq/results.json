@@ -1,0 +1,74 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.851,
+    "macro_avg_acc_norm,none": 0.77,
+    "micro_avg_acc,none": 0.851,
+    "micro_avg_acc_norm,none": 0.77
+  },
+  "configs": {
+    "sciq": {
+      "dataset_path": "sciq",
+      "description": "",
+      "doc_to_choice": "{{[distractor1, distractor2, distractor3, correct_answer]}}",
+      "doc_to_decontamination_query": "{{support}} {{question}}",
+      "doc_to_target": 3,
+      "doc_to_text": "{{support.lstrip()}}\nQuestion: {{question}}\nAnswer:",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc_norm"
+        }
+      ],
+      "num_fewshot": 0,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "target_delimiter": " ",
+      "task": "sciq",
+      "task_alias": "sciq",
+      "test_split": "test",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "sciq": []
+  },
+  "higher_is_better": {
+    "sciq": {
+      "acc": true,
+      "acc_norm": true
+    }
+  },
+  "n-samples": {
+    "sciq": {
+      "effective": 1000,
+      "original": 1000
+    }
+  },
+  "n-shot": {
+    "sciq": 0
+  },
+  "results": {
+    "sciq": {
+      "acc,none": 0.851,
+      "acc_norm,none": 0.77,
+      "acc_norm_stderr,none": "N/A",
+      "acc_stderr,none": "N/A",
+      "alias": "sciq"
+    }
+  },
+  "versions": {
+    "sciq": 1.0
+  }
+}

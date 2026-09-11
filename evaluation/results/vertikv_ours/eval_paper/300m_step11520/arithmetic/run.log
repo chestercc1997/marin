@@ -1,0 +1,562 @@
+2026-09-01:12:32:07,315 INFO     [eval_harness.py:398] Loading tasks...
+2026-09-01:12:32:13,128 INFO     [tqdm_logging.py:145] Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01:12:32:34,964 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:21.8s/it remaining:00:00 elapsed:00:21 postfix:-
+2026-09-01:12:32:34,965 INFO     [tqdm_logging.py:145] Progress on: 1.00it/1.00it rate:21.8s/it remaining:00:00 elapsed:00:21 postfix:-
+2026-09-01:12:32:34,965 INFO     [eval_harness.py:420] Loaded 10 tasks
+2026-09-01:12:32:34,966 INFO     [distributed.py:367] Not initializing jax.distributed because no distributed config was provided, and no cluster was detected.
+INFO:2026-09-01 12:32:37,883:jax._src.xla_bridge:924: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+2026-09-01:12:32:37,883 INFO     [xla_bridge.py:924] Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-09-01 12:32:37,884:jax._src.xla_bridge:924: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01:12:32:37,884 INFO     [xla_bridge.py:924] Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+2026-09-01T12:32:39 - 0 - levanter.checkpoint - checkpoint.py:595 - INFO :: Discovered latest checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520 at /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T12:32:39 - 0 - levanter.checkpoint - checkpoint.py:445 - INFO :: Loading checkpoint from /mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/300m/full/step-11520
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+2026-09-01T12:32:39 - 0 - levanter.tensorstore_serialization - tensorstore_serialization.py:108 - WARNING :: Unknown leaf type <class 'NoneType'>
+INFO:2026-09-01 12:32:39,246:jax.experimental.array_serialization.serialization:586: Error check finished successfully
+2026-09-01T12:32:39 - 0 - jax.experimental.array_serialization.serialization - serialization.py:586 - INFO :: Error check finished successfully
+2026-09-01T12:32:42 - 0 - levanter.eval_harness - eval_harness.py:703 - INFO :: Running LM eval harness....
+2026-09-01T12:32:42 - 0 - levanter.eval_harness - eval_harness.py:398 - INFO :: Loading tasks...
+2026-09-01T12:32:48 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: -/1 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T12:33:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:18.2s/it remaining:00:00 elapsed:00:18 postfix:-
+2026-09-01T12:33:06 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on: 1.00it/1.00it rate:18.2s/it remaining:00:00 elapsed:00:18 postfix:-
+2026-09-01T12:33:06 - 0 - levanter.eval_harness - eval_harness.py:420 - INFO :: Loaded 10 tasks
+2026-09-01T12:33:06 - 0 - levanter.eval_harness - eval_harness.py:579 - INFO :: Evaluating with max eval length 4096 and batch size 1. There are 500222272 parameters in the model.
+2026-09-01T12:33:06 - 0 - levanter.eval_harness - eval_harness.py:583 - INFO :: Running eval harness...
+2026-09-01T12:33:06 - 0 - levanter.eval_harness - eval_harness.py:597 - INFO :: Process 0 is running the eval harness.
+2026-09-01T12:33:06 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_2dm on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 159/2000 [00:00<00:01, 1577.95it/s] 16%|█▌        | 320/2000 [00:00<00:01, 1591.93it/s] 24%|██▍       | 485/2000 [00:00<00:00, 1618.08it/s] 33%|███▎      | 653/2000 [00:00<00:00, 1641.71it/s] 41%|████      | 822/2000 [00:00<00:00, 1657.21it/s] 49%|████▉     | 988/2000 [00:00<00:00, 1654.04it/s] 58%|█████▊    | 1157/2000 [00:00<00:00, 1663.15it/s] 66%|██████▌   | 1324/2000 [00:00<00:00, 1660.55it/s] 75%|███████▍  | 1492/2000 [00:00<00:00, 1666.08it/s] 83%|████████▎ | 1661/2000 [00:01<00:00, 1671.00it/s] 91%|█████████▏| 1829/2000 [00:01<00:00, 1668.48it/s]100%|█████████▉| 1996/2000 [00:01<00:00, 1668.62it/s]100%|██████████| 2000/2000 [00:01<00:00, 1655.23it/s]
+2026-09-01T12:33:08 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_1dc on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 162/2000 [00:00<00:01, 1612.34it/s] 16%|█▋        | 328/2000 [00:00<00:01, 1636.73it/s] 25%|██▍       | 495/2000 [00:00<00:00, 1648.25it/s] 33%|███▎      | 662/2000 [00:00<00:00, 1655.54it/s] 41%|████▏     | 829/2000 [00:00<00:00, 1657.65it/s] 50%|████▉     | 995/2000 [00:00<00:00, 1640.55it/s] 58%|█████▊    | 1161/2000 [00:00<00:00, 1644.19it/s] 66%|██████▋   | 1328/2000 [00:00<00:00, 1650.14it/s] 75%|███████▍  | 1496/2000 [00:00<00:00, 1658.68it/s] 83%|████████▎ | 1665/2000 [00:01<00:00, 1667.22it/s] 92%|█████████▏| 1832/2000 [00:01<00:00, 1660.32it/s]100%|█████████▉| 1999/2000 [00:01<00:00, 1660.65it/s]100%|██████████| 2000/2000 [00:01<00:00, 1653.63it/s]
+2026-09-01T12:33:09 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_3da on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 165/2000 [00:00<00:01, 1642.17it/s] 17%|█▋        | 333/2000 [00:00<00:01, 1663.75it/s] 25%|██▌       | 500/2000 [00:00<00:00, 1660.79it/s] 33%|███▎      | 668/2000 [00:00<00:00, 1664.91it/s] 42%|████▏     | 835/2000 [00:00<00:00, 1656.91it/s] 50%|█████     | 1002/2000 [00:00<00:00, 1659.15it/s] 58%|█████▊    | 1170/2000 [00:00<00:00, 1664.33it/s] 67%|██████▋   | 1338/2000 [00:00<00:00, 1668.42it/s] 75%|███████▌  | 1506/2000 [00:00<00:00, 1671.33it/s] 84%|████████▎ | 1674/2000 [00:01<00:00, 1669.76it/s] 92%|█████████▏| 1842/2000 [00:01<00:00, 1669.91it/s]100%|██████████| 2000/2000 [00:01<00:00, 1666.87it/s]
+2026-09-01T12:33:10 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_5da on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 168/2000 [00:00<00:01, 1671.38it/s] 17%|█▋        | 336/2000 [00:00<00:00, 1673.30it/s] 25%|██▌       | 504/2000 [00:00<00:00, 1671.34it/s] 34%|███▎      | 672/2000 [00:00<00:00, 1664.96it/s] 42%|████▏     | 840/2000 [00:00<00:00, 1666.06it/s] 50%|█████     | 1009/2000 [00:00<00:00, 1671.27it/s] 59%|█████▉    | 1177/2000 [00:00<00:00, 1671.92it/s] 67%|██████▋   | 1345/2000 [00:00<00:00, 1672.55it/s] 76%|███████▌  | 1513/2000 [00:00<00:00, 1673.64it/s] 84%|████████▍ | 1681/2000 [00:01<00:00, 1674.79it/s] 92%|█████████▏| 1849/2000 [00:01<00:00, 1674.76it/s]100%|██████████| 2000/2000 [00:01<00:00, 1671.50it/s]
+2026-09-01T12:33:12 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_2da on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 168/2000 [00:00<00:01, 1673.39it/s] 17%|█▋        | 336/2000 [00:00<00:01, 1651.76it/s] 25%|██▌       | 502/2000 [00:00<00:00, 1654.43it/s] 34%|███▎      | 670/2000 [00:00<00:00, 1660.86it/s] 42%|████▏     | 838/2000 [00:00<00:00, 1665.31it/s] 50%|█████     | 1006/2000 [00:00<00:00, 1667.66it/s] 59%|█████▊    | 1173/2000 [00:00<00:00, 1665.81it/s] 67%|██████▋   | 1342/2000 [00:00<00:00, 1672.37it/s] 76%|███████▌  | 1510/2000 [00:00<00:00, 1673.92it/s] 84%|████████▍ | 1679/2000 [00:01<00:00, 1675.91it/s] 92%|█████████▏| 1847/2000 [00:01<00:00, 1676.52it/s]100%|██████████| 2000/2000 [00:01<00:00, 1670.03it/s]
+2026-09-01T12:33:13 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_4ds on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 166/2000 [00:00<00:01, 1656.23it/s] 17%|█▋        | 334/2000 [00:00<00:00, 1666.91it/s] 25%|██▌       | 502/2000 [00:00<00:00, 1669.88it/s] 33%|███▎      | 669/2000 [00:00<00:00, 1666.65it/s] 42%|████▏     | 837/2000 [00:00<00:00, 1667.97it/s] 50%|█████     | 1005/2000 [00:00<00:00, 1669.87it/s] 59%|█████▊    | 1174/2000 [00:00<00:00, 1674.35it/s] 67%|██████▋   | 1342/2000 [00:00<00:00, 1673.50it/s] 76%|███████▌  | 1510/2000 [00:00<00:00, 1674.53it/s] 84%|████████▍ | 1678/2000 [00:01<00:00, 1668.23it/s] 92%|█████████▏| 1845/2000 [00:01<00:00, 1624.60it/s]100%|██████████| 2000/2000 [00:01<00:00, 1657.12it/s]
+2026-09-01T12:33:14 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_5ds on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 168/2000 [00:00<00:01, 1672.83it/s] 17%|█▋        | 336/2000 [00:00<00:00, 1671.98it/s] 25%|██▌       | 504/2000 [00:00<00:00, 1664.02it/s] 34%|███▎      | 671/2000 [00:00<00:00, 1656.35it/s] 42%|████▏     | 838/2000 [00:00<00:00, 1657.62it/s] 50%|█████     | 1004/2000 [00:00<00:00, 1654.63it/s] 58%|█████▊    | 1170/2000 [00:00<00:00, 1654.40it/s] 67%|██████▋   | 1337/2000 [00:00<00:00, 1658.41it/s] 75%|███████▌  | 1504/2000 [00:00<00:00, 1659.58it/s] 84%|████████▎ | 1670/2000 [00:01<00:00, 1656.44it/s] 92%|█████████▏| 1836/2000 [00:01<00:00, 1656.69it/s]100%|██████████| 2000/2000 [00:01<00:00, 1658.59it/s]
+2026-09-01T12:33:15 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_4da on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 161/2000 [00:00<00:01, 1600.08it/s] 16%|█▌        | 322/2000 [00:00<00:01, 983.48it/s]  24%|██▍       | 489/2000 [00:00<00:01, 1215.64it/s] 33%|███▎      | 657/2000 [00:00<00:00, 1366.42it/s] 41%|████      | 821/2000 [00:00<00:00, 1451.50it/s] 49%|████▉     | 988/2000 [00:00<00:00, 1518.20it/s] 58%|█████▊    | 1155/2000 [00:00<00:00, 1562.22it/s] 66%|██████▌   | 1324/2000 [00:00<00:00, 1599.18it/s] 75%|███████▍  | 1492/2000 [00:01<00:00, 1621.74it/s] 83%|████████▎ | 1661/2000 [00:01<00:00, 1640.54it/s] 91%|█████████▏| 1828/2000 [00:01<00:00, 1645.69it/s]100%|█████████▉| 1994/2000 [00:01<00:00, 1644.02it/s]100%|██████████| 2000/2000 [00:01<00:00, 1518.54it/s]
+2026-09-01T12:33:17 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_3ds on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 167/2000 [00:00<00:01, 1665.23it/s] 17%|█▋        | 334/2000 [00:00<00:01, 1663.70it/s] 25%|██▌       | 501/2000 [00:00<00:00, 1664.43it/s] 33%|███▎      | 669/2000 [00:00<00:00, 1668.43it/s] 42%|████▏     | 836/2000 [00:00<00:00, 1661.90it/s] 50%|█████     | 1003/2000 [00:00<00:00, 1663.75it/s] 59%|█████▊    | 1171/2000 [00:00<00:00, 1668.68it/s] 67%|██████▋   | 1338/2000 [00:00<00:00, 1668.08it/s] 75%|███████▌  | 1506/2000 [00:00<00:00, 1669.54it/s] 84%|████████▍ | 1675/2000 [00:01<00:00, 1672.03it/s] 92%|█████████▏| 1844/2000 [00:01<00:00, 1674.50it/s]100%|██████████| 2000/2000 [00:01<00:00, 1670.38it/s]
+2026-09-01T12:33:18 - 0 - lm-eval - task.py:416 - INFO :: Building contexts for arithmetic_2ds on rank 0...
+  0%|          | 0/2000 [00:00<?, ?it/s]  8%|▊         | 168/2000 [00:00<00:01, 1675.04it/s] 17%|█▋        | 338/2000 [00:00<00:00, 1683.76it/s] 25%|██▌       | 507/2000 [00:00<00:00, 1682.09it/s] 34%|███▍      | 676/2000 [00:00<00:00, 1679.97it/s] 42%|████▏     | 844/2000 [00:00<00:00, 1678.86it/s] 51%|█████     | 1012/2000 [00:00<00:00, 1678.84it/s] 59%|█████▉    | 1180/2000 [00:00<00:00, 1676.86it/s] 67%|██████▋   | 1349/2000 [00:00<00:00, 1678.07it/s] 76%|███████▌  | 1517/2000 [00:00<00:00, 1673.05it/s] 84%|████████▍ | 1685/2000 [00:01<00:00, 1670.41it/s] 93%|█████████▎| 1853/2000 [00:01<00:00, 1670.92it/s]100%|██████████| 2000/2000 [00:01<00:00, 1675.51it/s]
+2026-09-01T12:33:19 - 0 - lm-eval - evaluator.py:506 - INFO :: Running loglikelihood requests
+2026-09-01T12:33:19 - 0 - levanter.eval_harness - eval_harness.py:263 - WARNING :: No pad token set. Setting to eos token.
+2026-09-01T12:33:21 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood -/1282048 rate:- remaining:? elapsed:00:00 postfix:-
+2026-09-01T12:33:31 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 12.3ktok/1.28Mtok rate:1,752.2tok/s remaining:12:04 elapsed:00:10 postfix:padding=12380/16384 = 0.76, this_padding=3094/4096= 0.76
+2026-09-01T12:33:41 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 90.1ktok/1.28Mtok rate:7,571.6tok/s remaining:02:37 elapsed:00:20 postfix:padding=71178/94208 = 0.76, this_padding=3092/4096= 0.75
+2026-09-01T12:33:52 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 168ktok/1.28Mtok rate:7,513.6tok/s remaining:02:28 elapsed:00:30 postfix:padding=127670/172032 = 0.74, this_padding=2880/4096= 0.70
+2026-09-01T12:34:02 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 246ktok/1.28Mtok rate:7,582.0tok/s remaining:02:16 elapsed:00:41 postfix:padding=182390/249856 = 0.73, this_padding=2880/4096= 0.70
+2026-09-01T12:34:12 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 324ktok/1.28Mtok rate:7,590.3tok/s remaining:02:06 elapsed:00:51 postfix:padding=240973/327680 = 0.74, this_padding=3100/4096= 0.76
+2026-09-01T12:34:23 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 401ktok/1.28Mtok rate:7,616.2tok/s remaining:01:55 elapsed:01:01 postfix:padding=299138/405504 = 0.74, this_padding=2945/4096= 0.72
+2026-09-01T12:34:33 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 479ktok/1.28Mtok rate:7,582.0tok/s remaining:01:45 elapsed:01:11 postfix:padding=355107/483328 = 0.73, this_padding=2947/4096= 0.72
+2026-09-01T12:34:43 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 557ktok/1.28Mtok rate:7,592.5tok/s remaining:01:35 elapsed:01:22 postfix:padding=413351/561152 = 0.74, this_padding=3136/4096= 0.77
+2026-09-01T12:34:53 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 635ktok/1.28Mtok rate:7,588.8tok/s remaining:01:25 elapsed:01:32 postfix:padding=472935/638976 = 0.74, this_padding=3136/4096= 0.77
+2026-09-01T12:35:04 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 713ktok/1.28Mtok rate:7,558.8tok/s remaining:01:15 elapsed:01:42 postfix:padding=529357/716800 = 0.74, this_padding=2969/4096= 0.72
+2026-09-01T12:35:14 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 791ktok/1.28Mtok rate:7,612.5tok/s remaining:01:04 elapsed:01:52 postfix:padding=585618/794624 = 0.74, this_padding=2946/4096= 0.72
+2026-09-01T12:35:24 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 868ktok/1.28Mtok rate:7,574.1tok/s remaining:00:54 elapsed:02:03 postfix:padding=641603/872448 = 0.74, this_padding=2946/4096= 0.72
+2026-09-01T12:35:34 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 946ktok/1.28Mtok rate:7,593.4tok/s remaining:00:44 elapsed:02:13 postfix:padding=697720/950272 = 0.73, this_padding=2958/4096= 0.72
+2026-09-01T12:35:45 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.02Mtok/1.28Mtok rate:7,572.7tok/s remaining:00:34 elapsed:02:23 postfix:padding=754077/1028096 = 0.73, this_padding=3136/4096= 0.77
+2026-09-01T12:35:55 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.10Mtok/1.28Mtok rate:7,590.6tok/s remaining:00:23 elapsed:02:33 postfix:padding=813661/1105920 = 0.74, this_padding=3136/4096= 0.77
+2026-09-01T12:36:05 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.18Mtok/1.28Mtok rate:7,577.8tok/s remaining:00:13 elapsed:02:44 postfix:padding=873245/1183744 = 0.74, this_padding=3136/4096= 0.77
+2026-09-01T12:36:16 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.26Mtok/1.28Mtok rate:7,575.1tok/s remaining:00:03 elapsed:02:54 postfix:padding=932829/1261568 = 0.74, this_padding=3136/4096= 0.77
+2026-09-01T12:36:18 - 0 - levanter.eval_harness - eval_harness.py:320 - INFO :: Finished running 20000 loglikelihoods.
+2026-09-01T12:36:18 - 0 - tqdm_loggable.tqdm_logging - tqdm_logging.py:145 - INFO :: Progress on:loglikelihood 1.28Mtok/1.28Mtok rate:7,597.5tok/s remaining:00:00 elapsed:02:57 postfix:padding=948989/1282048 = 0.74, this_padding=3616/4096= 0.88
+2026-09-01T12:36:19 - 0 - levanter.eval_harness - eval_harness.py:713 - INFO :: Finished running LM eval harness
+2026-09-01T12:36:19 - 0 - levanter.eval_harness - eval_harness.py:717 - INFO :: Logging results to tracker
+2026-09-01T12:36:19 - 0 - levanter.eval_harness - eval_harness.py:720 - INFO :: Finished logging results to tracker
+2026-09-01T12:36:19 - 0 - levanter.eval_harness - eval_harness.py:723 - INFO :: uploading artifacts...
+{'arithmetic_2dm': ConfigurableTask(task_name=arithmetic_2dm,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_1dc': ConfigurableTask(task_name=arithmetic_1dc,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_3da': ConfigurableTask(task_name=arithmetic_3da,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_5da': ConfigurableTask(task_name=arithmetic_5da,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_2da': ConfigurableTask(task_name=arithmetic_2da,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_4ds': ConfigurableTask(task_name=arithmetic_4ds,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_5ds': ConfigurableTask(task_name=arithmetic_5ds,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_4da': ConfigurableTask(task_name=arithmetic_4da,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_3ds': ConfigurableTask(task_name=arithmetic_3ds,output_type=loglikelihood,num_fewshot=None,num_samples=2000), 'arithmetic_2ds': ConfigurableTask(task_name=arithmetic_2ds,output_type=loglikelihood,num_fewshot=None,num_samples=2000)}
+{
+  "results": {
+    "arithmetic_1dc": {
+      "alias": "arithmetic_1dc",
+      "acc,none": 0.03,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2da": {
+      "alias": "arithmetic_2da",
+      "acc,none": 0.007,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2dm": {
+      "alias": "arithmetic_2dm",
+      "acc,none": 0.0225,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_2ds": {
+      "alias": "arithmetic_2ds",
+      "acc,none": 0.0125,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_3da": {
+      "alias": "arithmetic_3da",
+      "acc,none": 0.001,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_3ds": {
+      "alias": "arithmetic_3ds",
+      "acc,none": 0.0005,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_4da": {
+      "alias": "arithmetic_4da",
+      "acc,none": 0.0005,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_4ds": {
+      "alias": "arithmetic_4ds",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_5da": {
+      "alias": "arithmetic_5da",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    },
+    "arithmetic_5ds": {
+      "alias": "arithmetic_5ds",
+      "acc,none": 0.0,
+      "acc_stderr,none": "N/A"
+    }
+  },
+  "group_subtasks": {
+    "arithmetic_2ds": [],
+    "arithmetic_3ds": [],
+    "arithmetic_4da": [],
+    "arithmetic_5ds": [],
+    "arithmetic_4ds": [],
+    "arithmetic_2da": [],
+    "arithmetic_5da": [],
+    "arithmetic_3da": [],
+    "arithmetic_1dc": [],
+    "arithmetic_2dm": []
+  },
+  "configs": {
+    "arithmetic_1dc": {
+      "task": "arithmetic_1dc",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_1dc",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2da": {
+      "task": "arithmetic_2da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2dm": {
+      "task": "arithmetic_2dm",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2dm",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_2ds": {
+      "task": "arithmetic_2ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_2ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_3da": {
+      "task": "arithmetic_3da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_3da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_3ds": {
+      "task": "arithmetic_3ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_3ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_4da": {
+      "task": "arithmetic_4da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_4da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_4ds": {
+      "task": "arithmetic_4ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_4ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_5da": {
+      "task": "arithmetic_5da",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_5da",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    },
+    "arithmetic_5ds": {
+      "task": "arithmetic_5ds",
+      "tag": [
+        "arithmetic"
+      ],
+      "dataset_path": "EleutherAI/arithmetic",
+      "dataset_name": "arithmetic_5ds",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "validation_split": "validation",
+      "doc_to_text": "{{context}}",
+      "doc_to_target": "{{completion}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "loglikelihood",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "arithmetic_1dc": 1.0,
+    "arithmetic_2da": 1.0,
+    "arithmetic_2dm": 1.0,
+    "arithmetic_2ds": 1.0,
+    "arithmetic_3da": 1.0,
+    "arithmetic_3ds": 1.0,
+    "arithmetic_4da": 1.0,
+    "arithmetic_4ds": 1.0,
+    "arithmetic_5da": 1.0,
+    "arithmetic_5ds": 1.0
+  },
+  "n-shot": {
+    "arithmetic_1dc": null,
+    "arithmetic_2da": null,
+    "arithmetic_2dm": null,
+    "arithmetic_2ds": null,
+    "arithmetic_3da": null,
+    "arithmetic_3ds": null,
+    "arithmetic_4da": null,
+    "arithmetic_4ds": null,
+    "arithmetic_5da": null,
+    "arithmetic_5ds": null
+  },
+  "higher_is_better": {
+    "arithmetic_1dc": {
+      "acc": true
+    },
+    "arithmetic_2da": {
+      "acc": true
+    },
+    "arithmetic_2dm": {
+      "acc": true
+    },
+    "arithmetic_2ds": {
+      "acc": true
+    },
+    "arithmetic_3da": {
+      "acc": true
+    },
+    "arithmetic_3ds": {
+      "acc": true
+    },
+    "arithmetic_4da": {
+      "acc": true
+    },
+    "arithmetic_4ds": {
+      "acc": true
+    },
+    "arithmetic_5da": {
+      "acc": true
+    },
+    "arithmetic_5ds": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "arithmetic_2dm": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_1dc": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_3da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_5da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_2da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_4ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_5ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_4da": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_3ds": {
+      "original": 2000,
+      "effective": 2000
+    },
+    "arithmetic_2ds": {
+      "original": 2000,
+      "effective": 2000
+    }
+  },
+  "averages": {
+    "macro_avg_acc,none": 0.0073999999999999995,
+    "micro_avg_acc,none": 0.0074
+  }
+}
+COMPLETE family=arithmetic results=/mnt/marin-checkpoints/official_1x_v100_bf16/vertikv_ours/eval_paper/300m_step11520/arithmetic/results.json

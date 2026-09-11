@@ -1,5 +1,9 @@
 # Sanitized local Marin workspace
 
+The description and counts below refer to the original 2026-08-15 package.
+The repository now also includes the 2026-09-11 VertiKV update; start with
+`README.md` and `docs/UPDATE_20260911_ZH.md` for the current scope.
+
 This directory is a sanitized, size-bounded Marin reproduction package,
 assembled on 2026-08-15.
 

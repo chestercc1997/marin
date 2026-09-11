@@ -5,7 +5,7 @@
     "proofpile_2": 0.055,
     "starcoderdata": 0.25
   },
-  "runtime_source": "./code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
+  "runtime_source": "/root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
   "source_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
   "state": "READY",
   "steps": {
@@ -13,10 +13,10 @@
       "allow_test_in_train": false,
       "expected_tokenizable_input_bytes": 65388558439,
       "expected_tokenizable_input_files": 256,
-      "output": "./data/tokenized/official_1p2b_1x_subset_v1/dclm_baseline-0206f1",
-      "raw": "./data/views/official_1p2b_1x_subset_v1/dclm_baseline",
+      "output": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1/dclm_baseline-0206f1",
+      "raw": "/root/marin/data/views/official_1p2b_1x_subset_v1/dclm_baseline",
       "required_tokens_with_25pct_margin": 27955214967,
-      "source_raw": "./data/raw/dclm_baseline_official_a3b142c",
+      "source_raw": "/root/marin/data/raw/dclm_baseline_official_a3b142c",
       "text_key": "text",
       "validation_paths": []
     },
@@ -24,10 +24,10 @@
       "allow_test_in_train": true,
       "expected_tokenizable_input_bytes": 1177782526,
       "expected_tokenizable_input_files": 8,
-      "output": "./data/tokenized/official_1p2b_1x_subset_v1/proofpile_2-4a35c7",
-      "raw": "./data/views/official_1p2b_1x_subset_v1/proofpile_2",
+      "output": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1/proofpile_2-4a35c7",
+      "raw": "/root/marin/data/views/official_1p2b_1x_subset_v1/proofpile_2",
       "required_tokens_with_25pct_margin": 404614953,
-      "source_raw": "./data/raw/proof_pile_2_901a927",
+      "source_raw": "/root/marin/data/raw/proof_pile_2_901a927",
       "text_key": "text",
       "validation_paths": []
     },
@@ -35,17 +35,17 @@
       "allow_test_in_train": false,
       "expected_tokenizable_input_bytes": 3897000236,
       "expected_tokenizable_input_files": 12,
-      "output": "./data/tokenized/official_1p2b_1x_subset_v1/starcoderdata-12f018",
-      "raw": "./data/views/official_1p2b_1x_subset_v1/starcoderdata",
+      "output": "/root/marin/data/tokenized/official_1p2b_1x_subset_v1/starcoderdata-12f018",
+      "raw": "/root/marin/data/views/official_1p2b_1x_subset_v1/starcoderdata",
       "required_tokens_with_25pct_margin": 1839158879,
-      "source_raw": "./data/raw/starcoderdata_9fc30b5",
+      "source_raw": "/root/marin/data/raw/starcoderdata_9fc30b5",
       "text_key": "content",
       "validation_paths": []
     }
   },
-  "subset_contract": "./data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
+  "subset_contract": "/root/marin/data/manifests/OFFICIAL_1P2B_1X_SUBSET.json",
   "subset_policy": "official pinned shard subset for Marin optimizer-study 1.2B/1x upper bound",
-  "tokenizer": "./data/tokenizer/llama3_1_8b",
+  "tokenizer": "/root/marin/data/tokenizer/llama3_1_8b",
   "tokenizer_policy": "Local behavior-equivalent export of meta-llama/Meta-Llama-3.1-8B; equivalence evidence is mandatory.",
   "total_training_tokens_upper_bound": 24159191040
 }

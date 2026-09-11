@@ -1,0 +1,197 @@
+### live_training_probe
+live_hostname=n1
+live_gpu_count=8
+live_driver_version=580.173.02
+live_gpu_inventory_begin
+0, GPU-fc29bcff-5a44-7ae9-cfef-020bbc227341, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+1, GPU-66c2a491-e6ae-21ad-9352-d59285bb16d4, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+2, GPU-e953047f-726b-d747-4b97-8660f6e982ae, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+3, GPU-151c3c3b-9d0d-1bef-7906-d648fc11ec95, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+4, GPU-4d8065da-cf22-5ea0-0ddc-f632bf46ea09, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+5, GPU-ecbfcba7-f42e-a9e2-6d05-1a66397908cc, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+6, GPU-3ace49f5-b6d7-54ff-b1ab-728191f47dc1, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+7, GPU-b448b69f-c2aa-8562-db1f-c76151e497c5, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02
+live_gpu_inventory_end
+live_jax_version=0.5.2
+live_ray_version=2.45.0
+live_jax_devices=cuda:0,cuda:1,cuda:2,cuda:3,cuda:4,cuda:5,cuda:6,cuda:7
+### full_node_audit
+
+### identity
+audit_utc=2026-08-22T21:50:44Z
+hostname=n1
+kernel=Linux 5.15.0-187-generic x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.3 LTS"
+VERSION_ID="22.04"
+ID=ubuntu
+uid=0
+gid=0
+Asia/Shanghai
+yes
+
+### cpu_memory
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           46 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  72
+On-line CPU(s) list:                     0-71
+Vendor ID:                               GenuineIntel
+Model name:                              Intel Xeon Processor (Skylake, IBRS)
+CPU family:                              6
+Model:                                   85
+Thread(s) per core:                      1
+Core(s) per socket:                      1
+Socket(s):                               72
+Stepping:                                4
+BogoMIPS:                                5199.99
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single pti ssbd ibrs ibpb fsgsbase bmi1 hle avx2 smep bmi2 erms invpcid rtm mpx avx512f avx512dq rdseed adx smap clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 md_clear
+Hypervisor vendor:                       KVM
+Virtualization type:                     full
+L1d cache:                               2.3 MiB (72 instances)
+L1i cache:                               2.3 MiB (72 instances)
+L2 cache:                                288 MiB (72 instances)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-71
+Vulnerability Gather data sampling:      Unknown: Dependent on hypervisor status
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             KVM: Mitigation: VMX unsupported
+Vulnerability L1tf:                      Mitigation; PTE Inversion
+Vulnerability Mds:                       Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Meltdown:                  Mitigation; PTI
+Vulnerability Mmio stale data:           Vulnerable: Clear CPU buffers attempted, no microcode; SMT Host state unknown
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; IBRS; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Vmscape:                   Not affected
+               total        used        free      shared  buff/cache   available
+Mem:           314Gi       979Mi       310Gi       2.0Mi       3.3Gi       311Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+### gpu_pci
+00:02.0 VGA compatible controller [0300]: Cirrus Logic GD 5446 [1013:00b8]
+00:06.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:07.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:08.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:09.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:0a.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:0b.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:0c.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+00:0d.0 3D controller [0302]: NVIDIA Corporation GV100GL [Tesla V100 PCIe 32GB] [10de:1db6] (rev a1)
+
+### gpu_driver
+nvidia_smi_path=/usr/bin/nvidia-smi
+0, GPU-fc29bcff-5a44-7ae9-cfef-020bbc227341, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:06.0
+1, GPU-66c2a491-e6ae-21ad-9352-d59285bb16d4, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:07.0
+2, GPU-e953047f-726b-d747-4b97-8660f6e982ae, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:08.0
+3, GPU-151c3c3b-9d0d-1bef-7906-d648fc11ec95, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:09.0
+4, GPU-4d8065da-cf22-5ea0-0ddc-f632bf46ea09, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:0A.0
+5, GPU-ecbfcba7-f42e-a9e2-6d05-1a66397908cc, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:0B.0
+6, GPU-3ace49f5-b6d7-54ff-b1ab-728191f47dc1, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:0C.0
+7, GPU-b448b69f-c2aa-8562-db1f-c76151e497c5, Tesla V100-PCIE-32GB, 32768 MiB, 580.173.02, 7.0, 00000000:00:0D.0
+	[4mGPU0	GPU1	GPU2	GPU3	GPU4	GPU5	GPU6	GPU7	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PHB	PHB	PHB	PHB	PHB	PHB	PHB	0-71	0		N/A
+GPU1	PHB	 X 	PHB	PHB	PHB	PHB	PHB	PHB	0-71	0		N/A
+GPU2	PHB	PHB	 X 	PHB	PHB	PHB	PHB	PHB	0-71	0		N/A
+GPU3	PHB	PHB	PHB	 X 	PHB	PHB	PHB	PHB	0-71	0		N/A
+GPU4	PHB	PHB	PHB	PHB	 X 	PHB	PHB	PHB	0-71	0		N/A
+GPU5	PHB	PHB	PHB	PHB	PHB	 X 	PHB	PHB	0-71	0		N/A
+GPU6	PHB	PHB	PHB	PHB	PHB	PHB	 X 	PHB	0-71	0		N/A
+GPU7	PHB	PHB	PHB	PHB	PHB	PHB	PHB	 X 	0-71	0		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+nvidia_uvm           1789952  0
+nvidia_drm            110592  0
+nvidia_modeset       1626112  1 nvidia_drm
+nvidia              104108032  2 nvidia_uvm,nvidia_modeset
+crw-rw-rw- 1 root root 195, 255 Aug 21 14:02 /dev/nvidiactl
+crw-rw-rw- 1 root root 511, 0 Aug 21 14:02 /dev/nvidia-uvm
+crw-rw-rw- 1 root root 195, 0 Aug 21 14:02 /dev/nvidia0
+boot_mode=BIOS_OR_EFI_NOT_EXPOSED
+MISSING: mokutil (Secure Boot state unproven)
+running_kernel=5.15.0-187-generic
+dkms	install ok installed	2.8.7-2ubuntu2.2
+linux-headers-5.15.0-187-generic	install ok installed	5.15.0-187.197
+nvidia-driver-550-server:
+  Installed: (none)
+  Candidate: 550.163.01-0ubuntu0.22.04.2
+  Version table:
+     550.163.01-0ubuntu0.22.04.2 500
+        500 https://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/restricted amd64 Packages
+     550.163.01-0ubuntu0.22.04.1 500
+        500 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages
+
+### cuda_runtime
+MISSING: nvcc
+	libcuda.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so.1
+	libcuda.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so
+
+### network
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+eth0             UP             52:54:ac:10:02:8e <BROADCAST,MULTICAST,UP,LOWER_UP> 
+lo               UNKNOWN        127.0.0.1/8 
+eth0             UP             192.0.2.10/23 
+default via 192.0.2.254 dev eth0 proto static 
+192.0.2.0/24 dev eth0 proto kernel scope link src 192.0.2.10 
+interface=eth0 state=up mtu=1450 speed_mbps=-1
+00:03.0 Ethernet controller [0200]: Red Hat, Inc. Virtio network device [1af4:1000]
+MISSING: ibv_devinfo
+iperf3=MISSING
+
+### storage
+Filesystem     Type  Size  Used Avail Use% Mounted on
+/dev/vda2      ext4 1008G  227G  740G  24% /
+/dev/vda2      ext4 1008G  227G  740G  24% /
+TARGET SOURCE    FSTYPE OPTIONS
+/      /dev/vda2 ext4   rw,relatime
+nfs_server=MISSING
+nfs_client=MISSING
+path_present=/root/marin/data
+path_present=/root/marin/data/tokenized
+path_present=/root/marin/training/runs
+
+### scheduler_launcher
+slurmd=MISSING
+srun=MISSING
+mpirun=MISSING
+orted=MISSING
+munge=MISSING
+
+### marin_environment
+workspace_commit=f3f137ca3c698d5f47f3ede0b079d2cd8d5f01f3
+frozen_source_pin=97cfef3590679c41908f5b9432d853b0228aac8c
+runtime_source_pin=97cfef3590679c41908f5b9432d853b0228aac8c
+9b1bdb880eac658540d8b09f0a5c9ba29992ad5afbe67446ed90d6406f0d088c  /root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c/uv.lock
+aa113c1940e36ab4a6db56c96bf51dbc8ac68352ada908086dd815ebc19786d2  /root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c/pyproject.toml
+9b1bdb880eac658540d8b09f0a5c9ba29992ad5afbe67446ed90d6406f0d088c  /root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/uv.lock
+aa113c1940e36ab4a6db56c96bf51dbc8ac68352ada908086dd815ebc19786d2  /root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime/pyproject.toml
+91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859  /root/marin/training/manifests/V100_RUNTIME_TREE_MANIFEST.json
+{
+  "failures": [],
+  "file_count": 1380,
+  "manifest": "/root/marin/training/manifests/V100_RUNTIME_TREE_MANIFEST.json",
+  "manifest_sha256": "91e53ebbed8b7b6f6a6682e12645741acdb176939e3e308cf35c4910dd016859",
+  "pinned_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "root": "/root/marin/code/marin-97cfef3590679c41908f5b9432d853b0228aac8c-runtime",
+  "state": "READY",
+  "total_bytes": 29770320,
+  "tree_sha256": "1b31c4351f06864cc43686d54afbf1986131a542fc6063be33ccef22c5126626"
+}
+{"packages": {"haliax": "1.4.dev378", "jax": "0.5.2", "jax-cuda12-pjrt": "0.5.1", "jax-cuda12-plugin": "0.5.1", "jaxlib": "0.5.1", "levanter": "1.2.dev1437", "nvidia-cudnn-cu12": "9.5.1.17", "nvidia-nccl-cu12": "2.26.2", "ray": "2.45.0"}, "python": "3.12.13 (main, Aug  7 2026, 02:25:39) [Clang 22.1.3 ]"}
+
+### end
+audit_complete=true

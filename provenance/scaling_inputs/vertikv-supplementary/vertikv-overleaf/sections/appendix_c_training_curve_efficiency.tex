@@ -1,0 +1,111 @@
+\section{Training-Curve Efficiency and Scaling Details}
+\label{app:training_curve_scaling}
+
+\paragraph{Token-aligned optimization efficiency.}
+For a gated run at token coordinate $t$, we linearly interpolate the
+training-loss curve of the Baseline at the same scale and token coordinate.
+We then define
+\begin{equation}
+\mathcal E_{\mathrm{loss}}(t)=
+\left(
+\frac{\mathcal L_{\mathrm{gate}}(t)}
+{\widetilde{\mathcal L}_{\mathrm{Base}}(t)}
+\right)^{-1/0.057}.
+\end{equation}
+The reference exponent $0.057$ follows the loss--compute power law
+$L\propto C^{-0.057}$ \citep{kaplan2020scaling}. Thus,
+$\mathcal E_{\mathrm{loss}}(t)$ measures the relative amount of Baseline
+compute required to reach the gated loss at the same token coordinate. We
+restrict each comparison to the overlapping token range, align the Baseline
+curve by interpolation at every logged coordinate of the gated run, and report
+the arithmetic mean over the available final aligned window, up to 200 logged
+coordinates. All rows in Table~\ref{tab:final200-efficiency} use 200 aligned
+coordinates except the 700M VertiKV run, whose archived final window contains
+192 coordinates.
+Table~\ref{tab:final200-efficiency} reports the resulting values; values above
+one favor the gated run.
+
+\subsection*{Observed Runtime Throughput}
+
+We benchmark the Baseline and all six gated variants at 300M and 700M, using
+one H800 per run. Two GPUs execute independent job queues concurrently, but
+each measured job uses a single GPU and does not involve DDP communication. At
+each scale, every method uses the largest common microbatch supported by all
+seven methods: 8 at 300M and 4 at 700M. With four gradient-accumulation
+steps, the corresponding global batch sizes are 32 and 16. All runs use a
+sequence length of 4,096, AMP BF16, FlashAttention, no activation
+checkpointing, and Inductor compilation. We run 40 optimizer steps, discard
+steps 1--10 as warm-up, and report the median token rate over steps 11--40.
+
+\begin{figure*}[t!]
+    \centering
+    \includegraphics[width=\textwidth]
+    {figures/experiments/fig_training_throughput_methods_300m_700m.pdf}
+    \caption{End-to-end training throughput of the Baseline and six
+    cross-layer K/V memory methods at 300M and 700M. Each bar reports the
+    median token rate from a single-GPU run; higher is better.}
+    \label{fig:training-throughput}
+\end{figure*}
+
+Figure~\ref{fig:training-throughput} shows that the Baseline reaches 149.2k
+and 82.3k tokens/s at 300M and 700M, respectively. The lightweight Dyn-Head,
+Static-Elem, and Static-Head variants retain 90.7--94.4\% of the Baseline
+throughput at the same scale, whereas the element-wise Dyn-Elem and
+Dyn-Elem-AR variants retain 80.5--81.8\%. VertiKV reaches 130.6k and 74.0k
+tokens/s, corresponding to 87.6\% and 90.0\% of the Baseline throughput. Its
+measured overhead therefore decreases from 12.4\% at 300M to 10.0\% at 700M.
+Across all 14 measured windows, the absolute drift between the first and second
+halves remains below 1.14\%.
+
+
+\paragraph{Scaling-law fitting.}
+For each method, we fit the final validation CE at 150M, 200M, 300M, 500M,
+and 700M using
+\begin{equation}
+L(C)=aC^{-\alpha},
+\end{equation}
+where $C$ denotes the 6ND compute in PFLOP-days from
+Appendix~\ref{app:experimental_details}. We estimate
+$\log a$ and $\alpha$ by ordinary least squares using
+$\log L=\log a-\alpha\log C$. For comparison across methods, we use the common
+target validation CE $L_{\mathrm{target}}=2.92$, which lies within the
+observed compute range of every method. For a fitted curve, the compute
+required to reach this target is
+$C(L_{\mathrm{target}})=(a/L_{\mathrm{target}})^{1/\alpha}$. We define the
+reported advantage as
+$C_{\mathrm{Baseline}}(L_{\mathrm{target}}) /
+C_{\mathrm{method}}(L_{\mathrm{target}})$.
+Table~\ref{tab:scaling-fit-details} reports the fitted coefficients and
+advantages used in Figure~\ref{fig:eval-scaling}. The coefficients are rounded
+to three decimal places, consistent with the precision supported by the
+archived figure.
+
+The compute input to this fit is the archived 6ND quantity
+$6N_{\mathrm{ne}}D_{\mathrm{actual}}$, where $N_{\mathrm{ne}}$ is the measured
+non-embedding parameter count for the specific method and $D_{\mathrm{actual}}$
+is the run's recorded token total. A deterministic artifact spot check selects
+the 300M Dyn-Elem-AR row and verifies
+$6\times335{,}643{,}680\times5{,}963{,}776{,}000
+=1.201022234\times10^{19}$ FLOPs, or $0.139007$ PFLOP-days.
+
+\begin{table}[H]
+\centering
+\caption{Five-point final-validation scaling fits, $L(C)=aC^{-\alpha}$, with
+$C$ in PFLOP-days. Advantages are evaluated at validation CE 2.92.}
+\label{tab:scaling-fit-details}
+\small
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Method & $a$ & $\alpha$ & Advantage \\
+\midrule
+Baseline & 2.808 & 0.064 & 1.00 \\
+Dyn-Head & 2.785 & 0.058 & 1.25 \\
+Static-Elem & 2.810 & 0.061 & 1.02 \\
+Static-Head & 2.805 & 0.061 & 1.05 \\
+Dyn-Elem & 2.803 & 0.059 & 1.09 \\
+Dyn-Elem-AR & 2.796 & 0.059 & 1.15 \\
+\ours & 2.776 & 0.059 & 1.30 \\
+\bottomrule
+\end{tabular*}
+\end{table}

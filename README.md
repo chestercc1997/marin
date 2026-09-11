@@ -1,20 +1,35 @@
-# Marin 130M/300M/520M current reproduction package
+# Marin / VertiKV 130M · 300M · 520M
 
-This directory now contains only the current optimizer-paper AdamW 1x
-reproduction path and its retained evidence:
+本仓库保存 Marin AdamW 1x 复现与 VertiKV 实验代码、训练合同、评测结果和分析图表。最新同步：**2026-09-11**；此前的 baseline 复现资产继续保留。
 
-- pinned Marin source `97cfef3590679c41908f5b9432d853b0228aac8c`;
-- documented runtime compatibility overlay;
-- pinned DCLM Baseline, StarCoderData, and Proof-Pile-2 subset manifests;
-- native tokenization and 4-GPU training entrypoints;
-- final-checkpoint Paloma C4-en and paper-era 10-task evaluation;
-- measured results, official cross-check data, and plotting code.
+## 最新结果
 
-Start with [docs/REPRODUCE_130M_520M_CURRENT_ZH.md](docs/REPRODUCE_130M_520M_CURRENT_ZH.md).
-The local handoff intentionally excludes raw datasets, token caches, model
-weights, checkpoints, virtual environments, and machine credentials; those
-assets are rebuilt by the documented path.
+| VertiKV 模型 | 完成更新数 | Paloma C4-en loss ↓ | Marin CORE 13-task 平均准确率 ↑ |
+|---|---:|---:|---:|
+| 130M | 5,120 | 3.475490 | 41.2265% |
+| 300M | 11,520 | 3.222231 | 45.5832% |
+| 520M | 10,240 | 3.073689 | 49.1003% |
 
-Operational scripts use `MARIN_ROOT`. No real host name, user name, IP address,
-SSH key, token, or machine-specific library path is part of the runnable
-contract.
+来源：[Paloma 原始结果与图表](training/analysis/downstream_crosscheck/)及 [CORE 逐任务结果和汇总](evaluation/results/vertikv_ours/eval_marin_core/)。300M、520M 的 paper 10-family 平均准确率分别为 41.0657%、43.4960%，见[对应协议的结果](evaluation/results/vertikv_ours/eval_paper/)；它与 CORE 使用不同的任务设置。
+
+9 月 11 日校准分析在 loss=3.15 处，得到 VertiKV 相对**复现 baseline** 的估计计算量优势 1.240658×，即少 19.3976%。这是三个尺度端点的拟合结果；复现 baseline 的历史转录来源及验证边界见技术报告。
+
+![校准后的 scaling 图](training/analysis/vertikv_scaling_audit/03_loss_scaling_plus_candidate.png)
+
+## 阅读与代码入口
+
+- [最新技术报告：Marin / OLMo 指数、采样、预算与训练轨迹](training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.md)
+- [离线排版报告 HTML（下载后打开，内嵌公式与图）](training/analysis/VERTIKV_SCALING_TECHNICAL_REPORT.html)
+- [520M 完成汇总与图表](training/analysis/downstream_crosscheck/vertikv_520m_incremental/SUMMARY.md)
+- [VertiKV 模型与优化器](vertikv_marin/)、[训练评测入口](training/tools/README.md)、[代码分类索引](training/maintenance/CODE_INDEX.md)
+- [本次同步范围与验证记录](docs/UPDATE_20260911_ZH.md)、[工作区说明](WORKSPACE.md)
+- [原 baseline 复现说明（2026-08-15 版本）](docs/REPRODUCE_130M_520M_CURRENT_ZH.md)
+
+## 验证发布文件
+
+```bash
+python3 provenance/releases/20260911/verify_publication.py
+sha256sum --check --quiet CURRENT_FILE_MANIFEST.sha256
+```
+
+发布校验仅需要 Python 标准库。完整分析重建和训练仍依赖原固定环境、数据与部署路径，详见[同步说明](docs/UPDATE_20260911_ZH.md)。仓库不包含模型权重、checkpoint 张量、数据集、token 缓存、虚拟环境或凭据。

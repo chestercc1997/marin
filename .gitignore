@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/.cache/
+/compilation-cache/
+/.baseline-downloads/
+/envs/
+/checkpoints/
+/data/raw/
+/data/tokenized/
+wandb/
+.env
+.netrc
+*.pem
+*.key

@@ -1,0 +1,116 @@
+{
+  "averages": {
+    "macro_avg_acc,none": 0.5438042620363063,
+    "macro_avg_bpb,none": 0.4138542520857286,
+    "macro_avg_choice_logprob,none": -0.7650703280208919,
+    "macro_avg_choice_logprob_norm,none": -0.6918297932709754,
+    "macro_avg_choice_prob_norm,none": 0.5020520989899675,
+    "macro_avg_logprob,none": -18.285526892098275,
+    "micro_avg_acc,none": 0.5438042620363063,
+    "micro_avg_bpb,none": 0.4138542520857286,
+    "micro_avg_choice_logprob,none": -0.7650703280208919,
+    "micro_avg_choice_logprob_norm,none": -0.6918297932709754,
+    "micro_avg_choice_prob_norm,none": 0.5020520989899675,
+    "micro_avg_logprob,none": -18.285526892098275
+  },
+  "configs": {
+    "winogrande": {
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "dataset_name": "winogrande_xl",
+      "dataset_path": "winogrande",
+      "description": "",
+      "doc_to_choice": "def doc_to_choice(doc):\n    idx = doc[\"sentence\"].index(\"_\")\n    options = [doc[\"option1\"], doc[\"option2\"]]\n    return [doc[\"sentence\"][:idx] + opt for opt in options]\n",
+      "doc_to_decontamination_query": "sentence",
+      "doc_to_target": "def doc_to_target(doc):\n    idx = doc[\"sentence\"].index(\"_\") + 1\n    return doc[\"sentence\"][idx:].strip()\n",
+      "doc_to_text": "def doc_to_text(doc):\n    answer_to_num = {\"1\": 0, \"2\": 1}\n    return answer_to_num[doc[\"answer\"]]\n",
+      "fewshot_delimiter": "\n\n",
+      "metadata": {
+        "version": 1.0
+      },
+      "metric_list": [
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "acc"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": false,
+          "metric": "bpb"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_prob_norm"
+        },
+        {
+          "aggregation": "mean",
+          "higher_is_better": true,
+          "metric": "choice_logprob_norm"
+        }
+      ],
+      "num_fewshot": 0,
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": true,
+      "target_delimiter": " ",
+      "task": "winogrande",
+      "training_split": "train",
+      "validation_split": "validation"
+    }
+  },
+  "group_subtasks": {
+    "winogrande": []
+  },
+  "higher_is_better": {
+    "winogrande": {
+      "acc": true,
+      "bpb": false,
+      "choice_logprob": true,
+      "choice_logprob_norm": true,
+      "choice_prob_norm": true,
+      "logprob": true
+    }
+  },
+  "n-samples": {
+    "winogrande": {
+      "effective": 1267,
+      "original": 1267
+    }
+  },
+  "n-shot": {
+    "winogrande": 0
+  },
+  "results": {
+    "winogrande": {
+      "acc,none": 0.5438042620363063,
+      "acc_stderr,none": "N/A",
+      "alias": "winogrande",
+      "bpb,none": 0.4138542520857286,
+      "bpb_stderr,none": "N/A",
+      "choice_logprob,none": -0.7650703280208919,
+      "choice_logprob_norm,none": -0.6918297932709754,
+      "choice_logprob_norm_stderr,none": "N/A",
+      "choice_logprob_stderr,none": "N/A",
+      "choice_prob_norm,none": 0.5020520989899675,
+      "choice_prob_norm_stderr,none": "N/A",
+      "logprob,none": -18.285526892098275,
+      "logprob_stderr,none": "N/A"
+    }
+  },
+  "versions": {
+    "winogrande": 1.0
+  }
+}
