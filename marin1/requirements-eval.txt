@@ -1,0 +1,25 @@
+# Evaluation-only environment. Keep the training image's existing torch.
+# 4.53.x assumes a torch 2.6 private symbol absent in the NGC 24.12 build.
+transformers==4.51.3
+tokenizers==0.21.2
+datasets==3.6.0
+evaluate==0.4.4
+huggingface-hub==0.33.2
+accelerate==1.8.1
+peft==0.15.2
+jsonlines
+numexpr
+pybind11
+pytablewriter
+rouge-score
+sacrebleu
+scikit-learn
+sqlitedict
+tqdm-multiprocess
+zstandard
+dill
+word2number
+more_itertools
+jinja2
+pyOpenSSL>=24
+setuptools==80.9.0

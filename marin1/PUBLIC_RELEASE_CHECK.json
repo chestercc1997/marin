@@ -1,0 +1,29 @@
+{
+  "status": "READY_FOR_GIT_UPLOAD",
+  "tests": {
+    "passed": 129,
+    "skipped": 5,
+    "scope": "CPU/Gloo; optional harness, historical data and CUDA checks skipped"
+  },
+  "plots": {
+    "png_pdf_pairs": 13,
+    "c4_and_training_loss_agree_with_verified_originals": true,
+    "downstream_macro_independently_recomputed": true
+  },
+  "privacy": {
+    "private_paths_or_credentials_detected": 0,
+    "known_private_infrastructure_identifiers_detected": 0,
+    "raw_logs_and_private_deployments_in_public_tree": false,
+    "symlinks_in_public_tree": 0
+  },
+  "organization": {
+    "native_modules": 25,
+    "test_files": 20,
+    "documents": [
+      "docs/TRAINING.md",
+      "docs/EVALUATION.md",
+      "docs/RESULTS.md"
+    ],
+    "rebuild_command": "bash plots/code/rebuild.sh"
+  }
+}

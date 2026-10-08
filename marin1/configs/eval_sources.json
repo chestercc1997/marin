@@ -1,0 +1,1050 @@
+{
+  "[\"allenai/ai2_arc\", \"ARC-Easy\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Easy/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"allenai/ai2_arc\", \"ARC-Challenge\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"allenai/openbookqa\", \"main\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/allenai/openbookqa/resolve/388097ea7776314e93a529163e0fea805b8a6454/main/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/allenai/openbookqa/resolve/388097ea7776314e93a529163e0fea805b8a6454/main/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/openbookqa/resolve/388097ea7776314e93a529163e0fea805b8a6454/main/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"super_glue\", \"boolq\"]": {
+    "path": "parquet",
+    "data_files": {
+      "train": [
+        "https://huggingface.co/datasets/google/boolq/resolve/35b264d03638db9f4ce671b711558bf7ff0f80d5/data/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/google/boolq/resolve/35b264d03638db9f4ce671b711558bf7ff0f80d5/data/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hellaswag\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/Rowan/hellaswag/resolve/218ec52e09a7e7462a5400043bb9a69a41d06b76/data/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/Rowan/hellaswag/resolve/218ec52e09a7e7462a5400043bb9a69a41d06b76/data/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/Rowan/hellaswag/resolve/218ec52e09a7e7462a5400043bb9a69a41d06b76/data/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"winogrande\", \"winogrande_xl\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/allenai/winogrande/resolve/01e74176c63542e6b0bcb004dcdea22d94fb67b5/winogrande_xl/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/allenai/winogrande/resolve/01e74176c63542e6b0bcb004dcdea22d94fb67b5/winogrande_xl/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/winogrande/resolve/01e74176c63542e6b0bcb004dcdea22d94fb67b5/winogrande_xl/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"winograd_wsc\", \"wsc273\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/ErnestSDavis/winograd_wsc/resolve/24cdebf4993560f25ff220b171e40f1027f3d9e6/wsc273/test/0000.parquet"
+      ]
+    }
+  },
+  "[\"tau/commonsense_qa\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/test-00000-of-00001.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/train-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/tau/commonsense_qa/resolve/94630fe30dad47192a8546eb75f094926d47e155/data/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"piqa\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "train": [
+        "https://huggingface.co/datasets/ybisk/piqa/resolve/142c51238b3ca2bc61e9a075913871b8b600e8e1/plain_text/train/0000.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/ybisk/piqa/resolve/142c51238b3ca2bc61e9a075913871b8b600e8e1/plain_text/validation/0000.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/ybisk/piqa/resolve/142c51238b3ca2bc61e9a075913871b8b600e8e1/plain_text/test/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/lambada_openai\", \"default\"]": {
+    "path": "json",
+    "data_files": {
+      "test": "https://huggingface.co/datasets/EleutherAI/lambada_openai/resolve/879e19a2c9bb7ef03f9cf962089cf7d008f91e27/data/lambada_test.jsonl"
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"abstract_algebra\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/abstract_algebra/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"anatomy\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/anatomy/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/anatomy/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/anatomy/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"astronomy\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/astronomy/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/astronomy/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/astronomy/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"business_ethics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/business_ethics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/business_ethics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/business_ethics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"clinical_knowledge\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/clinical_knowledge/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/clinical_knowledge/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/clinical_knowledge/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_biology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_biology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_biology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_biology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_chemistry\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_chemistry/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_chemistry/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_chemistry/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_computer_science\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_computer_science/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_computer_science/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_computer_science/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_mathematics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_mathematics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_mathematics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_mathematics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_medicine\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_medicine/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_medicine/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_medicine/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"college_physics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_physics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_physics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/college_physics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"computer_security\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/computer_security/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/computer_security/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/computer_security/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"conceptual_physics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/conceptual_physics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/conceptual_physics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/conceptual_physics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"econometrics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/econometrics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/econometrics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/econometrics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"electrical_engineering\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/electrical_engineering/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/electrical_engineering/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/electrical_engineering/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"elementary_mathematics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/elementary_mathematics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/elementary_mathematics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/elementary_mathematics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"formal_logic\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/formal_logic/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/formal_logic/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/formal_logic/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"global_facts\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/global_facts/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/global_facts/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/global_facts/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_biology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_biology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_biology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_biology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_chemistry\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_chemistry/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_chemistry/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_chemistry/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_computer_science\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_computer_science/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_computer_science/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_computer_science/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_european_history\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_european_history/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_european_history/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_european_history/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_geography\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_geography/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_geography/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_geography/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_government_and_politics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_government_and_politics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_government_and_politics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_government_and_politics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_macroeconomics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_macroeconomics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_macroeconomics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_macroeconomics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_mathematics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_mathematics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_mathematics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_mathematics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_microeconomics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_microeconomics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_microeconomics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_microeconomics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_physics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_physics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_physics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_physics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_psychology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_psychology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_psychology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_psychology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_statistics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_statistics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_statistics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_statistics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_us_history\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_us_history/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_us_history/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_us_history/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"high_school_world_history\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_world_history/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_world_history/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/high_school_world_history/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"human_aging\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_aging/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_aging/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_aging/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"human_sexuality\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_sexuality/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_sexuality/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/human_sexuality/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"international_law\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/international_law/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/international_law/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/international_law/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"jurisprudence\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/jurisprudence/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/jurisprudence/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/jurisprudence/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"logical_fallacies\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/logical_fallacies/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/logical_fallacies/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/logical_fallacies/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"machine_learning\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/machine_learning/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/machine_learning/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/machine_learning/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"management\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/management/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/management/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/management/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"marketing\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/marketing/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/marketing/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/marketing/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"medical_genetics\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/medical_genetics/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/medical_genetics/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/medical_genetics/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"miscellaneous\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/miscellaneous/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/miscellaneous/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/miscellaneous/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"moral_disputes\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_disputes/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_disputes/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_disputes/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"moral_scenarios\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_scenarios/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_scenarios/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/moral_scenarios/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"nutrition\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/nutrition/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/nutrition/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/nutrition/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"philosophy\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/philosophy/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/philosophy/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/philosophy/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"prehistory\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/prehistory/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/prehistory/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/prehistory/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"professional_accounting\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_accounting/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_accounting/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_accounting/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"professional_law\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_law/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_law/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_law/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"professional_medicine\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_medicine/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_medicine/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_medicine/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"professional_psychology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_psychology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_psychology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/professional_psychology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"public_relations\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/public_relations/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/public_relations/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/public_relations/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"security_studies\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/security_studies/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/security_studies/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/security_studies/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"sociology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/sociology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/sociology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/sociology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"us_foreign_policy\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/us_foreign_policy/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/us_foreign_policy/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/us_foreign_policy/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"virology\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/virology/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/virology/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/virology/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"hails/mmlu_no_train\", \"world_religions\"]": {
+    "path": "parquet",
+    "data_files": {
+      "dev": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/world_religions/dev-00000-of-00001.parquet"
+      ],
+      "test": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/world_religions/test-00000-of-00001.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/cais/mmlu/resolve/c30699e8356da336a370243923dbaf21066bb9fe/world_religions/validation-00000-of-00001.parquet"
+      ]
+    }
+  },
+  "[\"super_glue\", \"copa\"]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/aps/super_glue/resolve/fd77e85946ac3435f3864f2a34bae3947c1561d0/copa/test/0000.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/aps/super_glue/resolve/fd77e85946ac3435f3864f2a34bae3947c1561d0/copa/train/0000.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/aps/super_glue/resolve/fd77e85946ac3435f3864f2a34bae3947c1561d0/copa/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"sciq\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/allenai/sciq/resolve/fe5e87d205330055013e07e9d40377da385c6dc1/default/test/0000.parquet"
+      ],
+      "train": [
+        "https://huggingface.co/datasets/allenai/sciq/resolve/fe5e87d205330055013e07e9d40377da385c6dc1/default/train/0000.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/sciq/resolve/fe5e87d205330055013e07e9d40377da385c6dc1/default/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"social_i_qa\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "train": [
+        "https://huggingface.co/datasets/allenai/social_i_qa/resolve/537a2ec8ec565adc0b70b70752893e59e024df26/default/train/0000.parquet"
+      ],
+      "validation": [
+        "https://huggingface.co/datasets/allenai/social_i_qa/resolve/537a2ec8ec565adc0b70b70752893e59e024df26/default/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"hails/agieval-lsat-ar\", null]": {
+    "path": "parquet",
+    "data_files": {
+      "test": [
+        "https://huggingface.co/datasets/hails/agieval-lsat-ar/resolve/2b9eb399423427856a53ab94c58fd025ba84e618/default/test/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_1dc\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_1dc/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_2da\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_2da/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_2dm\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_2dm/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_2ds\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_2ds/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_3da\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_3da/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_3ds\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_3ds/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_4da\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_4da/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_4ds\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_4ds/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_5da\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_5da/validation/0000.parquet"
+      ]
+    }
+  },
+  "[\"EleutherAI/arithmetic\", \"arithmetic_5ds\"]": {
+    "path": "parquet",
+    "data_files": {
+      "validation": [
+        "https://huggingface.co/datasets/EleutherAI/arithmetic/resolve/14413db3567723ff76bc468508333b5c7a9dcf5d/arithmetic_5ds/validation/0000.parquet"
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "portable sanitized numerical CSV tables",
+  "files": [
+    {
+      "path": "downstream/all_task_accuracy.csv",
+      "bytes": 31674,
+      "sha256": "139b0adb601afba73fb830ae70a2626785400d2dbd47bf2f215165bef40399d8"
+    },
+    {
+      "path": "downstream/excluded_or_missing_tasks.csv",
+      "bytes": 546,
+      "sha256": "3e97a0198923a91c70c1e7c38f98b14411f543ea87dd37797715de466d9a449d"
+    },
+    {
+      "path": "downstream/matched_macro_accuracy.csv",
+      "bytes": 5043,
+      "sha256": "d3c79a6e80da6fe910080079126f7e7371f6f9871b28419347bc977333246a52"
+    },
+    {
+      "path": "downstream/official_shared10_reference.csv",
+      "bytes": 1070,
+      "sha256": "b25c47e205d71b9b180853ee6767113f37af05e13b157a6607a11a37dccfb2d9"
+    },
+    {
+      "path": "reference/official_scaling.csv",
+      "bytes": 559,
+      "sha256": "16aea4039441f92983d1f559a4a048ead09a4f8db6f864875910065714e84c20"
+    },
+    {
+      "path": "reference/official_shared10_scores.csv",
+      "bytes": 1070,
+      "sha256": "b25c47e205d71b9b180853ee6767113f37af05e13b157a6607a11a37dccfb2d9"
+    },
+    {
+      "path": "scaling/with_1p2b/baseline_vertikv_comparison.csv",
+      "bytes": 679,
+      "sha256": "0e7956f66d1afc45e41093edd2172c243f61e5047b99c335d25248ec4bde3c6a"
+    },
+    {
+      "path": "scaling/with_1p2b/fits_6nd.csv",
+      "bytes": 1769,
+      "sha256": "5bbac9ef9c0d3b86fecb7f2bdae61092e5b5255a4a33b975103035e4e3f91aa9"
+    },
+    {
+      "path": "scaling/with_1p2b/official_reference_points.csv",
+      "bytes": 559,
+      "sha256": "16aea4039441f92983d1f559a4a048ead09a4f8db6f864875910065714e84c20"
+    },
+    {
+      "path": "scaling/with_1p2b/training_points.csv",
+      "bytes": 1745,
+      "sha256": "82ad4bec9d7437c2575072add0a33670c6bf7ec6858781a45ebd860891eb8f06"
+    },
+    {
+      "path": "scaling/with_1p2b/validation_points.csv",
+      "bytes": 3565,
+      "sha256": "a2d6e6d5cceb9a9176a9bc6f9247493a4f0286eab5bbe8ca73ef9f9254e7f017"
+    },
+    {
+      "path": "scaling/without_1p2b/baseline_vertikv_comparison.csv",
+      "bytes": 542,
+      "sha256": "0f35ef54ad49046c60ced46af4924b7eb6a5bdf7df8517dc6d687e9950cce71c"
+    },
+    {
+      "path": "scaling/without_1p2b/fits_6nd.csv",
+      "bytes": 1747,
+      "sha256": "5d38d469e62d0a377137706d5fb6f23562e2387c47a0782b5d50e6f4afb2d47e"
+    },
+    {
+      "path": "scaling/without_1p2b/official_reference_points.csv",
+      "bytes": 450,
+      "sha256": "5c53294244c3c113c0877798f117076e68f0395b1c37c9872fac0330fffa537a"
+    },
+    {
+      "path": "scaling/without_1p2b/training_points.csv",
+      "bytes": 1358,
+      "sha256": "34aaee3d80ba4bd6a0f89a619b9bcd6c44be99876e33d8b277abec03d3c083b7"
+    },
+    {
+      "path": "scaling/without_1p2b/validation_points.csv",
+      "bytes": 2748,
+      "sha256": "08fef231d001ee6e4dd818d4d21e43c2f5bc1ac9ce441067e887186d0fee679d"
+    },
+    {
+      "path": "training_curves/130m_baseline.csv",
+      "bytes": 216272,
+      "sha256": "4053f404f3c60aa240446ab70b0ae57aa8ee0af23b9a7551a58bd04b56e8dd69"
+    },
+    {
+      "path": "training_curves/130m_vertikv.csv",
+      "bytes": 216517,
+      "sha256": "4c15985b1a48d6e88fc1e03c67291938d0f99631ffbbe773b37eb1e2b87adf13"
+    },
+    {
+      "path": "training_curves/1p2b_baseline.csv",
+      "bytes": 1000289,
+      "sha256": "1669d3a4a02edb1f394798d5c2df183f74cc334c500c290160aa3b85544175f0"
+    },
+    {
+      "path": "training_curves/1p2b_vertikv.csv",
+      "bytes": 1000502,
+      "sha256": "6ff31521ea398f3bc33fbf2ce9be6e8eda9a974161f0cfd9dcf9d3b558dda3cc"
+    },
+    {
+      "path": "training_curves/300m_baseline.csv",
+      "bytes": 493148,
+      "sha256": "94a71276ebdcf37a98409ce4ce1494199c34afa47c339805aa4903876c768fef"
+    },
+    {
+      "path": "training_curves/300m_vertikv.csv",
+      "bytes": 493237,
+      "sha256": "bee3a54cc6d4e1e32160ccab5d51cd881d65abaefeb0f687df59b126a57523cd"
+    },
+    {
+      "path": "training_curves/520m_baseline.csv",
+      "bytes": 437168,
+      "sha256": "72ed12ca22f6d84ecca7ff8a3c26c812a5770d50a25c3720215e9a49be9aaaef"
+    },
+    {
+      "path": "training_curves/520m_vertikv.csv",
+      "bytes": 437335,
+      "sha256": "f561258af859bd1867fb4cb1707ad6e9ac00d0625a8e2f19987b9103f94bd4e2"
+    }
+  ]
+}

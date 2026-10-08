@@ -1,0 +1,18 @@
+{
+  "best_config": {
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "epsilon": 1e-10,
+    "learning_rate": 0.002,
+    "max_grad_norm": 2,
+    "min_lr_ratio": 0.0,
+    "nesterov": false,
+    "train_batch_size": 256,
+    "warmup": 2000,
+    "weight_decay": 0.2
+  },
+  "baseline": {
+    "loss": 2.9054462909698486,
+    "wandb_id": "sweep-1.2b-24B-adamwf115b7lr0.002-wd0.2-minlr0-warmup2000-b10.9--387e9f"
+  }
+}

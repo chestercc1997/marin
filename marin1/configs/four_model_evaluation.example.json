@@ -1,0 +1,46 @@
+{
+  "global_run_id": "example-four-model-evaluation",
+  "batch_size": 32,
+  "evaluations": [
+    {
+      "MARIN1_RUN_ID": "example-130m-baseline",
+      "MARIN1_MODEL_SIZE": "130m",
+      "MARIN1_VARIANT": "baseline",
+      "MARIN1_NNODES": "2",
+      "MARIN1_GPU_COUNT": "8",
+      "MARIN1_TRAIN_TOPOLOGY": "2n8g",
+      "MARIN1_EVAL_GPU_COUNT": "16",
+      "MARIN1_EVAL_GPUS_PER_NODE": "8"
+    },
+    {
+      "MARIN1_RUN_ID": "example-130m-vertikv",
+      "MARIN1_MODEL_SIZE": "130m",
+      "MARIN1_VARIANT": "vertikv",
+      "MARIN1_NNODES": "2",
+      "MARIN1_GPU_COUNT": "8",
+      "MARIN1_TRAIN_TOPOLOGY": "2n8g",
+      "MARIN1_EVAL_GPU_COUNT": "16",
+      "MARIN1_EVAL_GPUS_PER_NODE": "8"
+    },
+    {
+      "MARIN1_RUN_ID": "example-300m-baseline",
+      "MARIN1_MODEL_SIZE": "300m",
+      "MARIN1_VARIANT": "baseline",
+      "MARIN1_NNODES": "2",
+      "MARIN1_GPU_COUNT": "8",
+      "MARIN1_TRAIN_TOPOLOGY": "2n8g",
+      "MARIN1_EVAL_GPU_COUNT": "16",
+      "MARIN1_EVAL_GPUS_PER_NODE": "8"
+    },
+    {
+      "MARIN1_RUN_ID": "example-300m-vertikv",
+      "MARIN1_MODEL_SIZE": "300m",
+      "MARIN1_VARIANT": "vertikv",
+      "MARIN1_NNODES": "2",
+      "MARIN1_GPU_COUNT": "8",
+      "MARIN1_TRAIN_TOPOLOGY": "2n8g",
+      "MARIN1_EVAL_GPU_COUNT": "16",
+      "MARIN1_EVAL_GPUS_PER_NODE": "8"
+    }
+  ]
+}

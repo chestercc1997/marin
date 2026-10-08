@@ -1,0 +1,36 @@
+{
+  "official_commit": "97cfef3590679c41908f5b9432d853b0228aac8c",
+  "config_authority": "experiments/optimizer_sweep/Analysis/Results/adamw/{size}/1/result.json:best_config",
+  "dependencies": {
+    "levanter": "1.2.dev1437",
+    "haliax": "1.4.dev378",
+    "jax": "0.5.2"
+  },
+  "uv_lock_sha256": "9b1bdb880eac658540d8b09f0a5c9ba29992ad5afbe67446ed90d6406f0d088c",
+  "files": {
+    "130m.json": {
+      "source": "experiments/optimizer_sweep/Analysis/Results/adamw/130m/1/result.json",
+      "sha256": "61fc58d8f3ddbed512b08702b3b72bbc914a451c31646f6b6b94ab6db354ac9a",
+      "upstream_source_sha256": "b1a95a187fbb5cec151b80a36de54115bf957d92acde4e21caf7e9e077e12e00",
+      "scope": "portable published numerical config excerpt"
+    },
+    "300m.json": {
+      "source": "experiments/optimizer_sweep/Analysis/Results/adamw/300m/1/result.json",
+      "sha256": "120830785453552414d0e3ef4a6658291ccd600915914735ea18bc60c380e416",
+      "upstream_source_sha256": "793efacd3f4378f478e183df9e1c5d9d42e68e017820a0aa39142cebb43965da",
+      "scope": "portable published numerical config excerpt"
+    },
+    "520m.json": {
+      "source": "experiments/optimizer_sweep/Analysis/Results/adamw/520m/1/result.json",
+      "sha256": "fd31d77c4e5b46b77745a122a874a4b74600581741b05eaaba9aae470a74e1be",
+      "upstream_source_sha256": "245d2e63550bd5b0dec46f5fd91d584ad11d10ccaa376f47e396ff8f46c328b1",
+      "scope": "portable published numerical config excerpt"
+    },
+    "1.2b.json": {
+      "source": "experiments/optimizer_sweep/Analysis/Results/adamw/1.2b/1/result.json",
+      "sha256": "8501a91bee3479a98102b846e05684289cdf49152953087f208248a2f1ec6c17",
+      "upstream_source_sha256": "362c2ccbda9b1f82b1626aaf5ad66d7e61d805aa216e025d5ca40cff292a2e76",
+      "scope": "portable published numerical config excerpt"
+    }
+  }
+}

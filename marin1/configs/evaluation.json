@@ -1,0 +1,226 @@
+{
+  "harness_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+  "suites": {
+    "paper10": {
+      "description": "plots baseline_10task: optimizer paper Appendix B.4",
+      "tokenization": "hf",
+      "seeds": [
+        0,
+        1234,
+        1234,
+        1234
+      ],
+      "tasks": [
+        {
+          "task": "lambada_openai",
+          "shots": 0,
+          "evaluation_split": "test",
+          "primary_metric": "acc",
+          "harness_config": "lm_eval/tasks/lambada/lambada_openai.yaml"
+        },
+        {
+          "task": "openbookqa",
+          "shots": 0,
+          "evaluation_split": "test",
+          "primary_metric": "acc_norm",
+          "harness_config": "lm_eval/tasks/openbookqa/openbookqa.yaml"
+        },
+        {
+          "task": "winogrande",
+          "shots": 0,
+          "evaluation_split": "validation",
+          "primary_metric": "acc",
+          "harness_config": "lm_eval/tasks/winogrande/default.yaml"
+        },
+        {
+          "task": "piqa",
+          "shots": 10,
+          "evaluation_split": "validation",
+          "primary_metric": "acc_norm",
+          "harness_config": "lm_eval/tasks/piqa/piqa.yaml"
+        },
+        {
+          "task": "boolq",
+          "shots": 10,
+          "evaluation_split": "validation",
+          "primary_metric": "acc",
+          "harness_config": "lm_eval/tasks/super_glue/boolq/default.yaml"
+        },
+        {
+          "task": "wsc273",
+          "shots": 0,
+          "evaluation_split": "test",
+          "primary_metric": "acc",
+          "harness_config": "lm_eval/tasks/wsc273/default.yaml"
+        },
+        {
+          "task": "hellaswag",
+          "shots": 0,
+          "evaluation_split": "validation",
+          "primary_metric": "acc_norm",
+          "harness_config": "lm_eval/tasks/hellaswag/hellaswag.yaml"
+        },
+        {
+          "task": "arc_challenge",
+          "shots": 10,
+          "evaluation_split": "test",
+          "primary_metric": "acc_norm",
+          "harness_config": "lm_eval/tasks/arc/arc_challenge.yaml"
+        },
+        {
+          "task": "arc_easy",
+          "shots": 10,
+          "evaluation_split": "test",
+          "primary_metric": "acc_norm",
+          "harness_config": "lm_eval/tasks/arc/arc_easy.yaml"
+        },
+        {
+          "task": "copa",
+          "shots": 0,
+          "evaluation_split": "validation",
+          "primary_metric": "acc",
+          "harness_config": "lm_eval/tasks/super_glue/copa/default.yaml"
+        }
+      ]
+    },
+    "core13": {
+      "description": "V100 run_vertikv_downstream_family.py task/shot protocol",
+      "tokenization": "levanter",
+      "seeds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tasks": [
+        {
+          "task": "agieval_lsat_ar",
+          "shots": 3,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "arc_easy",
+          "shots": 10,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "arc_challenge",
+          "shots": 10,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "boolq",
+          "shots": 10,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "commonsense_qa",
+          "shots": 10,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "copa",
+          "shots": 0,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "hellaswag",
+          "shots": 0,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "hellaswag",
+          "shots": 10,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "lambada_openai",
+          "shots": 0,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "openbookqa",
+          "shots": 0,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "piqa",
+          "shots": 10,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "wsc273",
+          "shots": 0,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "winogrande",
+          "shots": 0,
+          "primary_metric": "acc"
+        }
+      ]
+    },
+    "v100_10": {
+      "description": "V100 run_vertikv_downstream_family.py task/shot protocol",
+      "tokenization": "levanter",
+      "seeds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tasks": [
+        {
+          "task": "piqa",
+          "shots": 5,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "hellaswag",
+          "shots": 5,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "winogrande",
+          "shots": 5,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "openbookqa",
+          "shots": 5,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "sciq",
+          "shots": 0,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "arc_easy",
+          "shots": 5,
+          "primary_metric": "acc_norm"
+        },
+        {
+          "task": "commonsense_qa",
+          "shots": 5,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "social_iqa",
+          "shots": 5,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "mmlu",
+          "shots": 5,
+          "primary_metric": "acc"
+        },
+        {
+          "task": "arithmetic",
+          "shots": 0,
+          "primary_metric": "acc"
+        }
+      ]
+    }
+  }
+}
