@@ -1,8 +1,24 @@
-# Marin / VertiKV 130M · 300M · 520M
+# Marin / VertiKV 130M · 300M · 520M · 1.2B
 
-本仓库保存 Marin AdamW 1x 复现与 VertiKV 实验代码、训练合同、评测结果和分析图表。最新同步：**2026-09-11**；此前的 baseline 复现资产继续保留。
+本仓库保存 Marin AdamW 1x 复现与 VertiKV 实验代码、训练合同、评测结果和分析图表。最新同步：**2026-10-08**；此前的训练和 baseline 复现资产继续保留。
 
-## 最新结果
+## 最新原生 PyTorch 项目（2026-10-08）
+
+本次更新位于独立的 [`marin1/`](marin1/README.md) 目录，包含训练与评测代码、可移植配置、测试，以及用于离线重画的数值数据。原始运行日志、部署目录、checkpoint 和私有数据未纳入发布。
+
+- [项目与运行说明](marin1/README.md)、[训练](marin1/docs/TRAINING.md)、[评测](marin1/docs/EVALUATION.md)
+- [Scaling：130M–520M](marin1/plots/scaling_results/without_1p2b/) 与 [Scaling：含 1.2B](marin1/plots/scaling_results/with_1p2b/)
+- [下游准确率图](marin1/plots/downstream_results/)、[图表索引](marin1/plots/README.md)、[结果与比较边界](marin1/docs/RESULTS.md)
+- [发布检查记录](marin1/PUBLIC_RELEASE_CHECK.json)：CPU/Gloo 129 通过、5 项可选检查跳过；13 组 PNG/PDF 图可从公开 CSV 独立重画。
+
+```bash
+cd marin1
+python3 tools/check_public_tree.py
+sha256sum --check --quiet MANIFEST.sha256
+bash plots/code/rebuild.sh
+```
+
+## 历史结果（2026-09-11）
 
 | VertiKV 模型 | 完成更新数 | Paloma C4-en loss ↓ | Marin CORE 13-task 平均准确率 ↑ |
 |---|---:|---:|---:|

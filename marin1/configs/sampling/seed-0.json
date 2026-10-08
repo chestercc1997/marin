@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "seed": 0,
+  "block_size": 2048,
+  "blocks": 2880,
+  "component_rng_seeds": [
+    199183747,
+    699641091,
+    747595503
+  ],
+  "permutations": "seed-0.npy",
+  "permutations_sha256": "71585ac0913fd6a5c7a076218d666ed3d2b73f845c549615a5de5870a3bd9462",
+  "jax_version": "0.5.2",
+  "reference_files": {
+    "mixture": "84a53ffe5fa2892d7231251b0d309db2a52827b046f9475379057f558eeae133",
+    "permutation": "d18fff72de2617dedb2077460088eeac2c4a701b360ff1f187a691d912e8c1ad",
+    "train_lm": "493c136ca4bd19694d5fc958d2c514d0fda7df60fd6e6b3594b45642aa2c08f4"
+  },
+  "protocol": "levanter_split4_data_key_block_mixture_linear_permutation_v1"
+}

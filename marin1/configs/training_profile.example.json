@@ -1,0 +1,11 @@
+{
+  "MARIN1_STAGE": "full",
+  "MARIN1_NNODES": "4",
+  "MARIN1_GPU_COUNT": "8",
+  "MARIN1_RUN_ID": "example-520m-baseline",
+  "MARIN1_MODEL_SIZE": "520m",
+  "MARIN1_VARIANT": "baseline",
+  "MARIN1_DATA_MANIFEST": "data/data_manifest.json",
+  "MARIN1_RUN_ROOT": "runs",
+  "MARIN1_ATTENTION_BACKEND": "sdpa"
+}

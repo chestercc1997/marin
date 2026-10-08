@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marin1"
+version = "0.1.0"
+description = "Native PyTorch Marin and VertiKV training, evaluation, and reproducible plots"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "torch>=2.4",
+]
+
+[project.optional-dependencies]
+convert = ["tensorstore>=0.1.60"]
+test = ["pytest>=8"]
+plot = ["matplotlib>=3.7"]
+sampling = ["jax[cpu]==0.5.2"]
+
+[project.scripts]
+marin1-train = "marin1.train:main"
+marin1-preflight = "marin1.preflight:main"
+marin1-launch = "marin1.launch:main"
+
+[tool.setuptools.packages.find]
+include = ["marin1*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

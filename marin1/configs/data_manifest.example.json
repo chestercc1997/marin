@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "dtype": "uint32",
+  "source_format": "levanter_jagged_array_zarr3",
+  "vocab_size": 128256,
+  "components": {
+    "dclm_baseline": [
+      {
+        "path": "dclm_baseline/tokens.bin",
+        "token_count": 1000000000,
+        "byte_count": 4000000000,
+        "min_token_id": 0,
+        "max_token_id": 128255
+      }
+    ],
+    "starcoderdata": [
+      {
+        "path": "starcoderdata/tokens.bin",
+        "token_count": 100000000,
+        "byte_count": 400000000,
+        "min_token_id": 0,
+        "max_token_id": 128255
+      }
+    ],
+    "proofpile_2": [
+      {
+        "path": "proofpile_2/tokens.bin",
+        "token_count": 100000000,
+        "byte_count": 400000000,
+        "min_token_id": 0,
+        "max_token_id": 128255
+      }
+    ]
+  }
+}

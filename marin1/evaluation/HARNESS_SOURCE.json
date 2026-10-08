@@ -1,0 +1,6 @@
+{
+  "upstream": "https://github.com/stanford-crfm/lm-evaluation-harness",
+  "recorded_commit": "0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c",
+  "snapshot_sha256": "41c00f011712b72107a5148f9fa041dd0d749d03c2f6de6cd625a78364255fe9",
+  "source": "https://github.com/stanford-crfm/lm-evaluation-harness/tree/0ba88dfebbe0eeaf8f3a005b81b3371208e9b74c"
+}
