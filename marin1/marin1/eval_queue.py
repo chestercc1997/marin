@@ -169,7 +169,7 @@ def worker(args, protocol):
             if job['id'] == 'paloma':
                 paloma = copy.copy(args)
                 paloma.output = args.output / 'paloma/report.json'
-                paloma.raw_root = ROOT / 'evaluation/paloma_c4_en'
+                paloma.raw_root = Path(os.environ.get('MARIN1_PALOMA_ROOT', ROOT / 'evaluation/paloma_c4_en'))
                 evaluate_checkpoint(paloma, model, metadata, tokenizer)
             else:
                 run_suite(args, model, tokenizer, metadata, protocol, job['suite'], harness, manager,
@@ -278,7 +278,7 @@ def main():
     parser.add_argument('--queue-port', type=int, default=int(os.environ.get('MARIN1_EVAL_QUEUE_PORT', '0')))
     parser.add_argument('--batch-size', type=int, default=8)
     parser.add_argument('--precision', choices=['bf16', 'fp32'], default='bf16')
-    parser.add_argument('--tokenizer', type=Path, default=ROOT / 'evaluation/tokenizer')
+    parser.add_argument('--tokenizer', type=Path, default=Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')))
     parser.add_argument('--protocol', type=Path, default=ROOT / 'configs/evaluation.json')
     parser.add_argument('--limit', type=int)
     parser.add_argument('--allow-partial', action='store_true')

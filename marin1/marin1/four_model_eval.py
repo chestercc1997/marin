@@ -63,7 +63,7 @@ def worker(index, runtime_path):
     install_datasets_compat(Path(runtime['data_root']))
     harness = verify_harness()
     manager = TaskManager()
-    tokenizer = AutoTokenizer.from_pretrained(ROOT / 'evaluation/tokenizer', local_files_only=True)
+    tokenizer = AutoTokenizer.from_pretrained(Path(runtime.get('tokenizer', ROOT / 'evaluation/tokenizer')), local_files_only=True)
     protocol = json.loads((ROOT / 'configs/evaluation.json').read_text())
     current, model, metadata = None, None, None
     while (job := queue_request('claim', index, preferred_model=current)) is not None:
@@ -78,7 +78,7 @@ def worker(index, runtime_path):
                 raise ValueError('shared worker checkpoint differs from the verified training identity')
             current = job['experiment']
         args = SimpleNamespace(output=Path(descriptor['output']),
-            data_root=Path(runtime['data_root']), tokenizer=ROOT / 'evaluation/tokenizer',
+            data_root=Path(runtime['data_root']), tokenizer=Path(runtime.get('tokenizer', ROOT / 'evaluation/tokenizer')),
             checkpoint=Path(descriptor['checkpoint']), device=f'cuda:{local_gpu}',
             batch_size=runtime['batch_size'], precision='bf16', limit=None, allow_partial=False)
         start = time.monotonic()
@@ -91,7 +91,7 @@ def worker(index, runtime_path):
                 # memory than short multiple-choice continuations.
                 paloma.batch_size = 8
                 paloma.output = args.output / 'paloma/report.json'
-                paloma.raw_root = ROOT / 'evaluation/paloma_c4_en'
+                paloma.raw_root = Path(runtime.get('paloma_root', ROOT / 'evaluation/paloma_c4_en'))
                 evaluate_checkpoint(paloma, model, metadata, tokenizer)
             else:
                 run_suite(args, model, tokenizer, metadata, protocol, job['suite'], harness, manager,
@@ -133,6 +133,8 @@ def collective(plan, items, dist):
                         output=str(state['output']), training_identity=training['identity'],
                         step=training['step'])
                 atomic_json(runtime_path, dict(models=models, data_root=clean['MARIN1_EVAL_DATA_ROOT'],
+                    tokenizer=clean.get('MARIN1_TOKENIZER', str(ROOT / 'evaluation/tokenizer')),
+                    paloma_root=clean.get('MARIN1_PALOMA_ROOT', str(ROOT / 'evaluation/paloma_c4_en')),
                     batch_size=plan['batch_size'], queue_dir=str(directory), gpus_per_node=per_node))
                 jobs = shared_jobs(protocol, models)
                 atomic_json(directory / 'QUEUE.json', dict(created_at=utc_now(), workers=workers,
@@ -156,10 +158,10 @@ def collective(plan, items, dist):
         env = dict(setup[0]['clean'], MARIN1_EVAL_QUEUE_URL=setup[0]['url'],
             MARIN1_EVAL_QUEUE_TOKEN=setup[0]['token'], MARIN1_EVAL_MONITOR_GPU='1')
         # Node-local visibility and dynamic linker paths stay node-local.
-        for key in ('CUDA_VISIBLE_DEVICES', 'LD_LIBRARY_PATH', 'PATH'):
+        for key in ('CUDA_VISIBLE_DEVICES', 'LD_LIBRARY_PATH', 'PATH', 'MARIN1_EVAL_PYTHON', 'MARIN1_EVAL_ENV'):
             if key in os.environ:
                 env[key] = os.environ[key]
-            else:
+            elif key not in ('MARIN1_EVAL_PYTHON', 'MARIN1_EVAL_ENV'):
                 env.pop(key, None)
         cache = str(Path(items[0][0]['MARIN1_RUN_ROOT']) / 'eval-cache')
         env.update(PYTHONPATH=str(ROOT), OMP_NUM_THREADS='1', TOKENIZERS_PARALLELISM='false',

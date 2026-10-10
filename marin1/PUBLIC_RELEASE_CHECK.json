@@ -1,29 +1,34 @@
 {
-  "status": "READY_FOR_GIT_UPLOAD",
-  "tests": {
-    "passed": 129,
-    "skipped": 5,
-    "scope": "CPU/Gloo; optional harness, historical data and CUDA checks skipped"
+  "files_checked": 184,
+  "findings": [],
+  "passed": true,
+  "verified_at_utc": "2026-10-10T01:39:43.157382+00:00",
+  "internal_endpoint_and_identity_scan_passed": true,
+  "final_baseline": {
+    "model_size": "1.2b",
+    "variant": "baseline",
+    "seed": 0,
+    "completed_updates": 23040,
+    "total_updates": 23040,
+    "training_complete": true,
+    "pipeline_complete": true,
+    "checkpoint_sha256": "2764580f77c9b5ade406618a486174043773a9201f1dd96c6ddf3a2ed2847fc2",
+    "paloma_c4_en_loss": 2.907130221914385,
+    "training_loss_final_100_mean": 2.6411455130577086,
+    "shared_artifact_files_reverified": 16
   },
   "plots": {
+    "standalone_rebuild_passed": true,
     "png_pdf_pairs": 13,
-    "c4_and_training_loss_agree_with_verified_originals": true,
-    "downstream_macro_independently_recomputed": true
+    "numerical_csv_files_verified": 29,
+    "training_curve_updates_verified": 23040,
+    "macro_rows_verified": 24
   },
-  "privacy": {
-    "private_paths_or_credentials_detected": 0,
-    "known_private_infrastructure_identifiers_detected": 0,
-    "raw_logs_and_private_deployments_in_public_tree": false,
-    "symlinks_in_public_tree": 0
+  "cpu_regression": {
+    "passed": 156,
+    "skipped": 5,
+    "unresolved_failures": 0,
+    "method": "Full suite: 155 passed and 5 skipped; one stale plot-checksum failure passed on rerun after refreshing the manifest following PDF rebuild."
   },
-  "organization": {
-    "native_modules": 25,
-    "test_files": 20,
-    "documents": [
-      "docs/TRAINING.md",
-      "docs/EVALUATION.md",
-      "docs/RESULTS.md"
-    ],
-    "rebuild_command": "bash plots/code/rebuild.sh"
-  }
+  "runtime_material_included": false
 }

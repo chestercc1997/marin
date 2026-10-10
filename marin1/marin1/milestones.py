@@ -69,8 +69,8 @@ class MilestoneMonitor:
         from lm_eval.tasks import TaskManager
         source = json.loads((ROOT / 'evaluation/PALOMA_SOURCE.json').read_text())
         self.source = source
-        self.tokenizer = AutoTokenizer.from_pretrained(ROOT / 'evaluation/tokenizer', local_files_only=True)
-        self.tokens = tokenize_paloma(ROOT / 'evaluation/paloma_c4_en', self.tokenizer, source)
+        self.tokenizer = AutoTokenizer.from_pretrained(Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')), local_files_only=True)
+        self.tokens = tokenize_paloma(Path(os.environ.get('MARIN1_PALOMA_ROOT', ROOT / 'evaluation/paloma_c4_en')), self.tokenizer, source)
         install_datasets_compat(Path(os.environ['MARIN1_EVAL_DATA_ROOT']))
         self.harness = verify_harness()
         self.task_manager = TaskManager()
@@ -122,8 +122,8 @@ class MilestoneMonitor:
         if self.source is not None:
             from .eval_model import sha256
             report.update(raw_files=self.source['raw_files'], dataset_commit=self.source['resolved_commit'],
-                          tokenizer_sha256=sha256(ROOT / 'evaluation/tokenizer/tokenizer.json'),
-                          tokenizer_config_sha256=sha256(ROOT / 'evaluation/tokenizer/tokenizer_config.json'))
+                          tokenizer_sha256=sha256(Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')) / 'tokenizer.json'),
+                          tokenizer_config_sha256=sha256(Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')) / 'tokenizer_config.json'))
         runtime.checked('milestone C4 report', lambda: atomic_json(output / 'paloma/report.json', report) if self.rank == 0 else None)
         if self.rank == 0:
             print(json.dumps(dict(event='EARLY_C4_COMPARISON', completed_updates=step,
@@ -133,7 +133,7 @@ class MilestoneMonitor:
         from .evaluate import run_suite, finalize_suite
         from .train import atomic_json
         args = SimpleNamespace(output=output, batch_size=1, precision=self.train_args.precision,
-                               tokenizer=ROOT / 'evaluation/tokenizer', limit=None,
+                               tokenizer=Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')), limit=None,
                                data_root=Path(os.environ['MARIN1_EVAL_DATA_ROOT']))
         def local_tasks():
             for i, task in enumerate(self.protocol['suites']['core13']['tasks']):
@@ -171,7 +171,8 @@ class MilestoneMonitor:
             def curve():
                 subprocess.run([sys.executable, str(ROOT / 'tools/calibrate_1p2b_baseline.py'),
                                 '--run-dir', str(self.run_root), '--output', str(output / 'curve'),
-                                '--recipe', str(self.train_args.contract)], check=True)
+                                '--recipe', str(self.train_args.contract),
+                                '--variant', self.train_args.variant], check=True)
             runtime.checked('milestone recipe and LR calibration', lambda: curve() if self.rank == 0 else None)
         if not self.requires_checkpoint(step):
             return

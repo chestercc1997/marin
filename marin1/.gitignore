@@ -23,3 +23,6 @@ id_ed25519*
 /evaluation/tokenizer/
 /evaluation/paloma_c4_en/
 /configs/sampling/8x/*.npy
+
+/runtime/
+/docs/log/

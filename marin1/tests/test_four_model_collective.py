@@ -6,6 +6,7 @@ from pathlib import Path
 
 def node(root, rank, names, nodes):
     import sys
+    import os
     import time
     import torch
     import torch.distributed as dist
@@ -18,14 +19,21 @@ def node(root, rank, names, nodes):
                             rank=rank, world_size=nodes)
     torch.cuda.device_count = lambda: 8
     import subprocess
-    subprocess.run = lambda *args, **kwargs: None  # CPU replacement for interpreter preflight.
+    local_python = str(root/f'node-{rank}-env/bin/python')
+    os.environ['MARIN1_EVAL_PYTHON'] = local_python
+    os.environ['MARIN1_EVAL_ENV'] = str(root/f'node-{rank}-env')
+    def preflight(cmd, **kwargs):
+        assert cmd[0] == local_python
+    subprocess.run = preflight  # CPU replacement for interpreter preflight.
     f.completed_training = lambda s: dict(identity=s['identity'], step=5120)
     def prepare(env, state):
         state['output'].mkdir(parents=True, exist_ok=True)
         return f.completed_training(state), dict(MARIN1_EVAL_PYTHON=sys.executable,
-            MARIN1_EVAL_DATA_ROOT=str(root/'data')), {}
+            MARIN1_EVAL_DATA_ROOT=str(root/'data'), MARIN1_TOKENIZER=str(root/'external-tokenizer'),
+            MARIN1_PALOMA_ROOT=str(root/'external-paloma')), {}
     f.prepare_evaluation = prepare
     def consume(commands, directory, offset):
+        assert all(cmd[0] == local_python for cmd in commands)
         active = list(range(offset, offset+8))
         affinity = {}
         while active:
@@ -80,6 +88,9 @@ def run_collective(tmp_path, names, nodes=2):
     assert sum('subtask' in j for j in queue['jobs']) == 57 * len(names)
     assert {j['worker'] for j in queue['jobs']} == set(range(nodes * 8))
     assert all(j['state']=='COMPLETE' for j in queue['jobs'])
+    runtime = json.loads((tmp_path/'global/RUNTIME.json').read_text())
+    assert runtime['tokenizer'] == str(tmp_path/'external-tokenizer')
+    assert runtime['paloma_root'] == str(tmp_path/'external-paloma')
     success = json.loads((tmp_path/'global/SUCCESS.json').read_text())
     assert len(success['results']) == len(names)
 

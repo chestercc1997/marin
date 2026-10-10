@@ -1,3 +1,1 @@
 size,variant,run_id,suite,task,shots,metric,score,valid,exclusion_reason,historical_reference,training_seed,training_protocol,checkpoint_sha256
-1.2b,baseline,1p2b-baseline-historical,paper10,boolq,10,acc,0.0,False,historical BoolQ target mapping invalid,True,6198,legacy_pytorch,7df751bde302a1a154ce317cbe7b423aba46e92e81aae74c335a04bb3474e715
-1.2b,baseline,1p2b-baseline-historical,core13,boolq,10,acc,0.0,False,historical BoolQ target mapping invalid,True,6198,legacy_pytorch,7df751bde302a1a154ce317cbe7b423aba46e92e81aae74c335a04bb3474e715

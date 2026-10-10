@@ -233,7 +233,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--tokenizer", type=Path, default=ROOT / "evaluation/tokenizer")
+    parser.add_argument("--tokenizer", type=Path, default=Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')))
     parser.add_argument("--suite", choices=("paper10", "core13", "v100_10", "all"), default="all")
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--precision", choices=("bf16", "fp32"), default="bf16")

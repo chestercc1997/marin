@@ -1,0 +1,55 @@
+{
+  "updated_at_utc": "2026-10-09T06:15:39.457649+00:00",
+  "baseline": {
+    "run_alias": "1p2b-baseline",
+    "training_completed_at_utc": "2026-10-09T04:05:39+00:00",
+    "pipeline_completed_at_utc": "2026-10-09T04:22:59.076391+00:00",
+    "seed": 0,
+    "step": 23040,
+    "checkpoint_sha256": "2764580f77c9b5ade406618a486174043773a9201f1dd96c6ddf3a2ed2847fc2",
+    "curve": "training_curves/1p2b_baseline.csv",
+    "final_raw_loss": 2.662323474884033,
+    "final_100_step_mean": 2.6411455130577086,
+    "previous_100_step_mean": 2.6489247918128966,
+    "c4_loss": 2.907130221914385,
+    "paper10_macro_percent": 59.26334914402723,
+    "core13_macro_percent": 53.71133857982737
+  },
+  "vertikv": {
+    "run_alias": "1p2b-vertikv",
+    "training_completed_at_utc": "2026-10-06T02:04:43+00:00",
+    "status": "prior completed run; newly launched run is not a completed data point"
+  },
+  "source_checks": {
+    "all_training_steps_match": 23040,
+    "new_baseline_downstream_rows": 23,
+    "complete_downstream_task_counts": {
+      "paper10": 10,
+      "core13": 13,
+      "shared10": 10
+    },
+    "bundle_manifest_files_verified": 616,
+    "official_full_training_updates": {
+      "130m": 5120,
+      "300m": 11520,
+      "520m": 10240,
+      "1.2b": 23040
+    }
+  },
+  "plots": {
+    "png_pdf_pairs": 13,
+    "code": "../code/rebuild.sh",
+    "training_curve_variants": [
+      "official",
+      "baseline"
+    ],
+    "training_curve_scope": "official AdamW 1x versus latest completed baseline for all four sizes; identical 100-update means",
+    "scaling_variants": [
+      "official",
+      "baseline",
+      "vertikv"
+    ],
+    "official_training_provenance": "reference/official_training_curves.json",
+    "vertikv_scaling_source": "previous completed run; 1.2B completed 2026-10-06"
+  }
+}

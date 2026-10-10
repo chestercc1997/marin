@@ -25,9 +25,9 @@ def read(path):
 
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, fieldnames=None):
     with path.open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=fieldnames or list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
 
@@ -36,7 +36,7 @@ def write_csv(path, rows):
 
 def save(fig, out, name):
     fig.tight_layout()
-    fig.text(.5, -.015, "1.2B baseline: historical seed 6198 / different training protocol. NA: missing or invalid; no imputation.",
+    fig.text(.5, -.015, "1.2B baseline: completed 2026-10-09, seed 0. VertiKV: prior completed run; new run pending. Independent-run comparisons.",
              ha="center", fontsize=8, color="#555555")
     for ext in ("png", "pdf"):
         fig.savefig(out / f"{name}.{ext}", dpi=240, bbox_inches="tight")
@@ -90,7 +90,7 @@ def draw_suite(rows, tasks, out, suite, title, official=None):
         for variant in VARIANTS:
             ys = matrices[variant][i]
             ax.plot(range(4), ys, color=COLORS[variant], marker="o" if variant == "baseline" else "^", lw=1.5, label=LABELS[variant])
-            if variant == "baseline" and np.isfinite(ys[-1]):
+            if variant == "baseline" and np.isfinite(ys[-1]) and lookup['1.2b', variant, task]['historical_reference']:
                 ax.plot(3, ys[-1], marker="D", markerfacecolor="white", markeredgecolor=COLORS[variant], ms=6)
         ax.set_title(f"{task[0].replace('_', ' ')} · {task[1]}-shot / {task[2]}", fontsize=9)
         ax.set_xticks(range(4), [s.upper() for s in SIZES], fontsize=8)
@@ -157,9 +157,11 @@ def main():
             ys = [next(r["macro_accuracy_percent"] for r in data if r["size"] == size and r["variant"] == variant) for size in SIZES]
             ax.plot(range(4), ys, color=COLORS[variant], marker="o" if variant == "baseline" else "^", lw=1.9, label=LABELS[variant])
             for x, y in enumerate(ys):
-                ax.annotate(f"{y:.2f}%", (x, y), xytext=(0, -14 if variant == "baseline" else 7),
+                other_y = next(r["macro_accuracy_percent"] for r in data if r["size"] == SIZES[x] and r["variant"] != variant)
+                above = y > other_y or (y == other_y and variant == "vertikv")
+                ax.annotate(f"{y:.2f}%", (x, y), xytext=(0, 7 if above else -14),
                             textcoords="offset points", ha="center", color=COLORS[variant], fontsize=8)
-            if variant == "baseline":
+            if variant == "baseline" and any(r['historical_reference'] for r in rows if r['size']=='1.2b' and r['variant']=='baseline'):
                 ax.plot(3, ys[-1], marker="D", markerfacecolor="white", markeredgecolor=COLORS[variant], ms=7)
         ax.set_xticks(range(4), [s.upper() for s in SIZES])
         ax.set_title(titles[suite] + f" · {data[0]['task_count']} common valid tasks", fontsize=10)
@@ -169,13 +171,13 @@ def main():
         ax.legend(frameon=False, fontsize=8)
     save(fig, figures, "macro_accuracy_scaling")
     invalid = [r for r in rows if not r["valid"]]
-    write_csv(out / "excluded_or_missing_tasks.csv", invalid)
+    write_csv(out / "excluded_or_missing_tasks.csv", invalid, fieldnames=list(rows[0]))
     lines = ["# Marin1 下游准确率图", "", "图例按用户要求统一为 `Our reproduction on H200` 与 `VertiKV`。训练硬件等原始信息仍在 scaling 数据 CSV 中保留；图例名称不改写原始运行记录。", "",
              "仿照原 `marin/plots`：等权 macro scaling、逐任务准确率热图、VertiKV 减 baseline 的百分点差值热图，并增加逐任务随模型规模的曲线。所有图均输出 PNG/PDF。", "",
              "保留 paper10 与 core13，tokenizer / shots / acc 或 acc_norm 均遵循各自固定合同，分别绘制，不跨 suite 混合。shared10 从 core13 中抽取原 Marin plots 对应十项（去掉 LSAT、CommonsenseQA 和 HellaSwag 10-shot）。", "",
-             "shared10 图额外沿用旧 `marin/plots` 中官方 Marin AdamW 1x 的 130M、300M、520M 发布参考分数；同样移除 BoolQ 后平均。官方只有三个规模，1.2B 不补值；其余 suite 不混入此参考系列。来源 `official_shared10_reference.csv`，这是旧图的已归档论文参考，不是本次 H200 新测结果。", "",
-             "macro 为所有八组模型共同有效任务的固定等权平均，任务集合见 `matched_macro_accuracy.csv`。不能将九项平均称为完整十项平均；完整单任务图仍展示各组所有有效结果。历史 1.2B baseline BoolQ 标签错误，标 NA 并从所有模型的对应 macro 中一起移除。缺失任务不使用零或猜测填补。", "",
-             "历史 1.2B baseline 为 seed 6198 / 旧训练协议，其余为当前对齐协议 seed 0；空心菱形标识历史点。含该点的趋势或差值是描述性比较，不是严格架构消融。", "",
+             "shared10 图额外沿用旧 `marin/plots` 中官方 Marin AdamW 1x 的 130M、300M、520M 发布参考分数，在同一共同有效任务集上平均。官方只有三个规模，1.2B 不补值；其余 suite 不混入此参考系列。来源 `official_shared10_reference.csv`，这是旧图的已归档论文参考，不是本次 H200 新测结果。", "",
+             "macro 为所有八组模型共同有效任务的固定等权平均，任务集合见 `matched_macro_accuracy.csv`。新 1.2B baseline 的 BoolQ 标签与完整样本数已验证，当前共同有效任务恢复为 Paper10 10 项、Core13 13 项、Shared10 10 项。缺失任务不使用零或猜测填补。", "",
+             "1.2B baseline 已更新为 2026-10-09 完成的 seed 0 / 对齐协议结果，替换旧 seed 6198 数据。图中 1.2B VertiKV 仍为此前完成的 run；新启动 run 尚未纳入完成结果。不同运行的趋势和差值作为描述性比较。", "",
              "520M VertiKV 的 suite 汇总标记缺失；此处使用绑定 checkpoint 的 EVAL_CONTRACT 与单任务 SUCCESS，核验每份 results.json SHA256 和完整样本数。画出有效单任务分数不意味着整套 pipeline 的最终导出标记已成功。", "",
              "| Suite | 固定共同有效任务数 |", "|---|---:|"]
     for suite in suites:

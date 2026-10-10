@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import gzip
 import json
 import math
@@ -72,8 +73,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--tokenizer", type=Path, default=ROOT / "evaluation/tokenizer")
-    parser.add_argument("--raw-root", type=Path, default=ROOT / "evaluation/paloma_c4_en")
+    parser.add_argument("--tokenizer", type=Path, default=Path(os.environ.get('MARIN1_TOKENIZER', ROOT / 'evaluation/tokenizer')))
+    parser.add_argument("--raw-root", type=Path, default=Path(os.environ.get('MARIN1_PALOMA_ROOT', ROOT / 'evaluation/paloma_c4_en')))
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--batch-size", type=int, default=1)
     parser.add_argument("--precision", choices=("bf16", "fp32"), default="bf16")

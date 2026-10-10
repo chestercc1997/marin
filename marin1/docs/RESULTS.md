@@ -1,12 +1,12 @@
 # 当前发布结果
 
-[所有图](../plots/README.md) 共 13 组 PNG/PDF。Scaling 分成不含 1.2B 的三规模版，以及含历史 1.2B baseline 与 VertiKV 的四规模版；下游只保留 Paper10、Core13、Shared10。
+[所有图](../plots/README.md) 共 13 组 PNG/PDF。Scaling 分成不含 1.2B 的三规模版，以及含最新完成的 1.2B baseline 的四规模版；两个版本的 training loss scaling 与 validation loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV。随 step 的完整 training loss 曲线保持官方与最新 baseline 对照。1.2B VertiKV scaling 点来自 2026-10-06 完成的 run，图下注明来源。下游只保留 Paper10、Core13、Shared10。
 
 Scaling 采用 VertiKV Fig. 3 / Appendix C 的 `C = 6ND / 8.64e19`（PFLOP-days）及 log-log OLS：`L(C) = a C^(-alpha)`。N 是实际非 embedding 参数数，D 是实际训练 token 数。横轴为对数 compute，纵轴为线性 loss。训练 loss 使用最后 100 步均值。
 
-四规模版的 1.2B baseline 为 seed 6198 / 旧协议，其余为 seed 0 / 当前协议；历史点以空心菱形标识，四点趋势用于描述性比较。原始训练硬件记录为 NVIDIA L20X；沿用的 H200 图例名称不代表硬件已核验。
+四规模版的 1.2B baseline 已更新为 2026-10-09 完成的 seed 0 / 对齐协议结果，C4 loss 为 2.907130221914385，官方为 2.9054462909698486。最终100步 training loss 均值本次为 2.6411455130577086，官方为 2.645255835056305。所有规模均已收齐固定官方运行的完整训练记录，双方按实际完成 update 与相同100步均值对齐。不同运行的趋势用于描述性比较。下游中的 VertiKV 仍采用此前完成的结果，新启动的 1.2B VertiKV 尚未纳入。原始训练硬件记录为 NVIDIA L20X；沿用的 H200 图例名称不代表硬件已核验。
 
-下游 macro 使用八组模型共同有效任务的固定等权平均：Paper10 9 项、Core13 12 项、Shared10 9 项。历史 baseline 的 BoolQ 无效，标 NA 并从所有组的对应 macro 中移除，不填零或估计值。Shared10 灰线为官方历史发布参考。
+下游 macro 使用八组模型共同有效任务的固定等权平均：Paper10 10 项、Core13 13 项、Shared10 10 项。新 baseline 的 BoolQ 标签和完整 3270 样本已核实，恢复纳入共同任务集合。Shared10 灰线为官方历史发布参考。
 
 结果表保留模型、协议、seed、训练 token 数、指标和 checkpoint 哈希；删除服务器地址、内部路径和运行位置，run ID 使用公开模型别名。训练曲线 CSV 仅含 step、loss 与 100 步滑动均值。
 

@@ -1,0 +1,49 @@
+{
+  "authority": "published AdamW 1x baseline runs pinned by configs/reference/official_adamw_1x",
+  "sources": [
+    {
+      "size": "130m",
+      "source": "https://wandb.ai/marin-community/optimizer-scaling/runs/sweep-130m-2B-adamw5098e9lr0.008-wd0.1-minlr0-warmup2000-b10.9-b-bc5e36",
+      "training_updates": 5120,
+      "curve": "training_curves/130m_official.csv",
+      "curve_sha256": "cd603a5ba550dead1771cd473fa90a455f1c73bc34ad0ecb60ae6605f14366ec",
+      "last_100_steps_mean": 3.274402446746826,
+      "final_c4_loss": 3.5291428565979004,
+      "step_mapping": "completed updates = official global_step + 1",
+      "smoothing": "trailing arithmetic mean of 100 actual updates; first 99 omitted"
+    },
+    {
+      "size": "300m",
+      "source": "https://wandb.ai/marin-community/optimizer-scaling/runs/sweep-300m-6B-adamwa7aafelr0.008-wd0.1-minlr0-warmup2000-b10.9-b-990eda",
+      "training_updates": 11520,
+      "curve": "training_curves/300m_official.csv",
+      "curve_sha256": "10934d45dd9ab30b0897ee20c9fd3e9ed659aceed3626b74c95afe544ed6b376",
+      "last_100_steps_mean": 3.0022819018363953,
+      "final_c4_loss": 3.263505697250366,
+      "step_mapping": "completed updates = official global_step + 1",
+      "smoothing": "trailing arithmetic mean of 100 actual updates; first 99 omitted"
+    },
+    {
+      "size": "520m",
+      "source": "https://wandb.ai/marin-community/optimizer-scaling/runs/sweep-520m-10B-adamwf7a9c6lr0.004-wd0.2-minlr0-warmup1000-b10.9--0a09ef",
+      "training_updates": 10240,
+      "curve": "training_curves/520m_official.csv",
+      "curve_sha256": "c1b04e48a0c7546a8921e5083295b67821c1f42faab404d3e40d72c6e714c786",
+      "last_100_steps_mean": 2.8526956701278685,
+      "final_c4_loss": 3.109556198120117,
+      "step_mapping": "completed updates = official global_step + 1",
+      "smoothing": "trailing arithmetic mean of 100 actual updates; first 99 omitted"
+    },
+    {
+      "size": "1.2b",
+      "source": "https://wandb.ai/marin-community/optimizer-scaling/runs/sweep-1.2b-24B-adamwf115b7lr0.002-wd0.2-minlr0-warmup2000-b10.9--387e9f",
+      "training_updates": 23040,
+      "curve": "training_curves/1p2b_official.csv",
+      "curve_sha256": "6e5df8a9f869ba94b03ba0c7b3b9edeebfa9dc54959a84f8680f6621f185dacb",
+      "last_100_steps_mean": 2.645255835056305,
+      "final_c4_loss": 2.9054462909698486,
+      "step_mapping": "completed updates = official global_step + 1",
+      "smoothing": "trailing arithmetic mean of 100 actual updates; first 99 omitted"
+    }
+  ]
+}

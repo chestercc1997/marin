@@ -1,0 +1,31 @@
+{
+  "curve_updates": [
+    100,
+    500,
+    1000,
+    1001,
+    2000,
+    2001,
+    5000,
+    5001,
+    10000,
+    10001,
+    20000,
+    20001,
+    23040
+  ],
+  "c4_updates": [
+    1001,
+    2001,
+    5001,
+    10001,
+    20001
+  ],
+  "core13_updates": [
+    10001,
+    20001
+  ],
+  "quality_threshold": null,
+  "step_mapping": "completed_updates = official global_step + 1",
+  "checkpoint_policy": "only validation/downstream milestones plus final step; six checkpoints"
+}

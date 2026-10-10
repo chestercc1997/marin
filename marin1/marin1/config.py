@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import dataclasses
 import json
+import math
 from pathlib import Path
 
 
@@ -20,8 +21,20 @@ class ModelConfig:
     variant: str = "baseline"
     activation_checkpointing: bool = True
     attention_backend: str = "sdpa"
+    vertikv_gate_init_std: float = 0.02
+    vertikv_write_bias: float = 0.0
+    vertikv_read_bias: float = -2.0
+    vertikv_retention_logit: float = 0.0
+    vertikv_state_precision: str = "compute"
 
     def __post_init__(self) -> None:
+        if self.vertikv_state_precision not in {"compute", "fp32"}:
+            raise ValueError("VertiKV state precision must be compute or fp32")
+        for name in ("vertikv_gate_init_std", "vertikv_write_bias", "vertikv_read_bias", "vertikv_retention_logit"):
+            if not math.isfinite(getattr(self, name)):
+                raise ValueError("non-finite gate configuration: " + name)
+        if self.vertikv_gate_init_std < 0:
+            raise ValueError("gate initialization standard deviation must be nonnegative")
         if self.attention_backend not in {"sdpa", "flash_varlen"}:
             raise ValueError(f"unknown attention backend: {self.attention_backend}")
         if self.variant not in {"baseline", "vertikv"}:
@@ -87,6 +100,7 @@ def load_train_config(
         variant=variant,
         activation_checkpointing=activation_checkpointing,
         attention_backend=attention_backend,
+        **(contract.get("vertikv", {}) if variant == "vertikv" else {}),
     )
     train = TrainConfig(
         model=model,

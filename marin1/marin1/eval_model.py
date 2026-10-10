@@ -33,7 +33,8 @@ def load_model(checkpoint: Path, device: str, *, allow_partial: bool = False):
     recipe_path = ROOT / "configs/official_1x.json"
     recipe_hash = (payload.get('identity') or {}).get('recipe_sha256')
     if recipe_hash:
-        candidates = [recipe_path, ROOT / 'configs/official_8x_1p2b.json']
+        candidates = [recipe_path, ROOT / 'configs/official_8x_1p2b.json',
+                      ROOT / 'configs/vertikv_1x.json']
         matches = [path for path in candidates if path.is_file() and sha256(path) == recipe_hash]
         if not matches and not allow_partial:
             raise ValueError('formal checkpoint recipe hash is not present in this deployment')

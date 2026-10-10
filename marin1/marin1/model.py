@@ -81,6 +81,7 @@ class Attention(nn.Module):
         self.rope = RotaryEmbedding(self.head_dim, config.rope_theta)
         self.attention_backend = config.attention_backend
         self.vertikv = vertikv
+        self.vertikv_config = config
         if vertikv:
             self.k_write_gate_proj = nn.Linear(config.hidden_size, config.num_kv_heads, bias=True)
             self.v_write_gate_proj = nn.Linear(config.hidden_size, config.num_kv_heads, bias=True)
@@ -91,9 +92,11 @@ class Attention(nn.Module):
             self.k_state_norm = StateRMSNorm(config.rms_norm_epsilon)
             self.v_state_norm = StateRMSNorm(config.rms_norm_epsilon)
 
-    def reset_vertikv_parameters(self, std: float) -> None:
+    def reset_vertikv_parameters(self) -> None:
         if not self.vertikv:
             return
+        config = self.vertikv_config
+        std = config.vertikv_gate_init_std
         projections = (
             self.k_write_gate_proj,
             self.v_write_gate_proj,
@@ -101,13 +104,16 @@ class Attention(nn.Module):
             self.v_read_gate_proj,
         )
         for projection in projections:
-            nn.init.trunc_normal_(projection.weight, mean=0.0, std=std, a=-3 * std, b=3 * std)
-        nn.init.zeros_(self.k_write_gate_proj.bias)
-        nn.init.zeros_(self.v_write_gate_proj.bias)
-        nn.init.constant_(self.k_read_gate_proj.bias, -2.0)
-        nn.init.constant_(self.v_read_gate_proj.bias, -2.0)
-        nn.init.zeros_(self.k_retention_logit)
-        nn.init.zeros_(self.v_retention_logit)
+            if std == 0:
+                nn.init.zeros_(projection.weight)
+            else:
+                nn.init.trunc_normal_(projection.weight, mean=0.0, std=std, a=-3 * std, b=3 * std)
+        nn.init.constant_(self.k_write_gate_proj.bias, config.vertikv_write_bias)
+        nn.init.constant_(self.v_write_gate_proj.bias, config.vertikv_write_bias)
+        nn.init.constant_(self.k_read_gate_proj.bias, config.vertikv_read_bias)
+        nn.init.constant_(self.v_read_gate_proj.bias, config.vertikv_read_bias)
+        nn.init.constant_(self.k_retention_logit, config.vertikv_retention_logit)
+        nn.init.constant_(self.v_retention_logit, config.vertikv_retention_logit)
 
     def _project_vertikv(
         self,
@@ -117,17 +123,23 @@ class Attention(nn.Module):
         key_state: torch.Tensor,
         value_state: torch.Tensor,
     ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor, torch.Tensor]:
-        k_write = torch.sigmoid(self.k_write_gate_proj(hidden)).unsqueeze(-1)
-        v_write = torch.sigmoid(self.v_write_gate_proj(hidden)).unsqueeze(-1)
-        k_read = torch.sigmoid(self.k_read_gate_proj(hidden)).unsqueeze(-1)
-        v_read = torch.sigmoid(self.v_read_gate_proj(hidden)).unsqueeze(-1)
-        k_alpha = torch.sigmoid(self.k_retention_logit)
-        v_alpha = torch.sigmoid(self.v_retention_logit)
+        # Keep the depth recurrence in FP32; cast fused K/V back for BF16 SDPA.
+        key_dtype, value_dtype = key.dtype, value.dtype
+        fp32 = self.vertikv_config.vertikv_state_precision == "fp32"
+        if fp32:
+            key_state, value_state = key_state.float(), value_state.float()
+        def gate(projection):
+            logits = projection(hidden)
+            return torch.sigmoid(logits.float() if fp32 else logits).unsqueeze(-1)
+        k_write, v_write = gate(self.k_write_gate_proj), gate(self.v_write_gate_proj)
+        k_read, v_read = gate(self.k_read_gate_proj), gate(self.v_read_gate_proj)
+        k_alpha = torch.sigmoid(self.k_retention_logit.float() if fp32 else self.k_retention_logit)
+        v_alpha = torch.sigmoid(self.v_retention_logit.float() if fp32 else self.v_retention_logit)
         key_state = (1.0 - k_alpha * k_write) * key_state + k_write * key
         value_state = (1.0 - v_alpha * v_write) * value_state + v_write * value
         key = (1.0 - k_read) * key + k_read * self.k_state_norm(key_state)
         value = (1.0 - v_read) * value + v_read * self.v_state_norm(value_state)
-        return key, value, key_state, value_state
+        return key.to(key_dtype), value.to(value_dtype), key_state, value_state
 
     def forward(
         self,
@@ -228,7 +240,7 @@ class MarinCausalLM(nn.Module):
         with torch.no_grad():
             self.lm_head.weight.copy_(self.embed_tokens.weight * math.sqrt(self.config.hidden_size))
         for layer in self.layers:
-            layer.attention.reset_vertikv_parameters(self.config.initializer_range)
+            layer.attention.reset_vertikv_parameters()
 
     def _checkpoint_layer(
         self,
@@ -273,8 +285,9 @@ class MarinCausalLM(nn.Module):
                 self.config.num_kv_heads,
                 self.config.hidden_size // self.config.num_heads,
             )
-            key_state = hidden.new_zeros(state_shape)
-            value_state = hidden.new_zeros(state_shape)
+            state_dtype = torch.float32 if self.config.vertikv_state_precision == "fp32" else hidden.dtype
+            key_state = hidden.new_zeros(state_shape, dtype=state_dtype)
+            value_state = hidden.new_zeros(state_shape, dtype=state_dtype)
         for layer in self.layers:
             if self.training and self.config.activation_checkpointing:
                 hidden, key_state, value_state = self._checkpoint_layer(

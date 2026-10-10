@@ -2,6 +2,10 @@
 
 每组图各有一份 PNG 和 PDF。Scaling 保留两个独立版本；当前下游图只保留 Paper10、Core13、Shared10。
 
+当前 1.2B baseline 已使用 2026-10-09 新完成训练及完整下游测试结果重画全部相关图。两个版本的 **training loss scaling、validation loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV 三组**；随 step 的训练曲线保持官方与最新 baseline 对照。1.2B 曲线读取 `data/training_curves/1p2b_baseline.csv` 全部 23040 步，最后 100 步均值为 **2.6411455130577086**（官方为 2.645255835056305），子图标明完成日期 2026-10-09。Scaling 中的 1.2B VertiKV 使用 2026-10-06 完成的历史结果，并在图下注明来源。数据来源和完成时间见 [更新记录](data/UPDATE.json)。
+
+130M、300M、520M、1.2B 的官方完整 training loss 曲线均来自固定官方 AdamW 1x 运行记录，分别含 5120、11520、10240、23040 个 update。双方均绘制实际连续100步的滚动均值；官方 `global_step` 从0计数，统一转换为完成 update 数 `global_step + 1`。数值 CSV 与官方来源链接见 [官方曲线来源](data/reference/official_training_curves.json)，不插值或用最终 loss 推造曲线。
+
 ## Scaling 与训练 loss
 
 `scaling_results/without_1p2b/` 只使用 130M、300M、520M，拟合不含 1.2B。
@@ -12,7 +16,7 @@
 | Training loss scaling | [PNG](scaling_results/without_1p2b/training_loss_scaling.png) | [PDF](scaling_results/without_1p2b/training_loss_scaling.pdf) |
 | Training loss 曲线 | [PNG](scaling_results/without_1p2b/training_loss_curves.png) | [PDF](scaling_results/without_1p2b/training_loss_curves.pdf) |
 
-`scaling_results/with_1p2b/` 使用 130M、300M、520M、1.2B，包含此前的 1.2B baseline 与 VertiKV 数据。
+`scaling_results/with_1p2b/` 使用 130M、300M、520M、1.2B，loss scaling 对比官方、最新 baseline 和 VertiKV；1.2B baseline 使用新完成的 seed 0 数据，1.2B VertiKV 使用此前完成的结果。
 
 | 图 | PNG | PDF |
 |---|---|---|
@@ -20,7 +24,7 @@
 | Training loss scaling | [PNG](scaling_results/with_1p2b/training_loss_scaling.png) | [PDF](scaling_results/with_1p2b/training_loss_scaling.pdf) |
 | Training loss 曲线 | [PNG](scaling_results/with_1p2b/training_loss_curves.png) | [PDF](scaling_results/with_1p2b/training_loss_curves.pdf) |
 
-拟合采用 VertiKV Fig. 3 的 `C = 6ND` 与 log-log OLS 幂律拟合。四规模版的 1.2B baseline 是 seed 6198 / 旧训练协议，作为历史点标注；其余是当前 seed 0 协议。训练 loss 使用最后 100 步均值。详细口径见 [三规模数据说明](data/scaling/without_1p2b/README.md) 与 [四规模数据说明](data/scaling/with_1p2b/README.md)。
+拟合采用 `C = 6ND` 与 log-log OLS 幂律拟合，官方与 baseline 使用相同规模及训练预算。四规模版的 1.2B baseline 已替换为 2026-10-09 完成的 seed 0 / 对齐协议结果。不同运行的拟合作为描述性比较。训练 loss 使用最后 100 步均值。详细口径见 [三规模数据说明](data/scaling/without_1p2b/README.md) 与 [四规模数据说明](data/scaling/with_1p2b/README.md)。
 
 ## 下游准确率
 
@@ -36,7 +40,7 @@
 | Shared10 准确率与差值热力图 | [PNG](downstream_results/shared10_accuracy_heatmaps.png) | [PDF](downstream_results/shared10_accuracy_heatmaps.pdf) |
 | Shared10 各任务准确率 | [PNG](downstream_results/shared10_task_accuracy_scaling.png) | [PDF](downstream_results/shared10_task_accuracy_scaling.pdf) |
 
-Paper10 使用 HF tokenization，Core13/Shared10 使用 Levanter tokenization。固定共同有效任务数分别为 9、12、9；历史 baseline 的 BoolQ 无效，标 NA，并从所有模型的对应平均中移除。Shared10 由 Core13 抽取，灰线为此前用户要求保留的官方 Marin 发布参考，并非本次测量。V100 系列已从当前图、CSV 汇总与绘图入口移除。详细说明见 [下游数据说明](data/downstream/README.md)。
+Paper10 使用 HF tokenization，Core13/Shared10 使用 Levanter tokenization。新 baseline 的 BoolQ 标签及 3270 个完整样本已验证，固定共同有效任务数恢复为 10、13、10。Shared10 由 Core13 抽取，灰线为此前用户要求保留的官方 Marin 发布参考，并非本次测量。V100 系列已从当前图、CSV 汇总与绘图入口移除。详细说明见 [下游数据说明](data/downstream/README.md)。
 
 图例沿用用户指定的 `Our reproduction on H200`。当前原始训练记录的硬件名称是 `NVIDIA L20X`，详见 `data/scaling/*/validation_points.csv` 的 `training_device` 字段；图例命名不作为硬件核验依据。
 

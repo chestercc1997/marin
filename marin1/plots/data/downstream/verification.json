@@ -1,11 +1,11 @@
 {
   "task_rows": 184,
-  "valid_rows": 182,
-  "excluded_or_missing_rows": 2,
+  "valid_rows": 184,
+  "excluded_or_missing_rows": 0,
   "fixed_task_sets": {
-    "paper10": 9,
-    "core13": 12,
-    "shared10": 9
+    "paper10": 10,
+    "core13": 13,
+    "shared10": 10
   },
   "source": "portable sanitized accuracy tables"
 }

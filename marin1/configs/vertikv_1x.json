@@ -1,0 +1,87 @@
+{
+  "shared": {
+    "sequence_length": 4096,
+    "layers": 32,
+    "vocabulary_size": 128256,
+    "initializer_range": 0.02,
+    "rms_norm_epsilon": 1e-05,
+    "rope_theta": 10000.0,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "max_gradient_norm": 1.0,
+    "data_mixture_weights": {
+      "dclm_baseline": 3.8,
+      "starcoderdata": 0.25,
+      "proofpile_2": 0.055
+    }
+  },
+  "models": {
+    "130m": {
+      "hidden_dimension": 512,
+      "intermediate_dimension": 2048,
+      "attention_heads": 8,
+      "kv_heads": 8,
+      "total_steps": 5120,
+      "global_batch_sequences": 128,
+      "learning_rate": 0.008,
+      "weight_decay": 0.1,
+      "epsilon": 1e-20,
+      "warmup_steps": 2000
+    },
+    "300m": {
+      "hidden_dimension": 768,
+      "intermediate_dimension": 3072,
+      "attention_heads": 12,
+      "kv_heads": 12,
+      "total_steps": 11520,
+      "global_batch_sequences": 128,
+      "learning_rate": 0.008,
+      "weight_decay": 0.1,
+      "epsilon": 1e-10,
+      "warmup_steps": 2000
+    },
+    "520m": {
+      "hidden_dimension": 1024,
+      "intermediate_dimension": 4096,
+      "attention_heads": 16,
+      "kv_heads": 16,
+      "total_steps": 10240,
+      "global_batch_sequences": 256,
+      "learning_rate": 0.004,
+      "weight_decay": 0.2,
+      "epsilon": 1e-10,
+      "warmup_steps": 1000
+    },
+    "1.2b": {
+      "hidden_dimension": 1536,
+      "intermediate_dimension": 6144,
+      "attention_heads": 24,
+      "kv_heads": 24,
+      "total_steps": 23040,
+      "global_batch_sequences": 256,
+      "learning_rate": 0.002,
+      "weight_decay": 0.2,
+      "epsilon": 1e-10,
+      "warmup_steps": 2000,
+      "max_gradient_norm": 2.0
+    }
+  },
+  "training_protocol": {
+    "name": "levanter_aligned_v1",
+    "default_seed": 0,
+    "block_length": 4096,
+    "targets_per_block": 4095,
+    "attention": "causal_with_eos_segments",
+    "sampling": "pinned_levanter_block_mixture_linear_permutation",
+    "initialization": "haliax_input_scaled_with_shared_embedding_head_draw",
+    "embedding_weight_decay": false,
+    "lr_update_count": "zero_based_optax"
+  },
+  "vertikv": {
+    "vertikv_gate_init_std": 0.02,
+    "vertikv_write_bias": 0.0,
+    "vertikv_read_bias": -2.0,
+    "vertikv_retention_logit": 0.0,
+    "vertikv_state_precision": "compute"
+  }
+}
