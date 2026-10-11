@@ -155,7 +155,9 @@ def main():
     vert = [r for r in rows if r["variant"] == "vertikv"]
     note = " Independent-run fits are descriptive."
     if args.max_size == '1.2b':
-        note += '\n1.2B baseline completed 2026-10-09; VertiKV uses prior completed run (2026-10-06).'
+        base_date = next(r['completed_at_utc'][:10] for r in base if r['size'] == '1.2b')
+        vert_date = next(r['completed_at_utc'][:10] for r in vert if r['size'] == '1.2b')
+        note += f'\n1.2B final runs: baseline completed {base_date}; VertiKV completed {vert_date} (UTC).'
     fig, ax = plt.subplots(figsize=(7.4, 4.8))
     fits = draw_pair(ax, official, base, "paloma_c4_en_loss", 3.2,
                      "official_vs_baseline", ("Official Marin AdamW 1x", "Our reproduction on H200"),

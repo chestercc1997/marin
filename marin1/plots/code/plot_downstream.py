@@ -36,7 +36,10 @@ def write_csv(path, rows, fieldnames=None):
 
 def save(fig, out, name):
     fig.tight_layout()
-    fig.text(.5, -.015, "1.2B baseline: completed 2026-10-09, seed 0. VertiKV: prior completed run; new run pending. Independent-run comparisons.",
+    update = read(ROOT / "plots/data/UPDATE.json")
+    base_date = update['baseline']['training_completed_at_utc'][:10]
+    vert_date = update['vertikv']['training_completed_at_utc'][:10]
+    fig.text(.5, -.015, f"1.2B final runs (UTC): baseline {base_date}; VertiKV {vert_date}; both seed 0. Independent-run comparisons.",
              ha="center", fontsize=8, color="#555555")
     for ext in ("png", "pdf"):
         fig.savefig(out / f"{name}.{ext}", dpi=240, bbox_inches="tight")
@@ -177,7 +180,7 @@ def main():
              "保留 paper10 与 core13，tokenizer / shots / acc 或 acc_norm 均遵循各自固定合同，分别绘制，不跨 suite 混合。shared10 从 core13 中抽取原 Marin plots 对应十项（去掉 LSAT、CommonsenseQA 和 HellaSwag 10-shot）。", "",
              "shared10 图额外沿用旧 `marin/plots` 中官方 Marin AdamW 1x 的 130M、300M、520M 发布参考分数，在同一共同有效任务集上平均。官方只有三个规模，1.2B 不补值；其余 suite 不混入此参考系列。来源 `official_shared10_reference.csv`，这是旧图的已归档论文参考，不是本次 H200 新测结果。", "",
              "macro 为所有八组模型共同有效任务的固定等权平均，任务集合见 `matched_macro_accuracy.csv`。新 1.2B baseline 的 BoolQ 标签与完整样本数已验证，当前共同有效任务恢复为 Paper10 10 项、Core13 13 项、Shared10 10 项。缺失任务不使用零或猜测填补。", "",
-             "1.2B baseline 已更新为 2026-10-09 完成的 seed 0 / 对齐协议结果，替换旧 seed 6198 数据。图中 1.2B VertiKV 仍为此前完成的 run；新启动 run 尚未纳入完成结果。不同运行的趋势和差值作为描述性比较。", "",
+             "1.2B baseline 与 VertiKV 均采用最新完成的 seed 0 / 对齐协议完整结果，分别于 2026-10-09、2026-10-10 (UTC) 完成训练。VertiKV 已替换此前完成的 run；完整评测和结果包已核验，全部分数绑定最终 step 23040 checkpoint。不同运行的趋势和差值作为描述性比较。", "",
              "520M VertiKV 的 suite 汇总标记缺失；此处使用绑定 checkpoint 的 EVAL_CONTRACT 与单任务 SUCCESS，核验每份 results.json SHA256 和完整样本数。画出有效单任务分数不意味着整套 pipeline 的最终导出标记已成功。", "",
              "| Suite | 固定共同有效任务数 |", "|---|---:|"]
     for suite in suites:

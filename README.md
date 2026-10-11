@@ -1,17 +1,19 @@
 # Marin / VertiKV 130M · 300M · 520M · 1.2B
 
-本仓库保存 Marin AdamW 1x 复现与 VertiKV 实验代码、训练合同、评测结果和分析图表。最新同步：**2026-10-10**；此前的训练和 baseline 复现资产继续保留。
+本仓库保存 Marin AdamW 1x 复现与 VertiKV 实验代码、训练合同、评测结果和分析图表。最新同步：**2026-10-11**；此前的训练和 baseline 复现资产继续保留。
 
-## 最新原生 PyTorch 项目（2026-10-10）
+## 最新原生 PyTorch 项目（2026-10-11）
 
 最新 1.2B baseline 已于 2026-10-09 完成 23,040/23,040 update，完整训练与下游评测 pipeline 均完成。C4 held-out loss 为 **2.907130221914385**，最后 100 步 training loss 均值为 **2.6411455130577086**；Paper10 / Core13 / Shared10 平均准确率分别为 **59.2633% / 53.7113% / 60.0124%**。相关图表已使用最终 checkpoint 结果更新，完整 23,040 步训练曲线、官方对照曲线、逐任务分数及重画代码一并发布。
+
+最新 1.2B VertiKV 也已完成 23,040 步训练、完整评测和结果导出，训练完成时间为 2026-10-10 18:18 UTC（北京时间 2026-10-11 02:18）。C4 loss 为 **2.8892515918932764**，最后 100 步训练 loss 均值为 **2.622256569862366**，分别比最新版 baseline 低 **0.615% / 0.715%**。Paper10 / Core13 / Shared10 平均准确率为 **60.6993% / 54.2846% / 60.9998%**。原有 scaling 和下游图已替换旧 VertiKV 结果，训练记录、逐任务 CSV 与重画代码同步更新。
 
 本次更新位于独立的 [`marin1/`](marin1/README.md) 目录，包含训练与评测代码、可移植配置、测试，以及用于离线重画的数值数据。原始运行日志、部署目录、checkpoint 和私有数据未纳入发布。
 
 - [项目与运行说明](marin1/README.md)、[训练](marin1/docs/TRAINING.md)、[评测](marin1/docs/EVALUATION.md)
 - [Scaling：130M–520M](marin1/plots/scaling_results/without_1p2b/) 与 [Scaling：含 1.2B](marin1/plots/scaling_results/with_1p2b/)
 - [下游准确率图](marin1/plots/downstream_results/)、[图表索引](marin1/plots/README.md)、[结果与比较边界](marin1/docs/RESULTS.md)
-- [发布检查记录](marin1/PUBLIC_RELEASE_CHECK.json)：13 组 PNG/PDF 图已从 29 份脱敏 CSV 独立重画；最新训练与评测完成标记已重新核验。CPU 回归结果见检查记录。
+- [发布检查记录](marin1/PUBLIC_RELEASE_CHECK.json)：13 组 PNG/PDF 图已从 29 份脱敏 CSV 独立重画；最新训练与评测完成标记已重新核验。本次数据核验、独立重画及脱敏检查结果见检查记录。
 
 ```bash
 cd marin1

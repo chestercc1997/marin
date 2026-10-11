@@ -10,7 +10,7 @@ shared10 图额外沿用旧 `marin/plots` 中官方 Marin AdamW 1x 的 130M、30
 
 macro 为所有八组模型共同有效任务的固定等权平均，任务集合见 `matched_macro_accuracy.csv`。新 1.2B baseline 的 BoolQ 标签与完整样本数已验证，当前共同有效任务恢复为 Paper10 10 项、Core13 13 项、Shared10 10 项。缺失任务不使用零或猜测填补。
 
-1.2B baseline 已更新为 2026-10-09 完成的 seed 0 / 对齐协议结果，替换旧 seed 6198 数据。图中 1.2B VertiKV 仍为此前完成的 run；新启动 run 尚未纳入完成结果。不同运行的趋势和差值作为描述性比较。
+1.2B baseline 与 VertiKV 均采用最新完成的 seed 0 / 对齐协议完整结果，分别于 2026-10-09、2026-10-10 (UTC) 完成训练。VertiKV 已替换此前完成的 run；完整评测和结果包已核验，全部分数绑定最终 step 23040 checkpoint。不同运行的趋势和差值作为描述性比较。
 
 520M VertiKV 的 suite 汇总标记缺失；此处使用绑定 checkpoint 的 EVAL_CONTRACT 与单任务 SUCCESS，核验每份 results.json SHA256 和完整样本数。画出有效单任务分数不意味着整套 pipeline 的最终导出标记已成功。
 

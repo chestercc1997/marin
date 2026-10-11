@@ -2,7 +2,7 @@
 
 每组图各有一份 PNG 和 PDF。Scaling 保留两个独立版本；当前下游图只保留 Paper10、Core13、Shared10。
 
-当前 1.2B baseline 已使用 2026-10-09 新完成训练及完整下游测试结果重画全部相关图。两个版本的 **training loss scaling、validation loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV 三组**；随 step 的训练曲线保持官方与最新 baseline 对照。1.2B 曲线读取 `data/training_curves/1p2b_baseline.csv` 全部 23040 步，最后 100 步均值为 **2.6411455130577086**（官方为 2.645255835056305），子图标明完成日期 2026-10-09。Scaling 中的 1.2B VertiKV 使用 2026-10-06 完成的历史结果，并在图下注明来源。数据来源和完成时间见 [更新记录](data/UPDATE.json)。
+当前 1.2B baseline 已使用 2026-10-09 新完成训练及完整下游测试结果重画全部相关图。两个版本的 **training loss scaling、validation loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV 三组**；随 step 的训练曲线保持官方与最新 baseline 对照。1.2B 曲线读取 `data/training_curves/1p2b_baseline.csv` 全部 23040 步，最后 100 步均值为 **2.6411455130577086**（官方为 2.645255835056305），子图标明完成日期 2026-10-09。Scaling 与下游图中的 1.2B VertiKV 已替换为最新完成的最终结果：训练完成于 2026-10-10 18:18 UTC（北京时间 10 月 11 日 02:18），完整评测及导出也已完成；C4 loss 为 **2.8892515918932764**，最后 100 步训练 loss 均值为 **2.622256569862366**。数据来源和完成时间见 [更新记录](data/UPDATE.json)。
 
 130M、300M、520M、1.2B 的官方完整 training loss 曲线均来自固定官方 AdamW 1x 运行记录，分别含 5120、11520、10240、23040 个 update。双方均绘制实际连续100步的滚动均值；官方 `global_step` 从0计数，统一转换为完成 update 数 `global_step + 1`。数值 CSV 与官方来源链接见 [官方曲线来源](data/reference/official_training_curves.json)，不插值或用最终 loss 推造曲线。
 
@@ -16,7 +16,7 @@
 | Training loss scaling | [PNG](scaling_results/without_1p2b/training_loss_scaling.png) | [PDF](scaling_results/without_1p2b/training_loss_scaling.pdf) |
 | Training loss 曲线 | [PNG](scaling_results/without_1p2b/training_loss_curves.png) | [PDF](scaling_results/without_1p2b/training_loss_curves.pdf) |
 
-`scaling_results/with_1p2b/` 使用 130M、300M、520M、1.2B，loss scaling 对比官方、最新 baseline 和 VertiKV；1.2B baseline 使用新完成的 seed 0 数据，1.2B VertiKV 使用此前完成的结果。
+`scaling_results/with_1p2b/` 使用 130M、300M、520M、1.2B，loss scaling 对比官方、最新 baseline 和 VertiKV；1.2B baseline 使用新完成的 seed 0 数据，1.2B VertiKV 使用本次最新完成的 seed 0 最终结果。
 
 | 图 | PNG | PDF |
 |---|---|---|

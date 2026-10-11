@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-10-09T06:15:39.457649+00:00",
+  "updated_at_utc": "2026-10-11T01:17:52.018218+00:00",
   "baseline": {
     "run_alias": "1p2b-baseline",
     "training_completed_at_utc": "2026-10-09T04:05:39+00:00",
@@ -17,8 +17,19 @@
   },
   "vertikv": {
     "run_alias": "1p2b-vertikv",
-    "training_completed_at_utc": "2026-10-06T02:04:43+00:00",
-    "status": "prior completed run; newly launched run is not a completed data point"
+    "training_completed_at_utc": "2026-10-10T18:18:26+00:00",
+    "pipeline_completed_at_utc": "2026-10-10T18:37:20.949767+00:00",
+    "seed": 0,
+    "step": 23040,
+    "checkpoint_sha256": "5231388fb6f4391816db2c58d3aac748e8a41eeec61fc8754353f9a0506c8447",
+    "curve": "training_curves/1p2b_vertikv.csv",
+    "final_raw_loss": 2.644003391265869,
+    "final_100_step_mean": 2.622256569862366,
+    "c4_loss": 2.8892515918932764,
+    "paper10_macro_percent": 60.69926122370018,
+    "core13_macro_percent": 54.28455457945168,
+    "shared10_macro_percent": 60.99980220203355,
+    "status": "latest completed training, validation, downstream evaluation and result export"
   },
   "source_checks": {
     "all_training_steps_match": 23040,
@@ -28,13 +39,30 @@
       "core13": 13,
       "shared10": 10
     },
-    "bundle_manifest_files_verified": 616,
+    "bundle_manifest_files_verified": 621,
     "official_full_training_updates": {
       "130m": 5120,
       "300m": 11520,
       "520m": 10240,
       "1.2b": 23040
-    }
+    },
+    "new_vertikv_downstream_rows": 23,
+    "sample_files_verified": 98,
+    "mmlu_subjects_verified": 57,
+    "matched_step_learning_rate_verified": true,
+    "matched_identity_fields": [
+      "seed",
+      "data_sha256",
+      "sampling_plan_sha256",
+      "global_batch_size",
+      "micro_batch_size",
+      "world_size",
+      "precision",
+      "training_protocol",
+      "activation_checkpointing",
+      "stage_policy",
+      "milestone_plan_sha256"
+    ]
   },
   "plots": {
     "png_pdf_pairs": 13,
@@ -50,6 +78,6 @@
       "vertikv"
     ],
     "official_training_provenance": "reference/official_training_curves.json",
-    "vertikv_scaling_source": "previous completed run; 1.2B completed 2026-10-06"
+    "vertikv_scaling_source": "latest completed run; 1.2B completed 2026-10-10 UTC"
   }
 }

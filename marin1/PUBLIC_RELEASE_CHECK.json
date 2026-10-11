@@ -2,33 +2,20 @@
   "files_checked": 184,
   "findings": [],
   "passed": true,
-  "verified_at_utc": "2026-10-10T01:39:43.157382+00:00",
-  "internal_endpoint_and_identity_scan_passed": true,
-  "final_baseline": {
-    "model_size": "1.2b",
-    "variant": "baseline",
-    "seed": 0,
-    "completed_updates": 23040,
-    "total_updates": 23040,
-    "training_complete": true,
-    "pipeline_complete": true,
-    "checkpoint_sha256": "2764580f77c9b5ade406618a486174043773a9201f1dd96c6ddf3a2ed2847fc2",
-    "paloma_c4_en_loss": 2.907130221914385,
-    "training_loss_final_100_mean": 2.6411455130577086,
-    "shared_artifact_files_reverified": 16
-  },
+  "checked_at_utc": "2026-10-11T01:20:00.806572+00:00",
+  "scope": "packaged standalone public tree",
   "plots": {
-    "standalone_rebuild_passed": true,
+    "state": "UPDATED_PLOTS_VERIFIED",
+    "csv_files": 29,
     "png_pdf_pairs": 13,
-    "numerical_csv_files_verified": 29,
-    "training_curve_updates_verified": 23040,
-    "macro_rows_verified": 24
+    "training_curve_updates": 23040,
+    "downstream_valid_task_rows": 184,
+    "macro_rows": 24,
+    "preserved_other_model_data": true,
+    "preserved_official_and_baseline_fits": true,
+    "final_checkpoint_sha256": "5231388fb6f4391816db2c58d3aac748e8a41eeec61fc8754353f9a0506c8447",
+    "isolated_offline_rebuild_passed": true,
+    "rebuilt_png_and_csv_hashes_match": true
   },
-  "cpu_regression": {
-    "passed": 156,
-    "skipped": 5,
-    "unresolved_failures": 0,
-    "method": "Full suite: 155 passed and 5 skipped; one stale plot-checksum failure passed on rerun after refreshing the manifest following PDF rebuild."
-  },
-  "runtime_material_included": false
+  "verification_method": "final checkpoint metrics, preserved reference tables, all rolling means, fixed task macros, isolated offline plot rebuild and privacy scan"
 }

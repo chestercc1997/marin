@@ -2,7 +2,7 @@
 
 这里仅保留两个图目录，每个目录有三组 PNG/PDF：validation loss scaling、training loss scaling、training loss 曲线。
 
-两个版本的 validation loss scaling 与 training loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV 三组数据。随 step 的 training loss 曲线保持官方与最新 baseline 对照，使用双方完整训练记录及相同100步均值，官方步数统一为 `global_step + 1`。1.2B 使用 2026-10-09 完成的 23040 步新 baseline；scaling 中的 1.2B VertiKV 点来自 2026-10-06 完成的 run，图下注明这一来源。
+两个版本的 validation loss scaling 与 training loss scaling 均包含官方 Marin AdamW 1x、最新 baseline、VertiKV 三组数据。随 step 的 training loss 曲线保持官方与最新 baseline 对照，使用双方完整训练记录及相同100步均值，官方步数统一为 `global_step + 1`。1.2B baseline 与 VertiKV 均使用最新完成的 23040 步最终结果，分别于 2026-10-09、2026-10-10 (UTC) 完成训练；图下注明完成日期。
 
 | 版本 | 规模 | Validation scaling | Training scaling | 训练曲线 |
 |---|---|---|---|---|
