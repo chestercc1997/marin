@@ -2,7 +2,7 @@
   "files_checked": 184,
   "findings": [],
   "passed": true,
-  "checked_at_utc": "2026-10-11T01:20:00.806572+00:00",
+  "checked_at_utc": "2026-10-11T01:39:19.377868+00:00",
   "scope": "packaged standalone public tree",
   "plots": {
     "state": "UPDATED_PLOTS_VERIFIED",
@@ -14,8 +14,20 @@
     "preserved_other_model_data": true,
     "preserved_official_and_baseline_fits": true,
     "final_checkpoint_sha256": "5231388fb6f4391816db2c58d3aac748e8a41eeec61fc8754353f9a0506c8447",
-    "isolated_offline_rebuild_passed": true,
-    "rebuilt_png_and_csv_hashes_match": true
+    "downstream_official_series_enabled": false,
+    "downstream_official_removal_verified": {
+      "state": "DOWNSTREAM_OFFICIAL_SERIES_REMOVED",
+      "verified_at_utc": "2026-10-11T01:38:53.504728+00:00",
+      "verified_pdf_count": 7,
+      "updated_figure_pairs": [
+        "shared10_task_accuracy_scaling",
+        "macro_accuracy_scaling"
+      ],
+      "all_numerical_csvs_unchanged": true,
+      "scaling_figures_unchanged": true,
+      "official_series_enabled": false,
+      "isolated_rebuild_passed": true
+    }
   },
-  "verification_method": "final checkpoint metrics, preserved reference tables, all rolling means, fixed task macros, isolated offline plot rebuild and privacy scan"
+  "verification_method": "packaged privacy scan, all seven downstream PDFs checked, unchanged numerical CSVs and scaling figures, isolated downstream rebuild"
 }

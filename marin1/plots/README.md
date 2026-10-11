@@ -40,7 +40,7 @@
 | Shared10 准确率与差值热力图 | [PNG](downstream_results/shared10_accuracy_heatmaps.png) | [PDF](downstream_results/shared10_accuracy_heatmaps.pdf) |
 | Shared10 各任务准确率 | [PNG](downstream_results/shared10_task_accuracy_scaling.png) | [PDF](downstream_results/shared10_task_accuracy_scaling.pdf) |
 
-Paper10 使用 HF tokenization，Core13/Shared10 使用 Levanter tokenization。新 baseline 的 BoolQ 标签及 3270 个完整样本已验证，固定共同有效任务数恢复为 10、13、10。Shared10 由 Core13 抽取，灰线为此前用户要求保留的官方 Marin 发布参考，并非本次测量。V100 系列已从当前图、CSV 汇总与绘图入口移除。详细说明见 [下游数据说明](data/downstream/README.md)。
+Paper10 使用 HF tokenization，Core13/Shared10 使用 Levanter tokenization。新 baseline 的 BoolQ 标签及 3270 个完整样本已验证，固定共同有效任务数恢复为 10、13、10。Shared10 由 Core13 抽取。全部下游图仅展示 baseline、VertiKV 及两者差值，已移除官方参考点、参考线和图例。V100 系列已从当前图、CSV 汇总与绘图入口移除。详细说明见 [下游数据说明](data/downstream/README.md)。
 
 图例沿用用户指定的 `Our reproduction on H200`。当前原始训练记录的硬件名称是 `NVIDIA L20X`，详见 `data/scaling/*/validation_points.csv` 的 `training_device` 字段；图例命名不作为硬件核验依据。
 

@@ -6,7 +6,7 @@
 
 保留 paper10 与 core13，tokenizer / shots / acc 或 acc_norm 均遵循各自固定合同，分别绘制，不跨 suite 混合。shared10 从 core13 中抽取原 Marin plots 对应十项（去掉 LSAT、CommonsenseQA 和 HellaSwag 10-shot）。
 
-shared10 图额外沿用旧 `marin/plots` 中官方 Marin AdamW 1x 的 130M、300M、520M 发布参考分数，在同一共同有效任务集上平均。官方只有三个规模，1.2B 不补值；其余 suite 不混入此参考系列。来源 `official_shared10_reference.csv`，这是旧图的已归档论文参考，不是本次 H200 新测结果。
+全部下游图只绘制 baseline、VertiKV 及两者的百分点差值；macro 与逐任务曲线均不绘制官方参考点、参考线或图例。
 
 macro 为所有八组模型共同有效任务的固定等权平均，任务集合见 `matched_macro_accuracy.csv`。新 1.2B baseline 的 BoolQ 标签与完整样本数已验证，当前共同有效任务恢复为 Paper10 10 项、Core13 13 项、Shared10 10 项。缺失任务不使用零或猜测填补。
 
